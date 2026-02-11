@@ -1,5 +1,5 @@
 import { canonicalizeUnit, normalizeForLookup, normalizeText, parseLeadingQuantity } from "./normalize";
-import type { AlternativeQuantity } from "./types";
+import type { AlternativeQuantity, MeasuredQuantity } from "./types";
 
 export interface IngredientTokens {
     raw: string;
@@ -10,6 +10,7 @@ export interface IngredientTokens {
         min?: number;
         max?: number;
         approximate?: boolean;
+        plusQuantities?: MeasuredQuantity[];
     };
     unit?: string;
     alternativeQuantity?: AlternativeQuantity;
@@ -67,29 +68,70 @@ function splitPrepAndIngredient(fragment: string): {
     };
 }
 
-function parseAlternativeQuantity(fragment: string): AlternativeQuantity | undefined {
+function parseLeadingMeasuredQuantity(fragment: string): { quantity: MeasuredQuantity; rest: string } | undefined {
     const normalized = fragment
         .trim()
         .replace(/^(\d+(?:\s+\d+\/\d+|\/\d+)?)\s*-\s*([a-zA-Z.]+)/, "$1 $2")
         .replace(/^([¼½¾⅐⅑⅒⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])\s*-\s*([a-zA-Z.]+)/, "$1 $2")
         .replace(/^(\d+(?:\.\d+)?)([a-zA-Z]+)/, "$1 $2");
 
-    const quantity = parseLeadingQuantity(normalized);
-    if (!quantity) return undefined;
+    const parsed = parseLeadingQuantity(normalized);
+    if (!parsed) return undefined;
 
-    const unitToken = quantity.rest.split(/\s+/).find(Boolean);
+    const tokens = parsed.rest.split(/\s+/).filter(Boolean);
+    const unitToken = tokens[0];
     if (!unitToken) return undefined;
     const unit = canonicalizeUnit(unitToken);
     if (!unit) return undefined;
 
-    const alt: AlternativeQuantity = {
-        raw: quantity.raw,
+    const quantity: MeasuredQuantity = {
+        raw: parsed.raw,
         unit,
     };
-    if (quantity.value !== undefined) alt.value = quantity.value;
-    if (quantity.min !== undefined) alt.min = quantity.min;
-    if (quantity.max !== undefined) alt.max = quantity.max;
-    if (quantity.approximate !== undefined) alt.approximate = quantity.approximate;
+    if (parsed.value !== undefined) quantity.value = parsed.value;
+    if (parsed.min !== undefined) quantity.min = parsed.min;
+    if (parsed.max !== undefined) quantity.max = parsed.max;
+    if (parsed.approximate !== undefined) quantity.approximate = parsed.approximate;
+    return {
+        quantity,
+        rest: tokens.slice(1).join(" ").trim(),
+    };
+}
+
+function extractLeadingPlusQuantities(fragment: string): { plusQuantities: MeasuredQuantity[]; rest: string } {
+    let rest = fragment.trim();
+    const plusQuantities: MeasuredQuantity[] = [];
+
+    while (rest.toLowerCase().startsWith("plus ")) {
+        const parsed = parseLeadingMeasuredQuantity(rest.slice(5));
+        if (!parsed) break;
+        plusQuantities.push(parsed.quantity);
+        rest = parsed.rest.trim();
+    }
+
+    return {
+        plusQuantities,
+        rest,
+    };
+}
+
+export function parseAlternativeQuantity(fragment: string): AlternativeQuantity | undefined {
+    const parsed = parseLeadingMeasuredQuantity(fragment);
+    if (!parsed) return undefined;
+
+    const alt: AlternativeQuantity = {
+        raw: parsed.quantity.raw,
+        unit: parsed.quantity.unit,
+    };
+    if (parsed.quantity.value !== undefined) alt.value = parsed.quantity.value;
+    if (parsed.quantity.min !== undefined) alt.min = parsed.quantity.min;
+    if (parsed.quantity.max !== undefined) alt.max = parsed.quantity.max;
+    if (parsed.quantity.approximate !== undefined) alt.approximate = parsed.quantity.approximate;
+
+    const plus = extractLeadingPlusQuantities(parsed.rest);
+    if (plus.plusQuantities.length > 0) {
+        alt.plusQuantities = plus.plusQuantities;
+    }
     return alt;
 }
 
@@ -141,6 +183,14 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
         if (maybeUnit) {
             unit = maybeUnit;
             tail = tailParts.slice(1).join(" ");
+        }
+    }
+
+    if (quantity) {
+        const plus = extractLeadingPlusQuantities(tail);
+        if (plus.plusQuantities.length > 0) {
+            quantity.plusQuantities = plus.plusQuantities;
+            tail = plus.rest;
         }
     }
 

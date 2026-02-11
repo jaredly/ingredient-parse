@@ -1,15 +1,26 @@
 export type Confidence = "high" | "medium" | "low";
 
+export interface MeasuredQuantity {
+    raw: string;
+    value?: number;
+    min?: number;
+    max?: number;
+    approximate?: boolean;
+    unit: string;
+}
+
 export interface Quantity {
     raw: string;
     value?: number;
     min?: number;
     max?: number;
     approximate?: boolean;
+    plusQuantities?: MeasuredQuantity[];
 }
 
-export interface AlternativeQuantity extends Quantity {
+export interface AlternativeQuantity extends Omit<Quantity, "plusQuantities"> {
     unit?: string;
+    plusQuantities?: MeasuredQuantity[];
 }
 
 export interface ParsedIngredient {

@@ -1,6 +1,6 @@
 import type { IngredientLexicon } from "../lexicon";
-import { canonicalizeUnit, parseLeadingQuantity } from "../normalize";
-import { tokenizeIngredientLine } from "../tokenizer";
+import { parseLeadingQuantity } from "../normalize";
+import { parseAlternativeQuantity, tokenizeIngredientLine } from "../tokenizer";
 import type { AlternativeQuantity, ParseCandidate, ParsedIngredient } from "../types";
 
 const CONFIDENCE_RANK: Record<ParsedIngredient["confidence"], number> = {
@@ -119,22 +119,8 @@ function extractAlternativeQuantity(comments: string[]): { alternativeQuantity?:
     for (let i = 0; i < comments.length; i += 1) {
         const comment = comments[i];
         if (!comment) continue;
-        const normalized = comment.replace(/^(\d+(?:\.\d+)?)([a-zA-Z]+)/, "$1 $2").replace(/^([¼½¾⅐⅑⅒⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])([a-zA-Z]+)/, "$1 $2");
-        const quantity = parseLeadingQuantity(normalized);
-        if (!quantity) continue;
-        const unitToken = quantity.rest.split(/\s+/).find(Boolean);
-        if (!unitToken) continue;
-        const unit = canonicalizeUnit(unitToken);
-        if (!unit) continue;
-
-        const alt: AlternativeQuantity = {
-            raw: quantity.raw,
-            unit,
-        };
-        if (quantity.value !== undefined) alt.value = quantity.value;
-        if (quantity.min !== undefined) alt.min = quantity.min;
-        if (quantity.max !== undefined) alt.max = quantity.max;
-        if (quantity.approximate !== undefined) alt.approximate = quantity.approximate;
+        const alt = parseAlternativeQuantity(comment);
+        if (!alt) continue;
         return {
             alternativeQuantity: alt,
             remainingComments: comments.filter((_, idx) => idx !== i),

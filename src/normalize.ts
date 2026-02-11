@@ -44,6 +44,7 @@ export const UNIT_ALIASES: Record<string, string> = {
     tbsp: "tablespoon",
     tbs: "tablespoon",
     "tbs.": "tablespoon",
+    "tbsp.": "tablespoon",
     tbl: "tablespoon",
     tablespoon: "tablespoon",
     tablespoons: "tablespoon",

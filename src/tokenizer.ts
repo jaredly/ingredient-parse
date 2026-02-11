@@ -66,6 +66,8 @@ const MERGEABLE_LEADING_ADJECTIVES = new Set([
     "peeled",
     "cored",
     "chopped",
+    "cubed",
+    "diced",
     "seeded",
     "firm",
     "ripe",
@@ -193,8 +195,9 @@ function splitPrepAndIngredient(fragment: string): {
         .filter(Boolean);
     if (commaTail.length > 0) {
         let cursor = 0;
-        if (startsWithMergeableAdjective(ingredientFragment)) {
+        if (startsWithMergeableAdjective(ingredientFragment) && !hasLikelyIngredientNoun(ingredientFragment)) {
             while (cursor < commaTail.length) {
+                if (hasLikelyIngredientNoun(ingredientFragment)) break;
                 const candidate = commaTail[cursor];
                 if (!candidate) break;
                 if (!startsWithMergeableAdjective(candidate)) break;

@@ -37,15 +37,16 @@ test("parseline", () => {
           "hasLexiconMatch": false,
           "hasQuantity": true,
           "hasUnit": false,
-          "ingredientPrepHintCount": 1,
-          "ingredientWordCount": 5,
-          "prepCount": 0,
+          "ingredientPrepHintCount": 0,
+          "ingredientWordCount": 2,
+          "prepCount": 1,
         },
         "parsed": {
           "alternatives": [],
           "comments": [],
           "confidence": "medium",
-          "ingredient": "ripe mangoes, cored and chopped",
+          "ingredient": "ripe mangoes",
+          "prep": "cored and chopped",
           "quantity": {
             "approximate": false,
             "raw": "7",
@@ -54,7 +55,7 @@ test("parseline", () => {
           "raw": "7 ripe mangoes, cored and chopped",
           "strategy": "lead-amount",
         },
-        "score": 53,
+        "score": 50,
       }
     `);
 });

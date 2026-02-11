@@ -42,6 +42,22 @@ test("keeps descriptor + noun phrase around comma in ingredient", () => {
     expect(parsed.prep).toBeUndefined();
 });
 
+test("keeps prep adjective chain until ingredient noun appears", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("5 cups peeled, cubed, and seeded watermelon");
+
+    expect(parsed.ingredient).toBe("peeled, cubed, and seeded watermelon");
+    expect(parsed.prep).toBeUndefined();
+});
+
+test("does not merge prep adjective once ingredient noun is already present", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("1/2 cup unsalted butter, cubed");
+
+    expect(parsed.ingredient).toBe("unsalted butter");
+    expect(parsed.prep).toBe("cubed");
+});
+
 test("treats drained comma tail as prep", () => {
     const parser = createIngredientParser();
     const parsed = parser.parseLine("1 (20 ounce) can crushed pineapple, drained");

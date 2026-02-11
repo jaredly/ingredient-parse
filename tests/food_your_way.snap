@@ -720,8 +720,7 @@
                    1 | cup        | diced tomatoes       | diced tomatoes                 | 1 cup diced tomatoes
                    1 | cup        | diced                | diced                          | 1 cup diced, cooked chicken meat
                                                                                           - prep: cooked chicken meat
-                   1 | cup        | diced                | diced                          | 1 cup diced, peeled papaya
-                                                                                          - prep: peeled papaya
+                   1 | cup        | diced, peeled papaya | diced, peeled papaya           | 1 cup diced, peeled papaya
                    1 | cup        | cranberries          | dried cranberries              | 1 cup dried cranberries
                    1 | cup        | dry bread crumbs     | dry bread crumbs               | 1 cup dry bread crumbs
                    1 | cup        | dry bread crumbs     | dry bread crumbs               | 1 cup dry bread crumbs, additional melted butter and sugar for garnish (optional)
@@ -1296,15 +1295,18 @@
                                                                                           - prep: peeled, pitted and chopped
                    1 |            | avocado              | ripe avocado                   | 1 ripe avocado, halved and pitted
                                                                                           - prep: halved and pitted
-                   1 |            | avocado, peeled a... | ripe avocado, peeled and pi... | 1 ripe avocado, peeled and pitted
-                   1 |            | avocado, pitted      | ripe avocado, pitted, peeled   | 1 ripe avocado, pitted, peeled
+                   1 |            | avocado              | ripe avocado                   | 1 ripe avocado, peeled and pitted
+                                                                                          - prep: peeled and pitted
+                   1 |            | avocado              | ripe avocado                   | 1 ripe avocado, pitted, peeled
+                                                                                          - prep: pitted, peeled
                    1 |            | banana               | ripe banana                    | 1 ripe banana
                    1 |            | kiwi                 | ripe kiwi                      | 1 ripe kiwi, diced
                                                                                           - prep: diced
                    1 |            | mango                | ripe mango                     | 1 ripe mango
                    1 |            | pear                 | ripe pear                      | 1 ripe pear - peeled, cored, and chopped
                                                                                           - prep: peeled, cored, and chopped
-                   1 |            | persimmon            | ripe persimmon, chopped        | 1 ripe persimmon, chopped
+                   1 |            | persimmon            | ripe persimmon                 | 1 ripe persimmon, chopped
+                                                                                          - prep: chopped
                    1 | scoop      | chocolate-flavore... | chocolate-flavored protein ... | 1 scoop chocolate-flavored protein powder
                    1 | scoop      | vanilla ice cream    | vanilla ice cream              | 1 scoop vanilla ice cream
                    1 | scoop      | vanilla whey prot... | vanilla whey protein powder    | 1 scoop vanilla whey protein powder
@@ -2302,9 +2304,10 @@
                    2 |            | extra large eggs     | extra large eggs               | 2 extra large eggs
                    2 |            | firm green mangoes   | firm green mangoes             | 2 firm green mangoes - peeled, pitted, and cut into matchsticks
                                                                                           - prep: peeled, pitted, and cut into matchsticks
-                   2 | wedge      | firm plums, pitte... | firm plums, pitted and each... | 2 firm plums, pitted and each cut into 4 wedges
-                   2 |            | firm ripe bartlet... | firm ripe Bartlett pears, p... | 2 firm ripe Bartlett pears, peeled, cored, and cut into 1 inch dice
-                                                                                          - prep: and cut into 1 inch dice
+                   2 |            | firm plums           | firm plums                     | 2 firm plums, pitted and each cut into 4 wedges
+                                                                                          - prep: pitted and each cut into 4 wedges
+                   2 |            | firm ripe bartlet... | firm ripe Bartlett pears       | 2 firm ripe Bartlett pears, peeled, cored, and cut into 1 inch dice
+                                                                                          - prep: peeled, cored, and cut into 1 inch dice
                    2 | fluid o... | champagne            | champagne                      | 2 fluid ounces champagne
                    2 | fluid o... | club soda            | club soda                      | 2 fluid ounces club soda
                    2 | fluid o... | gin                  | gin                            | 2 fluid ounces gin
@@ -2483,7 +2486,8 @@
                                                                                           - prep: mashed
                    2 |            | bananas              | ripe bananas                   | 2 ripe bananas, mashed, or more to taste
                                                                                           - prep: mashed
-                   2 |            | bananas              | ripe bananas, peeled           | 2 ripe bananas, peeled
+                   2 |            | bananas              | ripe bananas                   | 2 ripe bananas, peeled
+                                                                                          - prep: peeled
                    2 |            | peaches              | ripe peaches                   | 2 ripe peaches - halved, pitted, and sliced into half moons
                                                                                           - prep: halved, pitted, and sliced into half moons
                    2 |            | persimmons           | ripe persimmons                | 2 ripe persimmons, pureed
@@ -2829,7 +2833,8 @@
                   20 | ounce      | pineapple chunks     | pineapple chunks               | 20 ounces pineapple chunks, drained
                                                                                           - prep: drained
                   20 |            | pitted dates         | pitted dates                   | 20 pitted dates
-                  20 |            | fuyu persimmons      | ripe Fuyu persimmons, peele... | 20 ripe Fuyu persimmons, peeled and coarsely chopped
+                  20 |            | fuyu persimmons      | ripe Fuyu persimmons           | 20 ripe Fuyu persimmons, peeled and coarsely chopped
+                                                                                          - prep: peeled and coarsely chopped
                   24 |            | almonds              | almonds                        | 24 almonds
                   24 | clove      | garlic               | garlic                         | 24 cloves garlic
                   24 |            | kiwis                | kiwis                          | 24 kiwis, peeled and mashed
@@ -3354,8 +3359,10 @@
                                                                                           - prep: quartered and cored
                    4 | pound      | pork spareribs       | pork spareribs                 | 4 pounds pork spareribs
                    4 | pound      | peaches              | sliced peeled peaches          | 4 pounds sliced peeled peaches
-                   4 | piece      | fuyu persimmons      | ripe Fuyu persimmons, chopp... | 4 ripe Fuyu persimmons, chopped into small pieces
-                   4 |            | avocados, peeled ... | ripe avocados, peeled and p... | 4 ripe avocados, peeled and pitted
+                   4 |            | fuyu persimmons      | ripe Fuyu persimmons           | 4 ripe Fuyu persimmons, chopped into small pieces
+                                                                                          - prep: chopped into small pieces
+                   4 |            | avocados             | ripe avocados                  | 4 ripe avocados, peeled and pitted
+                                                                                          - prep: peeled and pitted
                    4 |            | bananas              | ripe bananas                   | 4 ripe bananas, cut into chunks
                                                                                           - prep: cut into chunks
                    4 |            | bananas              | ripe bananas                   | 4 ripe bananas, mashed
@@ -3612,7 +3619,8 @@
                                                                                           - prep: diced
                    7 | ounce      | halloumi cheese      | halloumi cheese                | 7 ounces halloumi cheese, cut into 1-inch slabs
                                                                                           - prep: cut into 1-inch slabs
-                   7 |            | mangoes              | ripe mangoes, cored and cho... | 7 ripe mangoes, cored and chopped
+                   7 |            | mangoes              | ripe mangoes                   | 7 ripe mangoes, cored and chopped
+                                                                                          - prep: cored and chopped
                    7 | tablespoon | brown sugar          | brown sugar                    | 7 tablespoons brown sugar
                    7 | tablespoon | ice-cold water       | ice-cold water                 | 7 tablespoons ice-cold water, or more as needed, divided
                    7 | tablespoon | milk                 | milk                           | 7 tablespoons milk
@@ -4226,7 +4234,8 @@
                  ¹⁄₂ | cup        | unsalted butter      | unsalted butter                | ½ cup unsalted butter
                  ¹⁄₂ | cup        | unsalted butter      | unsalted butter                | ½ cup unsalted butter, at room temperature
                                                                                           - prep: at room temperature
-                 ¹⁄₂ | cup        | unsalted butter      | unsalted butter, cubed         | ½ cup unsalted butter, cubed
+                 ¹⁄₂ | cup        | unsalted butter      | unsalted butter                | ½ cup unsalted butter, cubed
+                                                                                          - prep: cubed
                  ¹⁄₂ | cup        | unsalted butter      | unsalted butter                | ½ cup unsalted butter, frozen
                                                                                           - prep: frozen
                  ¹⁄₂ | cup        | unsalted butter      | unsalted butter                | ½ cup unsalted butter, melted

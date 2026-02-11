@@ -8,6 +8,27 @@ const CONFIDENCE_RANK: Record<ParsedIngredient["confidence"], number> = {
     medium: 2,
     low: 1,
 };
+const ADJECTIVE_OR_HINTS = new Set([
+    "fresh",
+    "thawed",
+    "frozen",
+    "dried",
+    "chopped",
+    "minced",
+    "ground",
+    "small",
+    "medium",
+    "large",
+    "hot",
+    "cold",
+    "ripe",
+    "firm",
+    "soft",
+    "light",
+    "dark",
+    "whole",
+    "lean",
+]);
 
 function deriveConfidence(score: number): ParsedIngredient["confidence"] {
     if (score >= 80) return "high";
@@ -16,6 +37,7 @@ function deriveConfidence(score: number): ParsedIngredient["confidence"] {
 }
 
 function splitAlternatives(raw: string): string[] {
+    const hasLeadQuantity = Boolean(parseLeadingQuantity(raw));
     const parts: string[] = [];
     let start = 0;
     let depth = 0;
@@ -33,6 +55,21 @@ function splitAlternatives(raw: string): string[] {
 
         const ahead = raw.slice(i, i + 4).toLowerCase();
         if (ahead === " or ") {
+            const leftPart = raw.slice(start, i).trim();
+            const rightPart = raw.slice(i + 4).trim();
+            if (!leftPart || !rightPart) continue;
+
+            const rightStartsQuantity = Boolean(parseLeadingQuantity(rightPart));
+            const listLikeLeft = /(?:,|;)\s*$/.test(leftPart);
+            const leftWord = leftPart.split(/\s+/).slice(-1)[0]?.toLowerCase() ?? "";
+            const rightWord = rightPart.split(/\s+/)[0]?.toLowerCase() ?? "";
+            const adjectiveOrAdjective = ADJECTIVE_OR_HINTS.has(leftWord) && ADJECTIVE_OR_HINTS.has(rightWord);
+
+            const shouldSplit = rightStartsQuantity || listLikeLeft || !hasLeadQuantity;
+            if (!shouldSplit || (adjectiveOrAdjective && !rightStartsQuantity)) {
+                continue;
+            }
+
             const part = raw.slice(start, i).trim();
             if (part) parts.push(part);
             start = i + 4;

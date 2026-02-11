@@ -32,3 +32,19 @@ test("keeps adjective-led comma chain for pistachios as ingredient text", () => 
     expect(parsed.ingredient).toBe("unsalted, shelled raw pistachios");
     expect(parsed.prep).toBeUndefined();
 });
+
+test("treats mango comma tail as prep", () => {
+    const parser = createIngredientParser();
+    const parsed = parser.parseLine("1 large mango, peeled and pitted");
+
+    expect(parsed.ingredient).toBe("large mango");
+    expect(parsed.prep).toBe("peeled and pitted");
+});
+
+test("keeps comma-separated ripeness adjectives with ingredient", () => {
+    const parser = createIngredientParser();
+    const parsed = parser.parseLine("1 firm, ripe mango");
+
+    expect(parsed.ingredient).toBe("firm, ripe mango");
+    expect(parsed.prep).toBeUndefined();
+});

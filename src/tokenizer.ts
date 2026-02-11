@@ -29,6 +29,7 @@ const LEADING_ADJECTIVES = new Set([
     "unsalted",
     "salted",
     "raw",
+    "pitted",
     "shelled",
     "peeled",
     "cored",
@@ -51,6 +52,19 @@ const LEADING_ADJECTIVES = new Set([
     "small",
     "medium",
     "whole",
+]);
+const MERGEABLE_LEADING_ADJECTIVES = new Set([
+    "unsalted",
+    "salted",
+    "raw",
+    "pitted",
+    "shelled",
+    "peeled",
+    "cored",
+    "chopped",
+    "seeded",
+    "firm",
+    "ripe",
 ]);
 const PREP_PHRASE_HINTS = [
     /^for\b/i,
@@ -81,6 +95,19 @@ function startsWithAdjective(fragment: string): boolean {
     if (!first) return false;
     if (LEADING_ADJECTIVES.has(first)) return true;
     if ((first === "and" || first === "or") && second && LEADING_ADJECTIVES.has(second)) return true;
+    return false;
+}
+
+function startsWithMergeableAdjective(fragment: string): boolean {
+    const words = fragment
+        .trim()
+        .split(/\s+/)
+        .map((w) => w.toLowerCase());
+    const first = words[0];
+    const second = words[1];
+    if (!first) return false;
+    if (MERGEABLE_LEADING_ADJECTIVES.has(first)) return true;
+    if ((first === "and" || first === "or") && second && MERGEABLE_LEADING_ADJECTIVES.has(second)) return true;
     return false;
 }
 
@@ -122,11 +149,11 @@ function splitPrepAndIngredient(fragment: string): {
         .filter(Boolean);
     if (commaTail.length > 0) {
         let cursor = 0;
-        if (startsWithAdjective(ingredientFragment)) {
+        if (startsWithMergeableAdjective(ingredientFragment)) {
             while (cursor < commaTail.length) {
                 const candidate = commaTail[cursor];
                 if (!candidate) break;
-                if (!startsWithAdjective(candidate)) break;
+                if (!startsWithMergeableAdjective(candidate)) break;
                 ingredientFragment = `${ingredientFragment}, ${candidate}`.trim();
                 cursor += 1;
             }

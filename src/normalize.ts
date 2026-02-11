@@ -1,0 +1,215 @@
+const UNICODE_FRACTIONS: Record<string, number> = {
+    "¼": 1 / 4,
+    "½": 1 / 2,
+    "¾": 3 / 4,
+    "⅐": 1 / 7,
+    "⅑": 1 / 9,
+    "⅒": 1 / 10,
+    "⅓": 1 / 3,
+    "⅔": 2 / 3,
+    "⅕": 1 / 5,
+    "⅖": 2 / 5,
+    "⅗": 3 / 5,
+    "⅘": 4 / 5,
+    "⅙": 1 / 6,
+    "⅚": 5 / 6,
+    "⅛": 1 / 8,
+    "⅜": 3 / 8,
+    "⅝": 5 / 8,
+    "⅞": 7 / 8,
+};
+
+const NUMBER_WORDS: Record<string, number> = {
+    a: 1,
+    an: 1,
+    one: 1,
+    two: 2,
+    three: 3,
+    four: 4,
+    five: 5,
+    six: 6,
+    seven: 7,
+    eight: 8,
+    nine: 9,
+    ten: 10,
+    eleven: 11,
+    twelve: 12,
+};
+
+export const UNIT_ALIASES: Record<string, string> = {
+    c: "cup",
+    "c.": "cup",
+    cup: "cup",
+    cups: "cup",
+    tbsp: "tablespoon",
+    tbs: "tablespoon",
+    "tbs.": "tablespoon",
+    tbl: "tablespoon",
+    tablespoon: "tablespoon",
+    tablespoons: "tablespoon",
+    tsp: "teaspoon",
+    "tsp.": "teaspoon",
+    teaspoon: "teaspoon",
+    teaspoons: "teaspoon",
+    oz: "ounce",
+    "oz.": "ounce",
+    ounce: "ounce",
+    ounces: "ounce",
+    lb: "pound",
+    lbs: "pound",
+    pound: "pound",
+    pounds: "pound",
+    g: "gram",
+    gram: "gram",
+    grams: "gram",
+    kg: "kilogram",
+    kilogram: "kilogram",
+    kilograms: "kilogram",
+    ml: "milliliter",
+    milliliter: "milliliter",
+    milliliters: "milliliter",
+    l: "liter",
+    liter: "liter",
+    liters: "liter",
+    pinch: "pinch",
+    pinches: "pinch",
+    drop: "drop",
+    drops: "drop",
+    can: "can",
+    cans: "can",
+    package: "package",
+    packages: "package",
+    jar: "jar",
+    jars: "jar",
+    stick: "stick",
+    sticks: "stick",
+    clove: "clove",
+    cloves: "clove",
+    bunch: "bunch",
+    bunches: "bunch",
+    sprig: "sprig",
+    sprigs: "sprig",
+};
+
+export function normalizeText(input: string): string {
+    return input
+        .replace(/[‐‑‒–—]/g, "-")
+        .replace(/\s+/g, " ")
+        .trim();
+}
+
+export function normalizeForLookup(input: string): string {
+    return input
+        .toLowerCase()
+        .replace(/[^a-z0-9\s-]/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+}
+
+function parseFractionToken(token: string): number | undefined {
+    if (UNICODE_FRACTIONS[token] !== undefined) {
+        return UNICODE_FRACTIONS[token];
+    }
+
+    const fractionMatch = token.match(/^(\d+)\/(\d+)$/);
+    if (fractionMatch) {
+        const numerator = Number(fractionMatch[1]);
+        const denominator = Number(fractionMatch[2]);
+        if (denominator !== 0) {
+            return numerator / denominator;
+        }
+    }
+
+    if (NUMBER_WORDS[token] !== undefined) {
+        return NUMBER_WORDS[token];
+    }
+
+    const numeric = Number(token);
+    if (Number.isFinite(numeric)) {
+        return numeric;
+    }
+
+    return undefined;
+}
+
+export function parseLeadingQuantity(fragment: string): {
+    raw: string;
+    value?: number;
+    min?: number;
+    max?: number;
+    approximate?: boolean;
+    rest: string;
+} | null {
+    const input = normalizeText(fragment);
+    if (!input) return null;
+
+    const approx = /^(about|approx\.?|approximately)\s+/i;
+    let remaining = input;
+    let approximate = false;
+    if (approx.test(remaining)) {
+        remaining = remaining.replace(approx, "");
+        approximate = true;
+    }
+
+    const tokens = remaining.split(" ");
+    const t0 = tokens[0]?.toLowerCase() ?? "";
+    const t1 = tokens[1]?.toLowerCase() ?? "";
+
+    const rangeMatch = t0.match(/^(\d+(?:\.\d+)?)\s*[-to]+\s*(\d+(?:\.\d+)?)$/i);
+    if (rangeMatch) {
+        const min = Number(rangeMatch[1]);
+        const max = Number(rangeMatch[2]);
+        const raw = t0;
+        return {
+            raw,
+            min,
+            max,
+            approximate,
+            rest: tokens.slice(1).join(" ").trim(),
+        };
+    }
+
+    const dashFraction = t0.match(/^(\d+)\s*-\s*(\d+\/\d+)$/);
+    if (dashFraction) {
+        const [, leftRaw, rightRaw] = dashFraction;
+        if (!rightRaw) return null;
+        const left = Number(leftRaw);
+        const right = parseFractionToken(rightRaw);
+        if (right !== undefined) {
+            return {
+                raw: t0,
+                value: left + right,
+                approximate,
+                rest: tokens.slice(1).join(" ").trim(),
+            };
+        }
+    }
+
+    const v0 = parseFractionToken(t0);
+    const v1 = parseFractionToken(t1);
+
+    if (v0 !== undefined && t1 && t1.includes("/") && v1 !== undefined && Number.isInteger(v0)) {
+        return {
+            raw: `${tokens[0]} ${tokens[1]}`,
+            value: v0 + v1,
+            approximate,
+            rest: tokens.slice(2).join(" ").trim(),
+        };
+    }
+
+    if (v0 !== undefined) {
+        return {
+            raw: t0,
+            value: v0,
+            approximate,
+            rest: tokens.slice(1).join(" ").trim(),
+        };
+    }
+
+    return null;
+}
+
+export function canonicalizeUnit(token: string): string | undefined {
+    const key = token.toLowerCase().replace(/[^a-z.]/g, "");
+    return UNIT_ALIASES[key];
+}

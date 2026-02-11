@@ -14,6 +14,7 @@ export interface IngredientTokens {
     };
     unit?: string;
     alternativeQuantity?: AlternativeQuantity;
+    commentQuantities?: AlternativeQuantity[];
     ingredientFragment: string;
     prepFragments: string[];
     comments: string[];
@@ -186,6 +187,13 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
         }
     }
 
+    const orMoreMatch = tail.match(/^or more\b/i);
+    const preComments: string[] = [];
+    if (orMoreMatch) {
+        preComments.push("or more");
+        tail = tail.slice(orMoreMatch[0].length).trim();
+    }
+
     if (quantity) {
         const plus = extractLeadingPlusQuantities(tail);
         if (plus.plusQuantities.length > 0) {
@@ -206,18 +214,39 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
                 ingredientFragment = words.slice(1).join(" ");
             }
         }
+
+        if (!unit && words.length > 1) {
+            const secondWord = words[1];
+            const secondAsUnit = secondWord ? canonicalizeUnit(secondWord) : undefined;
+            if (secondAsUnit) {
+                unit = `${firstWord?.toLowerCase() ?? ""} ${secondAsUnit}`.trim();
+                ingredientFragment = words.slice(2).join(" ");
+            }
+        }
     }
     ingredientFragment = ingredientFragment.replace(/^of\s+/i, "").trim();
+
+    const commentQuantities: AlternativeQuantity[] = [];
+    const remainingComments: string[] = [];
+    for (const comment of prepSplit.comments) {
+        const parsed = parseAlternativeQuantity(comment);
+        if (parsed) {
+            commentQuantities.push(parsed);
+        } else {
+            remainingComments.push(comment);
+        }
+    }
 
     const result: IngredientTokens = {
         raw,
         normalized: normalizeForLookup(normalized),
         ingredientFragment,
         prepFragments: prepSplit.prepFragments,
-        comments: prepSplit.comments,
+        comments: [...preComments, ...remainingComments],
     };
     if (quantity) result.quantity = quantity;
     if (unit) result.unit = unit;
     if (alternativeQuantity) result.alternativeQuantity = alternativeQuantity;
+    if (commentQuantities.length > 0) result.commentQuantities = commentQuantities;
     return result;
 }

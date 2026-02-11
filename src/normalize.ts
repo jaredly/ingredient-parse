@@ -60,6 +60,8 @@ export const UNIT_ALIASES: Record<string, string> = {
     lbs: "pound",
     pound: "pound",
     pounds: "pound",
+    pund: "pound",
+    punds: "pound",
     g: "gram",
     gram: "gram",
     grams: "gram",
@@ -178,6 +180,7 @@ export function parseLeadingQuantity(fragment: string): {
     const t0 = tokens[0]?.toLowerCase() ?? "";
     const t1 = tokens[1]?.toLowerCase() ?? "";
     const t2 = tokens[2]?.toLowerCase() ?? "";
+    const t3 = tokens[3]?.toLowerCase() ?? "";
 
     const rangeInToken = t0.match(/^(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)$/);
     if (rangeInToken) {
@@ -196,6 +199,16 @@ export function parseLeadingQuantity(fragment: string): {
     const t0Numeric = Number(t0);
     const t2Numeric = Number(t2);
     if (Number.isFinite(t0Numeric) && t1 === "to" && Number.isFinite(t2Numeric)) {
+        const fractionalTail = parseFractionToken(t3);
+        if (fractionalTail !== undefined && fractionalTail < 1) {
+            return {
+                raw: `${tokens[0]} ${tokens[1]} ${tokens[2]} ${tokens[3]}`,
+                min: t0Numeric,
+                max: t2Numeric + fractionalTail,
+                approximate,
+                rest: tokens.slice(4).join(" ").trim(),
+            };
+        }
         return {
             raw: `${tokens[0]} ${tokens[1]} ${tokens[2]}`,
             min: t0Numeric,

@@ -112,7 +112,7 @@ function scoreFromFacts(params: {
 
 function isCountLikeUnit(unit: string | undefined): boolean {
     if (!unit) return true;
-    return ["package", "can", "jar", "bottle", "stick", "clove", "bunch", "sprig"].includes(unit);
+    return ["package", "can", "jar", "bottle", "bag", "ball", "stick", "clove", "bunch", "sprig", "pinch"].includes(unit);
 }
 
 function extractAlternativeQuantity(comments: string[]): { alternativeQuantity?: AlternativeQuantity; remainingComments: string[] } {
@@ -140,20 +140,28 @@ export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon): Pa
     if (tokens.ingredientFragment) parsed.ingredient = tokens.ingredientFragment;
     const prep = tokens.prepFragments.join(", ");
     if (prep) parsed.prep = prep;
-    let alternativeQuantity = tokens.alternativeQuantity;
+    const parsedAltQuantities: AlternativeQuantity[] = [];
+    if (tokens.alternativeQuantity) parsedAltQuantities.push(tokens.alternativeQuantity);
+    if (tokens.commentQuantities) parsedAltQuantities.push(...tokens.commentQuantities);
+
     let remainingComments = tokens.comments;
-    if (!alternativeQuantity) {
+    if (parsedAltQuantities.length === 0) {
         const extracted = extractAlternativeQuantity(tokens.comments);
-        alternativeQuantity = extracted.alternativeQuantity;
+        if (extracted.alternativeQuantity) parsedAltQuantities.push(extracted.alternativeQuantity);
         remainingComments = extracted.remainingComments;
     }
 
     parsed.comments = remainingComments;
-    if (alternativeQuantity) {
-        if (tokens.quantity && isCountLikeUnit(parsed.unit)) {
-            parsed.unitQuantity = alternativeQuantity;
+    if (parsedAltQuantities.length > 0) {
+        const firstAlt = parsedAltQuantities[0];
+        if (!firstAlt) {
+            // no-op
+        } else if (tokens.quantity && isCountLikeUnit(parsed.unit)) {
+            parsed.unitQuantity = firstAlt;
+            const secondAlt = parsedAltQuantities[1];
+            if (secondAlt) parsed.alternativeQuantity = secondAlt;
         } else {
-            parsed.alternativeQuantity = alternativeQuantity;
+            parsed.alternativeQuantity = firstAlt;
         }
     }
 

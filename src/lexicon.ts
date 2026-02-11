@@ -44,7 +44,7 @@ function normalizeTerm(term: string): string {
         .trim();
 }
 
-export function loadLexicon(repoRoot: string): IngredientLexicon {
+export function loadLexicon(): IngredientLexicon {
     const txtPath = join(import.meta.dirname, "ingredients.txt");
 
     const txtValues = readFileSync(txtPath, "utf8").split(/\r?\n/).filter(Boolean);

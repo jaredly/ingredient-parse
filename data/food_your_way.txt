@@ -1,0 +1,3220 @@
+with-ids
+1 (.25 ounce) envelope unflavored gelatin ::: 258
+1 (.25 ounce) package unflavored gelatin ::: 493
+1 (.6 ounce) package sugar-free lime Jell-O® ::: 442
+1 (0.6 ounce) cake compressed fresh yeast ::: 150
+1 (1 1/4 pound) pork tenderloin, trimmed of silver skin, salt and ground black pepper ::: 770
+1 (1 inch) piece fresh ginger root ::: 742
+1 (1 ounce) package taco seasoning mix ::: 800
+1 (1 pound) package frozen pepper and onion stir fry mix ::: 837
+1 (1.25 ounce) package taco seasoning mix ::: 822 836
+1 (1.41 ounce) package sazon seasoning with achiote, vegetable oil as needed ::: 760
+1 (1.5 fluid ounce) jigger bourbon whiskey ::: 721
+1 (1.5 fluid ounce) jigger cake-flavored vodka ::: 732
+1 (1.5 fluid ounce) jigger vodka ::: 296
+1 (1.75 ounce) package fruit pectin (such as Sure-Jell®) ::: 429
+1 (1.75 ounce) package powdered fruit pectin ::: 479
+1 (10 ounce) bag baby spinach leaves, rinsed and drained ::: 499
+1 (10 ounce) bag mixed field greens ::: 441
+1 (10 ounce) can mandarin oranges, drained ::: 530
+1 (10 ounce) can sweetened condensed milk ::: 709
+1 (10 ounce) jar maraschino cherries ::: 173 193
+1 (10 ounce) jar maraschino cherries, drained, toothpicks ::: 161 754
+1 (10 ounce) package finely shredded cabbage ::: 690
+1 (10 ounce) package frozen blueberries(such as Cascadian Farm®), thawed and drained ::: 368
+1 (10 ounce) package frozen pineapple chunks ::: 646
+1 (10 ounce) package mixed baby greens ::: 443
+1 (10 ounce) package round angel food cake, cut into 3 layers, Seasonal berries ::: 753
+1 (10 ounce) package spring lettuce mix ::: 722
+1 (10 pound) fully-cooked, bone-in ham ::: 161 754
+1 (10.5 ounce) can beef broth ::: 823
+1 (10.5 ounce) package miniature marshmallows ::: 746
+1 (11 ounce) can mandarin orange segments ::: 315
+1 (11 ounce) can mandarin oranges, drained ::: 326
+1 (11 ounce) can whole kernel corn ::: 837
+1 (11 ounce) can whole kernel sweet corn, drained ::: 817
+1 (12 fluid ounce) can evaporated milk ::: 266 361 781
+1 (12 fluid ounce) can or bottle lemon-lime flavored carbonated beverage ::: 731
+1 (12 ounce) bag fresh cranberries, rinsed and sorted ::: 517
+1 (12 ounce) can mango nectar ::: 671
+1 (12 ounce) can pineapple chunks, drained and juice reserved ::: 738
+1 (12 ounce) container frozen whipped topping, thawed ::: 202 285 737
+1 (12 ounce) jar cherry preserves ::: 182
+1 (12 ounce) package Arborio rice ::: 235
+1 (12 ounce) package fresh cranberries ::: 236 440
+1 (12 ounce) package vanilla wafers, crushed ::: 183 186
+1 (12 pound) bone-in ham ::: 731
+1 (14 ounce) can coconut milk ::: 183 648
+1 (14 ounce) can sweetened condensed milk ::: 13 44 75 106 183 186 199 202 361 391 596
+1 (14 ounce) package individually wrapped caramels, unwrapped ::: 20 51 82 113
+1 (14 ounce) round 4 1/4-inch diameter round Brie cheese ::: 212
+1 (14.1 ounce) package 9-inch pie crusts ::: 541
+1 (14.1 ounce) package pastry for a 9-inch double-crust pie ::: 18 49 80 111
+1 (14.1 ounce) package pastry for a double-crust 9-inch pie ::: 352
+1 (14.5 ounce) can chicken broth ::: 306 751
+1 (14.5 ounce) can low-sodium beef broth ::: 777
+1 (15 ounce) can black beans (such as Bush's®), rinsed and drained ::: 817
+1 (15 ounce) can black beans ::: 565
+1 (15 ounce) can chicken broth ::: 565
+1 (15 ounce) can chili with beans (Optional) ::: 565
+1 (15 ounce) can crushed pineapple with juice ::: 187
+1 (15 ounce) can crushed pineapple, drained ::: 202 603 758
+1 (15 ounce) can crushed pineapple, drained with juice reserved ::: 194
+1 (15 ounce) can diced tomatoes with jalapeno peppers ::: 565
+1 (15 ounce) can kidney beans ::: 565
+1 (15 ounce) can kidney beans, drained ::: 836
+1 (15 ounce) can peaches ::: 362
+1 (15 ounce) can peaches in heavy syrup ::: 399
+1 (15 ounce) can pineapple chunks with juice ::: 159
+1 (15 ounce) can pinto beans ::: 565
+1 (15 ounce) can pinto beans, drained ::: 836
+1 (15 ounce) can pitted dark cherries packed in water ::: 201
+1 (15 ounce) can seasoned diced tomatoes ::: 565
+1 (15 ounce) can sliced peaches with juice ::: 159
+1 (15 ounce) container ricotta cheese ::: 234
+1 (15 ounce) package double crust ready-to-use pie crust ::: 168
+1 (15 ounce) package ready-to-use refrigerated pie crust ::: 402
+1 (15.25 ounce) can crushed pineapple ::: 266
+1 (15.25 ounce) can peaches ::: 381
+1 (15.25 ounce) can pear halves in juice ::: 442
+1 (15.25 ounce) can sliced pineapple, drained with juice reserved ::: 164 769
+1 (15.25 ounce) package lemon cake mix ::: 338
+1 (15.25 ounce) package white cake mix ::: 172 275
+1 (15.25 ounce) package yellow cake mix ::: 156 315 358 741
+1 (16 fl oz) bottle pomegranate juice ::: 519
+1 (16 inch) French baguette, cut into 1/2 inch pieces ::: 785
+1 (16 ounce) bottle Catalina salad dressing ::: 836
+1 (16 ounce) can crushed pineapple ::: 757
+1 (16 ounce) can crushed pineapple, drained and juice reserved ::: 773
+1 (16 ounce) can jellied cranberry sauce ::: 771
+1 (16 ounce) can pineapple chunks, drained with juice reserved ::: 773
+1 (16 ounce) can pitted sour cherries, drained with liquid reserved ::: 160
+1 (16 ounce) can refried beans ::: 800 822
+1 (16 ounce) can refrigerated buttermilk biscuit dough (such as Pillsbury Grands!®) ::: 371
+1 (16 ounce) can stewed prunes ::: 490
+1 (16 ounce) container frozen whipped topping, thawed ::: 603
+1 (16 ounce) container sour cream ::: 599
+1 (16 ounce) container whipped topping (such as Cool Whip®) ::: 773
+1 (16 ounce) jar maraschino cherries, drained ::: 603
+1 (16 ounce) jar sour cherry preserves ::: 160
+1 (16 ounce) package Rosa Marina (orzo) pasta ::: 773
+1 (16 ounce) package acini di pepe pasta ::: 309 728
+1 (16 ounce) package angel food cake mix ::: 737
+1 (16 ounce) package corn chips ::: 836
+1 (16 ounce) package fresh strawberries, sliced ::: 374 674 767
+1 (16 ounce) package frozen peach slices ::: 393
+1 (16 ounce) package refrigerated pizza crust dough ::: 445
+1 (16.5 ounce) can pitted Bing cherries, drained, juice reserved ::: 194
+1 (16.5 ounce) package refrigerated sliceable sugar cookies, sliced ::: 641
+1 (17.25 ounce) package frozen puff pastry sheets, thawed ::: 11 42 73 104
+1 (18.25 ounce) box yellow cake mix ::: 390 682
+1 (18.25 ounce) package pineapple cake mix (such as Duncan Hines® Pineapple Supreme) ::: 729
+1 (18.25 ounce) package white cake mix ::: 372
+1 (18.25 ounce) package yellow cake mix ::: 185 353 764
+1 (2 ounce) can sliced black olives ::: 831
+1 (2 ounce) package dry pectin ::: 360
+1 (2 ounce) package powdered fruit pectin ::: 146 425
+1 (2 pound) butternut squash ::: 436
+1 (2 pound) frozen whole ham ::: 757
+1 (2.25 ounce) can black olives - drained and finely chopped ::: 800
+1 (20 ounce) can DOLE® Crushed Pineapple, undrained ::: 753
+1 (20 ounce) can DOLE® Pineapple Slices ::: 752
+1 (20 ounce) can crushed pineapple ::: 729
+1 (20 ounce) can crushed pineapple with juice ::: 315 727 737 744 750 764
+1 (20 ounce) can crushed pineapple, drained ::: 185 309 728 734 761 771 772
+1 (20 ounce) can pineapple chunks ::: 772
+1 (20 ounce) can pineapple chunks, drained ::: 161 754
+1 (20 ounce) can pineapple chunks, drained thoroughly ::: 746
+1 (20 ounce) can pineapple chunks, drained, skewers ::: 774
+1 (20 ounce) can pineapple rings in heavy syrup ::: 731
+1 (20 ounce) can sliced pineapple ::: 157 739 745
+1 (21 ounce) can apple pie filling ::: 28 59 90 121
+1 (21 ounce) can cherry pie filling ::: 185 195 204
+1 (24 ounce) container sour cream ::: 746
+1 (28 ounce) can crushed tomatoes ::: 619 837
+1 (28 ounce) can tomatillos ::: 823
+1 (29 ounce) can sliced canned peaches, drained ::: 386
+1 (29 ounce) can sliced peaches ::: 385 387
+1 (29 ounce) can sliced peaches in heavy syrup, undrained ::: 390
+1 (29 ounce) can sliced peaches in light syrup ::: 375
+1 (29 ounce) can sliced peaches, drained ::: 357 396
+1 (29 ounce) can sliced peaches, drained and syrup reserved ::: 365
+1 (3 ounce) package cream cheese ::: 194
+1 (3 ounce) package non-instant vanilla pudding mix ::: 365
+1 (3 ounce) package reduced-fat cream cheese, softened ::: 442
+1 (3 ounce) package watermelon flavored Jell-O® ::: 285
+1 (3 ounce) pouch liquid pectin ::: 706
+1 (3 pound) bone-in pork shoulder roast ::: 527
+1 (3 pound) boneless pork loin, cubed ::: 775
+1 (3 pound) package country-style pork ribs ::: 649
+1 (3 pound) salmon fillet ::: 318
+1 (3 pound) whole chicken, backbone removed, kosher salt and ground black pepper to taste ::: 331
+1 (3.4 ounce) package instant vanilla pudding ::: 753
+1 (3.5 ounce) package instant vanilla pudding mix ::: 156 166 315 741
+1 (30 ounce) can fruit cocktail, drained thoroughly ::: 746
+1 (4 ounce) ball burrata cheese ::: 562
+1 (4 ounce) can diced green chiles, drained ::: 822
+1 (4 ounce) jar cherries ::: 157 745
+1 (4 ounce) jar chopped maraschino cherries ::: 731
+1 (4 ounce) jar maraschino cherries ::: 156 741
+1 (4 ounce) jar maraschino cherries, drained ::: 164 769
+1 (4 ounce) jar maraschino cherries, drained and chopped ::: 186
+1 (4 ounce) jar maraschino cherries, drained and halved ::: 773
+1 (4 ounce) package crumbled feta cheese ::: 265
+1 (4 pound) boneless leg of lamb, rolled and tied ::: 223
+1 (4 pound) boneless pork loin roast, butterflied ::: 492
+1 (4 pound) pork shoulder roast ::: 721
+1 (4 pound) whole chicken, cut into 8 pieces, salt and pepper to taste ::: 201
+1 (5 inch) fresh rosemary sprig ::: 236
+1 (5 ounce) package baby spinach ::: 524
+1 (5 ounce) package instant vanilla pudding mix ::: 596
+1 (5 pound) honeydew melon, quartered and seeded ::: 273
+1 (5.3 ounce) container low-fat vanilla Greek yogurt ::: 667
+1 (6 fluid ounce) container liquid pectin ::: 504
+1 (6 ounce) can pineapple juice ::: 714
+1 (6 ounce) container fresh raspberries ::: 374 674 767
+1 (6 ounce) container plain yogurt ::: 180
+1 (6 ounce) package cherry Jell-O® ::: 194
+1 (6 ounce) package orange flavored Jell-O® mix ::: 326
+1 (6 pound) fully-cooked, bone-in ham ::: 724
+1 (64 fluid ounce) bottle apple cider ::: 7 38 69 100
+1 (7 ounce) can green salsa ::: 651
+1 (750 milliliter) bottle Chardonnay wine ::: 653
+1 (750 milliliter) bottle vodka (such as Stolichnaya®) ::: 749
+1 (8 ounce) ball fresh mozzarella, thinly sliced ::: 392
+1 (8 ounce) bottle Ranch-style salad dressing ::: 798
+1 (8 ounce) can crushed pineapple ::: 648 759
+1 (8 ounce) can crushed pineapple in its own juice ::: 792
+1 (8 ounce) can crushed pineapple, drained ::: 326 626 755
+1 (8 ounce) can mandarin oranges, drained thoroughly ::: 746
+1 (8 ounce) can pineapple chunks, drained with juice reserved ::: 770
+1 (8 ounce) can pineapple chunks, juice reserved ::: 765
+1 (8 ounce) can pineapple rings ::: 156 741
+1 (8 ounce) can tomato sauce ::: 619
+1 (8 ounce) can unsweetened crushed pineapple, drained ::: 661
+1 (8 ounce) container frozen whipped topping, thawed ::: 309 315 596 728
+1 (8 ounce) container sour cream ::: 800
+1 (8 ounce) container vanilla yogurt ::: 175
+1 (8 ounce) package Neufchatel cheese ::: 657
+1 (8 ounce) package PHILADELPHIA Cream Cheese, softened ::: 641
+1 (8 ounce) package baby spinach leaves ::: 322
+1 (8 ounce) package cream cheese ::: 188 233 372
+1 (8 ounce) package cream cheese, at room temperature ::: 596
+1 (8 ounce) package cream cheese, softened ::: 192 195 333 365 642 763
+1 (8 ounce) package feta cheese, crumbled ::: 255
+1 (8 ounce) package fresh mozzarella cheese, cut into small pieces ::: 259
+1 (8 ounce) salmon fillet, salt and ground black pepper to taste ::: 328
+1 (8.5 ounce) package coleslaw mix ::: 758
+1 (9 inch) baked pastry shell, cooled ::: 588
+1 (9 inch) double-crust pie pastry, thawed ::: 2 33 64 95
+1 (9 inch) frozen pie crust ::: 136
+1 (9 inch) graham cracker crust ::: 404
+1 (9 inch) pie crust pastry ::: 403 412
+1 (9 inch) pie crust, baked ::: 202 286
+1 (9 inch) pie shell ::: 19 50 81 112 190
+1 (9 inch) pie shell, baked ::: 397
+1 (9 inch) prepared graham cracker crust ::: 195 285
+1 (9 inch) unbaked pie crust ::: 406 415 416
+1 (9 inch) unbaked pie shell ::: 421
+1 (9 inch) unbaked single pie crust ::: 413
+1 (9 ounce) can crushed pineapple ::: 776
+1 (9 ounce) package yellow cake mix ::: 387 752
+1 1 (9 inch) unbaked pie crust (see footnote for recipe link) ::: 196
+1 13-ounce jar with lid ::: 231
+1 Bartlett or Anjou pear ::: 509
+1 Bosc pear, cored and sliced ::: 441
+1 Bosc pear, thinly sliced ::: 445
+1 English (seedless) cucumber, peeled and diced ::: 292
+1 French baguette, cut into 1/2 inch slices ::: 234
+1 Fuyu persimmon, peeled and cored ::: 514 554
+1 Fuyu persimmon, peeled and sliced into 1/4-inch rounds ::: 566
+1 Fuyu persimmon, stem removed and sliced into rounds ::: 562
+1 Golden Delicious apple, cored and chopped ::: 22 53 84 115
+1 Granny Smith apple - peeled, cored and coarsely shredded ::: 148
+1 Hachiya persimmon, peeled ::: 552
+1 Roma tomato, chopped ::: 794
+1 Roma tomato, seeded and finely chopped ::: 644
+1 apple - peeled, cored and diced ::: 440 444
+1 apple - peeled, cored and shredded ::: 130 454
+1 apple - peeled, cored, and sliced ::: 128 650
+1 apple, diced ::: 443
+1 apple, roughly chopped ::: 640
+1 avocado - peeled, pitted and diced ::: 780 793 798 815 829 837
+1 avocado - peeled, pitted and sliced ::: 823 824
+1 avocado - peeled, pitted, and chopped ::: 292
+1 avocado - peeled, pitted, and cubed ::: 816
+1 avocado - peeled, pitted, and diced ::: 705 825
+1 avocado - peeled, pitted, and sliced ::: 802
+1 avocado, diced ::: 838
+1 avocado, halved and pitted ::: 809 830
+1 avocado, peeled and chopped ::: 826
+1 avocados - peeled, pitted, and cubed ::: 836
+1 banana ::: 167 232 594 595 622 628 650
+1 banana, broken into chunks ::: 355 597 602 640 687
+1 banana, chopped ::: 648 663
+1 banana, cut into chunks ::: 813
+1 banana, peeled and sliced ::: 782
+1 banana, sliced ::: 395 808
+1 banana, sliced into 1/8-inch thick diagonals, avocado oil cooking spray ::: 608
+1 bay leaf ::: 322 555
+1 bunch Swiss chard, stems and center ribs cut out and chopped together, leaves coarsely chopped separately ::: 340
+1 bunch fresh cilantro, chopped ::: 823
+1 bunch green onions, chopped ::: 836
+1 bunch green onions, finely chopped ::: 800
+1 bunch kale, torn into bite-sized pieces ::: 833
+1 bunch lacinato (dinosaur) kale, washed and sliced thin ::: 662
+1 bunch scallions, trimmed and sliced into 1/2-inch lengths ::: 738
+1 butternut squash - peeled and cut into cubes, seeds removed and reserved ::: 520
+1 cantaloupe - peeled, seeded and cubed ::: 288
+1 cantaloupe - seeded, peeled, and sliced (Optional) ::: 268
+1 cantaloupe ::: 286
+1 cantaloupe, halved and seeded ::: 271
+1 carrot, diced ::: 14 45 76 107
+1 carrot, grated ::: 147
+1 chipotle peppers in adobo sauce, or more to taste ::: 775
+1 cinnamon stick ::: 169 419
+1 clove garlic ::: 826
+1 clove garlic, chopped ::: 292 433
+1 clove garlic, crushed ::: 672 679 825
+1 clove garlic, grated, salt and ground black pepper to taste ::: 310
+1 clove garlic, minced (Optional) ::: 756
+1 clove garlic, minced ::: 238 308 398 506 534 649 668 692 708 765 777 783 795
+1 clove garlic, sliced ::: 523
+1 cooked turkey liver, finely chopped ::: 22 53 84 115
+1 cube chicken bouillon ::: 672
+1 cube vegetable bouillon ::: 535
+1 cucumber, cut into 1/2 inch cubes ::: 794
+1 cucumber, cut into thin spears ::: 828
+1 cucumber, peeled and sliced ::: 824
+1 cucumber, sliced ::: 349
+1 cup 151 proof rum (such as Bacardi®) ::: 725
+1 cup Almond Breeze Vanilla almondmilk ::: 635
+1 cup Optional: Ice cream or lightly sweetened whipped cream ::: 1 32 63 94
+1 cup Original Bisquick® mix ::: 357
+1 cup all-purpose flour ::: 4 35 66 97 131 152 163 213 306 370 385 386 399 413 423 459 462 464 475 486 560 564 578 579 736
+1 cup all-purpose flour, or as needed ::: 481
+1 cup all-purpose flour, ⅝ cup white sugar ::: 483
+1 cup almond macaroon crumbs ::: 189
+1 cup apple cider ::: 160
+1 cup apples ::: 395
+1 cup banana, mashed ::: 616
+1 cup basmati rice ::: 792
+1 cup black beans, drained and rinsed ::: 522
+1 cup blanched almond flour ::: 418
+1 cup blueberries ::: 232 510
+1 cup boiling water ::: 442
+1 cup brandy ::: 374 674 767
+1 cup brown sugar ::: 6 11 37 42 68 73 99 104 131 135 144 148 164 170 544 551 724 730 736 769
+1 cup butter ::: 13 44 75 106 188 197 220 567
+1 cup butter or margarine, softened ::: 373
+1 cup butter, cut into chunks ::: 496
+1 cup butter, softened ::: 192 423 556 590 643
+1 cup buttermilk ::: 220 228 457 476
+1 cup candied cherries, halved ::: 192
+1 cup candied mixed fruit peel ::: 187
+1 cup canned figs with juice, chopped ::: 228
+1 cup canola oil ::: 605
+1 cup carrot strips ::: 765
+1 cup cashews ::: 444
+1 cup cherry tomatoes, halved ::: 788 827
+1 cup chicken stock ::: 149
+1 cup chilled heavy cream ::: 258
+1 cup chopped black walnuts ::: 626
+1 cup chopped carrot ::: 650
+1 cup chopped cranberries ::: 319
+1 cup chopped dried mixed fruit ::: 440
+1 cup chopped fresh cilantro ::: 265
+1 cup chopped fresh cilantro, or to taste ::: 398 692
+1 cup chopped fresh figs ::: 205 220
+1 cup chopped fresh mint ::: 274
+1 cup chopped fresh pineapple ::: 742
+1 cup chopped fresh strawberries ::: 789
+1 cup chopped kiwi fruit ::: 648 657
+1 cup chopped mango ::: 711
+1 cup chopped onion ::: 22 53 84 115 580 760
+1 cup chopped papaya ::: 781
+1 cup chopped pecans ::: 181 186 194 220 228 369 430 434 440 490 577
+1 cup chopped pineapple ::: 650
+1 cup chopped raisins ::: 186
+1 cup chopped tomato ::: 676
+1 cup chopped tomatoes ::: 805
+1 cup chopped walnuts (Optional) ::: 599
+1 cup chopped walnuts ::: 186 199 202 215 540 546 548 550 590
+1 cup cinnamon sugar ::: 27 58 89 120 666
+1 cup coconut milk ::: 605
+1 cup coconut water, or to taste ::: 742
+1 cup cold butter ::: 642
+1 cup cold water ::: 701
+1 cup confectioners' sugar ::: 11 42 73 104 550
+1 cup confectioners' sugar for dusting ::: 150
+1 cup cooked white rice ::: 324
+1 cup cornstarch ::: 5 17 36 48 67 79 98 110 671
+1 cup crumbled feta cheese ::: 250 254
+1 cup crushed buttery round crackers (such as Ritz®) ::: 792
+1 cup crushed ice ::: 723
+1 cup crushed pineapple with juice ::: 768
+1 cup cubed cantaloupe ::: 293
+1 cup cubed seeded watermelon ::: 293
+1 cup dark brown sugar ::: 236
+1 cup dates, pitted and chopped ::: 181
+1 cup diced fresh figs ::: 226
+1 cup diced fresh pineapple ::: 398 692
+1 cup diced tomatoes ::: 806
+1 cup diced, cooked chicken meat ::: 324
+1 cup diced, peeled papaya ::: 787
+1 cup dried cranberries ::: 450
+1 cup dry bread crumbs ::: 139 350
+1 cup dry bread crumbs, additional melted butter and sugar for garnish (optional) ::: 481
+1 cup fat-free evaporated milk ::: 205
+1 cup fat-free plain yogurt ::: 789
+1 cup finely chopped fresh pineapple ::: 756
+1 cup finely chopped strawberries ::: 661
+1 cup flaked coconut ::: 183 185
+1 cup freekeh ::: 529
+1 cup fresh blackberries ::: 379
+1 cup fresh blueberries ::: 293 615 642
+1 cup fresh or frozen mango cubes ::: 714
+1 cup fresh peaches ::: 395
+1 cup fresh pitted and quartered sweet cherries ::: 162
+1 cup fresh strawberries ::: 395 630
+1 cup fresh strawberries, halved ::: 283
+1 cup fresh strawberries, sliced ::: 656
+1 cup frozen blueberries ::: 167
+1 cup frozen cherries ::: 167
+1 cup frozen cranberries ::: 245
+1 cup frozen strawberries ::: 167 720
+1 cup gluten-free all purpose baking flour ::: 197
+1 cup golden raisins ::: 148 577 580 694
+1 cup grape tomatoes, halved ::: 261
+1 cup grated Pecorino-Romano cheese, or to taste ::: 235
+1 cup green grapes ::: 646
+1 cup halved cherry tomatoes ::: 818
+1 cup heavy cream ::: 189 525
+1 cup heavy whipping cream ::: 166
+1 cup hot water ::: 701
+1 cup hulled and quartered strawberries ::: 293
+1 cup ice cubes ::: 281 622 650 696 711
+1 cup ice cubes, or as needed ::: 630
+1 cup kidney beans, drained and rinsed ::: 522
+1 cup light corn syrup ::: 13 44 75 106
+1 cup long-grain rice ::: 508
+1 cup low-fat vanilla yogurt ::: 720
+1 cup lukewarm milk ::: 150
+1 cup maraschino cherries, drained and halved ::: 188
+1 cup margarine ::: 28 59 90 121
+1 cup margarine, melted ::: 185
+1 cup mashed bananas ::: 589 609 617
+1 cup milk ::: 126 132 152 154 157 184 203 239 354 357 362 379 385 399 488 545 594 628 633 745 801 813
+1 cup miniature marshmallows ::: 309 728
+1 cup old-fashioned oats ::: 170
+1 cup olive oil ::: 507
+1 cup orange juice ::: 517 787 792
+1 cup orange-peach-mango juice ::: 355 602
+1 cup packed brown sugar ::: 4 35 66 97 161 396 498 754
+1 cup packed light brown sugar ::: 739
+1 cup papaya - peeled, seeded and cubed ::: 795
+1 cup peach schnapps ::: 374 674 767
+1 cup pecans, chopped ::: 519
+1 cup peeled and quartered kiwi ::: 293
+1 cup peeled, chopped cucumber ::: 282
+1 cup peeled, cored and sliced pears ::: 422
+1 cup peeled, pitted and sliced peaches ::: 422
+1 cup persimmon pulp ::: 539 540 543 548 549 550 564 578 579
+1 cup persimmon puree ::: 551
+1 cup pineapple chunks, drained ::: 748 766
+1 cup pineapple juice ::: 726
+1 cup pineapple or apple juice ::: 606 733
+1 cup pitted and chopped dates ::: 191
+1 cup pitted and sliced plums ::: 422
+1 cup pitted prunes ::: 476
+1 cup pitted, chopped plums ::: 456
+1 cup plain soy milk ::: 601
+1 cup plain yogurt ::: 381 489
+1 cup plums, pitted and chopped ::: 478
+1 cup pomegranate juice ::: 507 525
+1 cup prepared hot fudge topping, or as needed ::: 448
+1 cup prunes, pitted and chopped ::: 457
+1 cup quick-cooking oats ::: 4 35 66 97
+1 cup quinoa ::: 535
+1 cup raisins ::: 183 401 548 550 694
+1 cup red wine ::: 244
+1 cup rice vinegar ::: 507
+1 cup rolled oats ::: 131 351 431 589 624
+1 cup rolled oats, or as needed ::: 627
+1 cup seedless grapes ::: 293
+1 cup seedless grapes, halved ::: 267 451
+1 cup seedless green grapes ::: 653
+1 cup self-rising flour ::: 354 362 488
+1 cup semisweet chocolate chips ::: 173 582
+1 cup shortening ::: 356 571
+1 cup shredded Cheddar cheese ::: 837
+1 cup shredded coconut ::: 309 728
+1 cup shredded lettuce ::: 838
+1 cup shredded tart apple ::: 132
+1 cup sifted all-purpose flour ::: 12 43 74 105
+1 cup sifted cake flour ::: 739
+1 cup simple syrup ::: 684
+1 cup sliced dried figs ::: 244
+1 cup sliced fresh peaches ::: 475
+1 cup sliced mango ::: 787
+1 cup sliced red onion ::: 262
+1 cup sliced red onion, cut lengthwise ::: 255
+1 cup slivered almonds ::: 719
+1 cup sour cream ::: 403 404 415 421
+1 cup soy milk ::: 597
+1 cup strawberries ::: 595
+1 cup sugar ::: 357 369 449
+1 cup thawed whipped topping ::: 753
+1 cup thinly sliced celery ::: 31 62 93 124
+1 cup thinly sliced fresh basil leaves ::: 265
+1 cup thinly sliced red onion ::: 261
+1 cup toasted oat cereal (such as Cheerios ®), smashed ::: 664
+1 cup toasted pecans ::: 450
+1 cup uncooked glutinous white rice (sushi rice) ::: 810
+1 cup uncooked short-grain white rice ::: 828
+1 cup unsweetened pineapple juice ::: 435 642
+1 cup vanilla ice cream, or as needed ::: 448
+1 cup vanilla yogurt (such as Dannon® Light and Fit®) ::: 247
+1 cup vanilla yogurt ::: 687 796
+1 cup vegetable oil ::: 21 52 83 114 130 228 284 315 382 457 476 498 540 755
+1 cup vodka ::: 703
+1 cup vodka, or as needed ::: 165
+1 cup warm water ::: 480
+1 cup water ::: 176 215 231 236 273 332 349 367 372 400 425 440 453 463 474 477 711 806 811 828
+1 cup watermelon chunks ::: 232
+1 cup white beans, drained and rinsed ::: 522
+1 cup white sugar ::: 4 12 24 29 35 43 55 60 66 74 86 91 97 105 117 122 133 140 153 173 174 175 180 181 187 203 203 205 217 228 231 253 258 283 304 309 323 325 352 354 362 372 375 379 384 385 397 400 406 416 419 422 440 455 456 461 467 468 482 494 497 498 511 517 521 525 544 546 548 550 556 564 577 578 581 582 583 586 598 600 605 607 609 615 631 637 652 685 701 728 734 739 744 747 761 768
+1 cup white sugar, divided ::: 144
+1 cup white vinegar ::: 367
+1 cup white wine ::: 246
+1 cup whole milk, or as needed ::: 484
+1 cup whole wheat flour ::: 454 498 569 618
+1 cup whole wheat pastry flour ::: 226
+1 dash Dash of nutmeg ::: 380
+1 dash bitters ::: 155 341
+1 dash hot pepper sauce, or to taste, salt and ground black pepper to taste ::: 676
+1 dash hot pepper sauce, salt to taste ::: 735
+1 dash hot sauce, or to taste (Optional) ::: 825
+1 dash salt ::: 258
+1 dried chile de arbol pepper, stemmed and seeded, or more to taste ::: 775
+1 egg ::: 23 25 54 56 85 87 116 118 139 148 162 173 175 191 205 218 241 365 383 414 415 465 468 475 480 486 486 548 549 551 552 556 564 577 578 581 583 584 589 604 620 625 637 654 736 811
+1 egg white ::: 175 189
+1 egg white, lightly beaten ::: 1 32 63 94
+1 egg, beaten ::: 350 352 403 404 550 579 610 759
+1 egg, lightly beaten ::: 226 592
+1 firm, ripe mango - peeled, seeded, and cut into 1/2-inch pieces ::: 690
+1 fluid ounce blue Curacao liqueur ::: 723
+1 fluid ounce cranberry-pomegranate juice (such as Ocean Spray®) ::: 516
+1 fluid ounce cream of coconut ::: 723
+1 fluid ounce light rum ::: 723
+1 fluid ounce orange juice ::: 516
+1 fluid ounce triple sec liqueur ::: 313
+1 fresh Thai or Serrano chile, finely minced ::: 794
+1 fresh jalapeno pepper, chopped ::: 707
+1 fresh mango - peeled, pitted, and chopped ::: 686
+1 fresh peach - peeled, pitted and sliced ::: 656
+1 fresh peach, chopped (Optional) ::: 677
+1 fresh pineapple - peeled, cored and chopped ::: 665
+1 fresh pineapple - peeled, cored and chopped into small bite-size pieces ::: 494
+1 fresh pineapple - peeled, cored and cut into 1 inch rings ::: 735
+1 fresh pineapple - peeled, cored, and sliced (Optional) ::: 268
+1 fresh pineapple ::: 724 778
+1 fresh pineapple, peeled and sliced ::: 749
+1 green bell pepper, chopped ::: 803
+1 green chile pepper, chopped ::: 700
+1 green chile pepper, seeded and minced ::: 580
+1 green onion, chopped ::: 686
+1 green onion, finely chopped ::: 235
+1 habanero pepper, seeded and chopped ::: 815
+1 head garlic ::: 726
+1 head iceberg lettuce, shredded ::: 798 836
+1 head romaine lettuce, torn into bite-size pieces ::: 444
+1 head romaine lettuce, torn into bite-size pieces, salt to taste ::: 793
+1 honeydew melon, halved and seeded ::: 271
+1 jalapeno pepper, finely chopped (remove seeds for milder flavor if desired) ::: 491
+1 jalapeno pepper, seeded and coarsely chopped ::: 292
+1 jalapeno pepper, seeded and diced ::: 705
+1 jalapeno pepper, seeded and minced (Optional), salt and ground black pepper to taste ::: 805
+1 jalapeno pepper, seeded and minced ::: 686 756 817
+1 jalapeno pepper, sliced (Optional) ::: 825
+1 kiwi, peeled ::: 650
+1 kiwi, peeled and chopped ::: 663
+1 kiwi, peeled and sliced ::: 642
+1 kiwi, pureed ::: 664
+1 large Bartlett pear - peeled, cored and diced ::: 414
+1 large Granny Smith apple - peeled, cored and chopped ::: 580
+1 large Pink Lady apple - peeled, cored and diced ::: 414
+1 large avocado - peeled, pitted and sliced ::: 827
+1 large avocado - peeled, pitted, and sliced ::: 818
+1 large banana, cut into chunks ::: 606 733
+1 large banana, sliced ::: 601
+1 large clove garlic, minced ::: 470
+1 large egg ::: 132 134 150 356 546 591 607 617 619 636
+1 large egg yolk ::: 176
+1 large egg, beaten (for egg wash) ::: 424
+1 large egg, beaten ::: 306 319 364 627
+1 large egg, lightly beaten ::: 141
+1 large eggplant ::: 336
+1 large firm mango, peeled and cut into matchsticks ::: 669
+1 large fresh peach - peeled, pitted, and diced ::: 394
+1 large jicama, peeled and cut into matchsticks ::: 669
+1 large kiwi fruit, peeled ::: 659
+1 large kiwi fruit, peeled and chopped ::: 646
+1 large mango - peeled, seeded and diced ::: 655
+1 large mango - peeled, seeded and halved ::: 793
+1 large mango, peeled and pitted ::: 715
+1 large orange-fleshed sweet potato, peeled ::: 513
+1 large papaya, peeled and diced ::: 790
+1 large pear, peeled and cubed ::: 452
+1 large pear, thinly sliced, ice cubes ::: 653
+1 large pomegranate, peeled and seeds separated, salt and freshly ground black pepper ::: 508
+1 large pomegranate, seeded ::: 535
+1 large red apple, cored and very thinly sliced ::: 134
+1 large red bell pepper, seeded and diced ::: 780
+1 large red onion, chopped ::: 211
+1 large red onion, cut into 12 wedges ::: 777
+1 large red onion, diced ::: 697
+1 large ripe avocado - halved, seeded, and flesh scooped out of peel ::: 814
+1 large ripe but firm pear, peeled and thinly sliced ::: 222
+1 large ripe tomato, chopped ::: 803
+1 large seedless watermelon, cut into 1-inch cubes ::: 250
+1 large shallot, sliced lengthwise ::: 214
+1 large sweet onion, chopped ::: 677
+1 large sweet onion, minced ::: 699
+1 large sweet onion, thinly sliced ::: 250
+1 large tart apple - peeled, cored and sliced ::: 126
+1 large unripe papaya, peeled and cut into thin strips ::: 779
+1 large watermelon ::: 271
+1 large yellow bell pepper, diced ::: 699
+1 large yellow onion, cut into thin slices ::: 242
+1 lemon ::: 823
+1 lemon twist ::: 155 341
+1 lemon wedge ::: 300
+1 lemon, cut into wedges ::: 297
+1 lemon, juiced ::: 316 335 337 346 413 479 794
+1 lemon, juiced and zested ::: 454
+1 lemon, quartered ::: 301
+1 lemon, sliced ::: 206 318 350 725
+1 lemon, sliced for garnish (Optional) ::: 322
+1 lemon, sliced into rounds ::: 331
+1 lemon, thinly sliced ::: 328 339
+1 lemon, thinly sliced and seeds removed ::: 237
+1 lemon, zested ::: 322
+1 lemon, zested and juiced ::: 377 448
+1 lime ::: 823
+1 lime, cut into wedges ::: 263 760
+1 lime, juiced ::: 251 287 503 676 705 716 717 815
+1 lime, quartered, divided ::: 644
+1 lime, sliced ::: 725
+1 liter club soda ::: 653
+1 mango - peeled, pitted, and chopped ::: 716
+1 mango - peeled, seeded and diced ::: 717 780 815
+1 mango - peeled, seeded, and chopped ::: 676
+1 mango - peeled, seeded, and cubed ::: 719
+1 mango - peeled, seeded, and diced ::: 688 720
+1 mango, peeled and diced ::: 704 708
+1 maraschino cherry ::: 171 723 732 740
+1 maraschino cherry, for garnish ::: 155 341
+1 medium Granny Smith apple - peeled, cored and finely chopped ::: 150
+1 medium avocado - peeled, pitted and sliced ::: 810
+1 medium avocado, diced (Optional) ::: 760
+1 medium butternut squash, seeded and cubed ::: 532
+1 medium lemon, juiced ::: 547
+1 medium lime, juiced ::: 760
+1 medium onion, chopped ::: 322
+1 medium orange, juiced ::: 760
+1 medium papaya - peeled, seeded and halved ::: 793
+1 medium papaya - peeled, seeded, and sliced ::: 788
+1 medium red bell pepper, seeded and diced ::: 785
+1 naval orange, peeled and cut into small pieces ::: 661
+1 onion, chopped ::: 327 762
+1 onion, diced ::: 436
+1 onion, finely chopped ::: 491 508 555
+1 onion, sliced ::: 505
+1 orange - with peel, quartered and thinly sliced ::: 201
+1 orange bell pepper, diced ::: 705
+1 orange peel in pieces, divided ::: 460
+1 orange slice, for garnish ::: 155 341
+1 orange, juiced ::: 335
+1 orange, peeled and pureed ::: 440
+1 orange, sliced ::: 725
+1 orange, zested ::: 488
+1 ounce Cheddar cheese, sliced ::: 799
+1 ounce Swiss cheese, sliced ::: 799
+1 papaya - peeled, seeded and diced ::: 780 782
+1 papaya, peeled, seeded and sliced ::: 792
+1 pastry for a 9-inch pie crust ::: 371
+1 peach, sliced ::: 704
+1 pear - peeled, cored and diced ::: 440
+1 pear - peeled, cored and sliced ::: 407 444
+1 pear, diced ::: 443
+1 pinch cayenne pepper ::: 792 821
+1 pinch cayenne pepper, sea salt to taste, ground black pepper to taste ::: 832
+1 pinch chili powder, or more to taste (Optional), salt to taste ::: 791
+1 pinch chili powder, or more to taste ::: 835
+1 pinch coarse salt, or to taste ::: 250
+1 pinch cracked black pepper ::: 438 717
+1 pinch crushed red pepper flakes ::: 536
+1 pinch dried parsley, or to taste ::: 809
+1 pinch dried thyme, salt and ground black pepper to taste ::: 14 45 76 107
+1 pinch freshly grated nutmeg ::: 422
+1 pinch freshly ground black pepper ::: 522 562
+1 pinch garlic powder ::: 306
+1 pinch garlic salt, or to taste, salt and ground black pepper to taste ::: 329
+1 pinch ground allspice ::: 508
+1 pinch ground black pepper, or to taste ::: 250
+1 pinch ground chipotle pepper, or more to taste ::: 835
+1 pinch ground cinnamon (Optional) ::: 744
+1 pinch ground cinnamon ::: 371 385 412 496 624 628 781 804
+1 pinch ground cinnamon, or more to taste ::: 378
+1 pinch ground cinnamon, or to taste ::: 396 792
+1 pinch ground nutmeg (Optional) ::: 744
+1 pinch ground nutmeg ::: 371 385 411 561 591
+1 pinch paprika ::: 306
+1 pinch red pepper flakes ::: 712 770
+1 pinch salt ::: 126 179 224 233 244 330 371 385 399 402 404 414 459 466 483 488 505 525 533 560 576 598 656 689 705 708 810
+1 pinch salt and freshly ground black pepper to taste ::: 555
+1 pinch salt and ground black pepper to taste ::: 792
+1 pinch salt or sugar for rimming glasses ::: 263
+1 pinch salt to taste ::: 340
+1 pinch sea salt and ground black pepper to taste ::: 809
+1 pinch white sugar ::: 371 528
+1 pineapple - peeled, cored, and cut into 1/2-inch cubes ::: 786
+1 pineapple - peeled, cored, and cut into 6 wedges ::: 730
+1 pineapple slice ::: 723
+1 pint blueberries ::: 665
+1 pint fresh blackberries, chopped ::: 651
+1 pint fresh blueberries ::: 166
+1 pint half-and-half cream ::: 361
+1 pint vanilla ice cream ::: 431 587
+1 poblano pepper - cored, seeded, and finely chopped ::: 644
+1 pomegranate, peeled and seeds separated ::: 517 530
+1 pomegranate, seeds only ::: 536
+1 pomegranate, skin and light-colored membrane removed ::: 512
+1 pork tenderloin, salt and ground black pepper to taste ::: 463 487
+1 pound Bing or other dark, sweet cherries, rinsed and pitted (or use frozen pitted cherries) ::: 151
+1 pound Macintosh apples (or other soft-textured apples that fall apart when cooked), peeled, quartered, cored, and sliced 1/4-inch thick ::: 1 32 63 94
+1 pound boneless pork loin, cut into 1 inch cubes ::: 777
+1 pound boneless, skinless chicken breast, cut into strips ::: 738
+1 pound chicken tenders, salt and ground black pepper to taste ::: 225
+1 pound chocolate confectioners' coating ::: 158
+1 pound cod fillets ::: 707
+1 pound fresh pineapple, cut into chunks ::: 706
+1 pound fresh sea bass, salt and ground black pepper to taste ::: 712
+1 pound fresh strawberries, coarsely chopped ::: 665
+1 pound ground beef ::: 743 822 838
+1 pound ground beef, or more to taste ::: 565
+1 pound ground turkey sausage ::: 22 53 84 115
+1 pound halved candied cherries ::: 183
+1 pound hot Italian sausage ::: 619
+1 pound mild Italian sausage ::: 619
+1 pound peeled and deveined bay shrimp ::: 329
+1 pound prepared pie dough, cut into 4 pieces ::: 23 54 85 116
+1 pound seedless grapes, halved ::: 665
+1 pound skinless, boneless chicken breast halves, cut into 1-inch cubes ::: 762
+1 pound skinless, boneless chicken breast meat - cubed ::: 765
+1 pre-baked pizza crust ::: 447
+1 precooked 9-inch focaccia flatbread ::: 566
+1 quart cider vinegar ::: 280
+1 quart strawberries, finely chopped ::: 651
+1 quart strawberries, hulled ::: 355 602
+1 quart vegetable oil for deep-frying ::: 27 58 89 120 150
+1 quart vegetable oil for frying ::: 614
+1 quart water ::: 748
+1 recipe pastry for a 9 inch double crust pie ::: 160 174 384 750
+1 recipe pastry for a 9 inch single crust pie ::: 388 543
+1 recipe pastry for a 9-inch double crust pie ::: 414
+1 recipe pastry for a double crust 9-inch pie ::: 422
+1 recipe pastry for double-crust pie ::: 9 40 71 102
+1 red Anjou pear, cut into cubes ::: 267 451
+1 red bell pepper, cubed ::: 738
+1 red bell pepper, diced ::: 398 692 783
+1 red onion, halved and thinly sliced ::: 644
+1 red onion, sliced ::: 463 836
+1 red pear, halved and cored ::: 409
+1 ripe avocado - peeled, pitted and chopped ::: 812
+1 ripe avocado, halved and pitted ::: 801
+1 ripe avocado, peeled and pitted ::: 813
+1 ripe avocado, pitted, peeled ::: 832
+1 ripe banana ::: 630
+1 ripe kiwi, diced ::: 644
+1 ripe mango ::: 682
+1 ripe pear - peeled, cored, and chopped ::: 433
+1 ripe persimmon, chopped ::: 565
+1 scoop chocolate-flavored protein powder ::: 594
+1 scoop vanilla ice cream ::: 816
+1 scoop vanilla whey protein powder ::: 678
+1 seedless watermelon ::: 268
+1 seedless watermelon, cut into cubes ::: 254
+1 seedless watermelon, halved and sliced ::: 266
+1 shallot, minced ::: 531
+1 shallot, thinly sliced ::: 536
+1 sheet Reynolds Wrap® Aluminum Foil ::: 424
+1 sheet Reynolds® Parchment Paper ::: 424
+1 sheet frozen puff pastry - thawed, unfolded, and lightly rolled ::: 409
+1 sheet frozen puff pastry, thawed ::: 134 148 418
+1 sheet frozen puff pastry, thawed but still cold (follow package directions) ::: 1 32 63 94
+1 shortcrust pastry crust ::: 405
+1 skinless, boneless chicken breast half - cut into cubes ::: 14 45 76 107
+1 slice fresh pineapple ::: 740
+1 slice orange ::: 313
+1 slice watermelon, rind removed ::: 296
+1 small Granny Smith apple, peeled and diced ::: 558
+1 small carrot, grated ::: 454
+1 small fresh peach, halved and pitted ::: 715
+1 small jalapeno pepper, minced ::: 398 692
+1 small onion, diced ::: 292
+1 small papaya ::: 785
+1 small pineapple, peeled and diced ::: 699
+1 small potato, cut into cubes ::: 534
+1 small red bell pepper, cut into matchsticks ::: 669
+1 small red bell pepper, diced ::: 817
+1 small red onion, chopped ::: 716 815
+1 small red onion, halved and sliced into thin half-moons ::: 254
+1 small red onion, sliced ::: 265
+1 small red onion, thinly sliced ::: 222
+1 small ripe banana, mashed ::: 636
+1 small slice (0.5 oz) triangular slice of watermelon ::: 797
+1 small sweet onion (such as Vidalia®), thinly sliced ::: 289
+1 small triangular slice of papaya ::: 797
+1 small watermelon, fruit removed with a melon baller ::: 259
+1 small white onion, quartered ::: 775
+1 splash grenadine syrup ::: 732
+1 splash lemon-lime soda (such as Sprite®) ::: 313
+1 sprig cilantro for garnish ::: 538
+1 sprig fresh cilantro, chopped ::: 697
+1 stalk celery ::: 742
+1 stick butter ::: 157 671 745
+1 stick unsalted butter, room temperature ::: 489
+1 sugar cube ::: 155 341
+1 sweet onion, chopped ::: 803
+1 tablespoon Chinese dark soy sauce ::: 658
+1 tablespoon Dijon mustard ::: 149 447
+1 tablespoon MINUTE Tapioca ::: 380
+1 tablespoon Mexican seasoning ::: 644
+1 tablespoon Thai chile sauce ::: 658
+1 tablespoon Worcestershire sauce ::: 829
+1 tablespoon all-purpose flour ::: 4 35 66 97 141 152 190 217 275 393 404 456 484
+1 tablespoon apple cider vinegar ::: 24 55 86 117
+1 tablespoon apricot preserves ::: 453
+1 tablespoon baking powder ::: 180 203 399 497 759
+1 tablespoon baking soda ::: 206 598
+1 tablespoon balsamic vinegar ::: 392 463 524 655 790
+1 tablespoon balsamic vinegar, or to taste ::: 535
+1 tablespoon black olives, sliced ::: 822
+1 tablespoon black sesame oil ::: 695
+1 tablespoon bourbon whiskey ::: 726
+1 tablespoon brown sugar ::: 127 318 394 487 513 558 683 710 765 777 790 791 792
+1 tablespoon butter (Optional) ::: 672
+1 tablespoon butter ::: 18 49 80 111 128 149 180 225 286 397 479 508 526 537 710 761 793
+1 tablespoon butter, cut into small chunks ::: 144 675
+1 tablespoon butter, melted ::: 356 739
+1 tablespoon butter, softened ::: 481 799
+1 tablespoon buttermilk ::: 178
+1 tablespoon cayenne pepper ::: 651 686
+1 tablespoon chia seeds ::: 635
+1 tablespoon chili powder ::: 760
+1 tablespoon chopped cilantro ::: 717
+1 tablespoon chopped fresh basil ::: 238
+1 tablespoon chopped fresh cilantro ::: 679 806
+1 tablespoon chopped fresh cilantro, salt to taste ::: 815
+1 tablespoon chopped fresh mint ::: 260
+1 tablespoon chopped fresh mint, salt and ground black pepper to taste ::: 826
+1 tablespoon chopped fresh thyme, ground black pepper to taste ::: 536
+1 tablespoon chopped green onions ::: 290
+1 tablespoon chopped jalapeno pepper ::: 290
+1 tablespoon cider vinegar ::: 680
+1 tablespoon cinnamon sugar, or to taste ::: 541
+1 tablespoon coarse sparkling sugar ::: 364
+1 tablespoon coconut extract ::: 709
+1 tablespoon coconut flakes for garnish ::: 663
+1 tablespoon cold butter ::: 176
+1 tablespoon confectioners' sugar for dusting, or as needed ::: 729
+1 tablespoon cornstarch ::: 11 42 73 104 201 371 380 385 389 570 652 738 757 765
+1 tablespoon crumbled feta cheese ::: 833
+1 tablespoon crushed garlic ::: 812
+1 tablespoon crushed peanuts ::: 683
+1 tablespoon crushed pineapple ::: 726
+1 tablespoon curry powder ::: 436
+1 tablespoon dark brown sugar ::: 450
+1 tablespoon dried shrimp ::: 788
+1 tablespoon dried sweet basil ::: 276
+1 tablespoon extra virgin olive oil ::: 712
+1 tablespoon extra-virgin olive oil ::: 235 534
+1 tablespoon finely chopped fresh cilantro ::: 756
+1 tablespoon finely grated ginger root ::: 316
+1 tablespoon finely grated lime zest ::: 790
+1 tablespoon fresh lemon juice ::: 249 325 512
+1 tablespoon fresh lemon juice, or to taste ::: 340
+1 tablespoon fresh lime juice ::: 274 288
+1 tablespoon fresh oregano leaves ::: 662
+1 tablespoon fresh parsley ::: 337
+1 tablespoon freshly squeezed lemon juice ::: 320
+1 tablespoon garlic powder ::: 686
+1 tablespoon grated fresh ginger ::: 492
+1 tablespoon grated lemon zest ::: 299
+1 tablespoon grated orange zest ::: 319 820
+1 tablespoon ground allspice ::: 16 47 78 109 476
+1 tablespoon ground black pepper ::: 707
+1 tablespoon ground cinnamon ::: 8 16 39 47 70 78 101 109 363 434 502 570 574
+1 tablespoon ground cumin ::: 677
+1 tablespoon hoisin sauce ::: 658
+1 tablespoon honey (fireweed honey preferred) ::: 267 451
+1 tablespoon honey ::: 207 244 249 260 487 522 560 594
+1 tablespoon honey, or more to taste ::: 505
+1 tablespoon instant hot chocolate mix ::: 394
+1 tablespoon ketchup ::: 829
+1 tablespoon lemon juice (Optional) ::: 19 50 81 112
+1 tablespoon lemon juice ::: 205 224 240 309 312 323 379 422 425 509 661 668 703 728 750
+1 tablespoon lemon juice, divided ::: 329
+1 tablespoon lemon juice, or to taste ::: 147
+1 tablespoon lemon juice, salt and ground black pepper to taste ::: 707
+1 tablespoon lemon zest ::: 239 323 580 581
+1 tablespoon lemon-pepper seasoning ::: 305
+1 tablespoon light corn syrup ::: 228
+1 tablespoon lime juice ::: 221 231 490 756
+1 tablespoon lime juice, salt and freshly ground black pepper to taste ::: 292
+1 tablespoon lime juice, salt and pepper to taste ::: 531
+1 tablespoon lime zest ::: 709
+1 tablespoon margarine ::: 792 792
+1 tablespoon margarine, melted ::: 614
+1 tablespoon mayonnaise ::: 834
+1 tablespoon melted butter ::: 127 513 564
+1 tablespoon milk ::: 11 42 73 104 582
+1 tablespoon minced fresh ginger root ::: 580
+1 tablespoon minced fresh oregano ::: 775
+1 tablespoon minced fresh parsley ::: 668
+1 tablespoon minced fresh rosemary, fresh rosemary, for garnish ::: 214
+1 tablespoon minced garlic ::: 340 716
+1 tablespoon mustard seed ::: 401
+1 tablespoon olive oil ::: 180 335 487 700 726 751 799
+1 tablespoon olive oil, or as needed ::: 331 339
+1 tablespoon onion powder ::: 686
+1 tablespoon orange blossom water, or more to taste ::: 243
+1 tablespoon orange juice ::: 243
+1 tablespoon orange liqueur ::: 277
+1 tablespoon paprika ::: 713
+1 tablespoon peanut butter ::: 633
+1 tablespoon pomegranate juice ::: 528
+1 tablespoon pomegranate seeds ::: 528
+1 tablespoon poppy seeds ::: 444
+1 tablespoon powdered sugar ::: 647
+1 tablespoon pumpkin seeds ::: 505
+1 tablespoon pureed kiwi ::: 658
+1 tablespoon red pepper flakes ::: 698
+1 tablespoon rice vinegar ::: 671 695
+1 tablespoon rice vinegar, salt to taste, freshly ground black pepper to taste ::: 827
+1 tablespoon roasted garlic seasoning ::: 491
+1 tablespoon salt ::: 280 439 707 716
+1 tablespoon seasoned rice vinegar ::: 708
+1 tablespoon sesame oil ::: 774
+1 tablespoon sliced almonds (Optional) ::: 482
+1 tablespoon sliced almonds ::: 514 554
+1 tablespoon sliced fresh mint leaves ::: 505
+1 tablespoon soy sauce ::: 726
+1 tablespoon soy sauce, or to taste ::: 523
+1 tablespoon sriracha hot chili sauce ::: 671
+1 tablespoon sugar ::: 1 32 63 94 126 359
+1 tablespoon sunflower seed oil ::: 506
+1 tablespoon sweet and spicy seafood rub, or to taste ::: 705
+1 tablespoon tahini ::: 529
+1 tablespoon thinly sliced serrano chiles, or to taste ::: 814
+1 tablespoon tomato paste ::: 644
+1 tablespoon turbinado sugar ::: 409 424
+1 tablespoon vanilla extract ::: 184 191 284 394 396 406 414 761 784
+1 tablespoon vanilla sugar ::: 483
+1 tablespoon vegetable oil ::: 27 58 89 120 309 463 505 509 728 770 806 822
+1 tablespoon vegetable oil, or to taste ::: 311
+1 tablespoon vinegar ::: 751 765
+1 tablespoon vodka ::: 277
+1 tablespoon water (Optional) ::: 493
+1 tablespoon water ::: 11 42 73 104 414 492 641
+1 tablespoon white sugar ::: 27 31 58 62 89 93 120 124 132 162 175 180 249 279 282 364 365 484 486 498 552 620 624 688 696 707 750 788 794 828
+1 tablespoon white sugar, or more to taste ::: 294
+1 tablespoon white sugar, or to taste ::: 141 496 628
+1 tablespoon white wine vinegar ::: 555
+1 teaspoon Dijon mustard ::: 524
+1 teaspoon Dijon-style prepared mustard ::: 444
+1 teaspoon Worcestershire sauce ::: 619
+1 teaspoon agave nectar ::: 667
+1 teaspoon almond extract ::: 184 187 188 189 416 642 739
+1 teaspoon apple cider vinegar, or as needed ::: 314
+1 teaspoon baking powder ::: 26 29 57 60 88 91 119 122 152 181 220 241 359 365 373 459 464 475 483 486 489 544 549 560 572 573 579 582 584 591 592 610 612 613 625 629 631 634 685 736 739 820
+1 teaspoon baking soda ::: 21 52 83 114 133 180 213 220 228 284 363 382 394 434 457 476 488 489 498 539 544 546 550 551 556 560 572 573 574 577 582 583 584 586 589 591 592 600 605 607 610 612 615 620 626 629 631 637 664 685 784
+1 teaspoon black sesame seeds, or to taste ::: 695
+1 teaspoon brown sugar ::: 793
+1 teaspoon butter ::: 30 61 92 123 348 426 770 832
+1 teaspoon chamoy sauce, or to taste ::: 703
+1 teaspoon chia seeds ::: 718
+1 teaspoon chicken bouillon granules ::: 347
+1 teaspoon chile-lime seasoning (such as Tajin®), or as needed ::: 703
+1 teaspoon chili-lime seasoning (such as Tajin®) ::: 282
+1 teaspoon chipotle chile powder ::: 721 721
+1 teaspoon chopped fresh mint ::: 667
+1 teaspoon chopped fresh parsley ::: 310 347
+1 teaspoon chopped fresh thyme ::: 238
+1 teaspoon cider vinegar ::: 676
+1 teaspoon cinnamon ::: 497 544 625
+1 teaspoon cold butter ::: 463
+1 teaspoon confectioners' sugar (Optional) ::: 134
+1 teaspoon confectioners' sugar, or as needed (Optional) ::: 217
+1 teaspoon cornstarch ::: 492 708
+1 teaspoon crushed red pepper flakes ::: 699
+1 teaspoon cumin ::: 760
+1 teaspoon curry powder ::: 401
+1 teaspoon dried basil ::: 619 668 686
+1 teaspoon dried cilantro ::: 758
+1 teaspoon dried oregano ::: 308 318 347 619 686
+1 teaspoon dried tarragon ::: 337
+1 teaspoon dried thyme ::: 686
+1 teaspoon dried thyme, salt and freshly ground black pepper to taste, aluminum foil ::: 318
+1 teaspoon extra virgin olive oil ::: 717
+1 teaspoon fine sea salt ::: 424
+1 teaspoon finely chopped crystallized ginger ::: 431
+1 teaspoon fish sauce ::: 312
+1 teaspoon flaked salt, divided ::: 392
+1 teaspoon fresh ground black pepper ::: 672
+1 teaspoon fresh lemon juice ::: 332
+1 teaspoon fresh lemon juice, or as needed ::: 161 754
+1 teaspoon fresh lemon or lime juice ::: 816
+1 teaspoon freshly grated ginger ::: 558
+1 teaspoon freshly ground black pepper ::: 223
+1 teaspoon freshly ground black pepper, crushed red pepper to taste ::: 823
+1 teaspoon garlic powder ::: 707 747
+1 teaspoon grated fresh ginger root ::: 422
+1 teaspoon grated fresh lemon peel ::: 496
+1 teaspoon grated ginger ::: 695
+1 teaspoon grated orange zest ::: 243 437 492 787
+1 teaspoon ground allspice ::: 138 154 228 457 479 568
+1 teaspoon ground black pepper ::: 327 433 668 676 686
+1 teaspoon ground cinnamon ::: 4 9 11 18 25 35 40 42 49 56 66 71 73 80 87 97 102 104 111 118 125 134 135 138 140 213 220 228 348 351 365 371 379 382 385 386 391 399 414 420 426 427 430 431 440 457 461 476 482 489 498 498 510 539 541 546 547 549 550 560 567 568 569 577 581 591 612 618 627 675 694 736 761
+1 teaspoon ground cinnamon, for garnish ::: 575
+1 teaspoon ground cinnamon, or to taste ::: 582
+1 teaspoon ground cloves ::: 138 215 220 577 694
+1 teaspoon ground coriander ::: 713
+1 teaspoon ground coriander seed ::: 580
+1 teaspoon ground cumin ::: 492 775
+1 teaspoon ground ginger ::: 138 160 567 581 713
+1 teaspoon ground nutmeg ::: 8 30 39 61 70 92 101 123 125 138 220 228 399 412 430 457 476 550 577 605 792
+1 teaspoon ground white pepper, kosher salt to taste ::: 507
+1 teaspoon honey ::: 524 529 627 717 718
+1 teaspoon honey, or to taste (Optional) ::: 678
+1 teaspoon honey, or to taste, salt and ground black pepper to taste ::: 535
+1 teaspoon hot chile paste (such as sambal oelek) ::: 679
+1 teaspoon hot pepper sauce, or to taste, salt to taste ::: 812
+1 teaspoon hot pepper sauce, salt and pepper to taste ::: 829
+1 teaspoon kosher salt ::: 694 721
+1 teaspoon lemon extract ::: 338
+1 teaspoon lemon juice ::: 31 62 93 124 364 389 432 471 534 543 642 710 712
+1 teaspoon lemon juice, or more to taste ::: 343
+1 teaspoon lemon juice, or to taste ::: 345 623 832
+1 teaspoon lemon zest ::: 310 461 462
+1 teaspoon lime zest, or to taste ::: 775
+1 teaspoon liquid smoke flavoring ::: 491
+1 teaspoon maca powder ::: 640
+1 teaspoon milk ::: 595
+1 teaspoon minced fresh ginger ::: 662
+1 teaspoon minced fresh ginger root, salt and ground black pepper to taste ::: 715
+1 teaspoon minced fresh ginger, salt and ground black pepper to taste ::: 520
+1 teaspoon mustard powder ::: 492
+1 teaspoon olive oil ::: 318 322 712
+1 teaspoon onion powder ::: 763
+1 teaspoon orange juice ::: 595 710
+1 teaspoon orange zest ::: 517
+1 teaspoon oregano ::: 303
+1 teaspoon palm sugar ::: 779
+1 teaspoon paprika ::: 676
+1 teaspoon pear-flavored white balsamic vinegar ::: 420
+1 teaspoon pomegranate seeds, or to taste ::: 503
+1 teaspoon prepared Dijon-style mustard ::: 509
+1 teaspoon pumpkin pie spice ::: 213
+1 teaspoon red pepper flakes, or to taste ::: 244
+1 teaspoon salt ::: 5 36 67 98 142 187 215 217 228 284 302 311 356 363 382 394 398 430 434 436 457 480 498 513 518 549 550 551 556 563 571 582 583 590 605 618 624 626 692 719 755 776 784 817
+1 teaspoon salt, or to taste ::: 532
+1 teaspoon sea salt ::: 149
+1 teaspoon sherry wine or Marsala ::: 189
+1 teaspoon smooth mustard ::: 506
+1 teaspoon soy sauce ::: 453 770 776
+1 teaspoon stone-ground mustard ::: 443
+1 teaspoon sugar ::: 417
+1 teaspoon sugar substitute (such as Splenda) ::: 477
+1 teaspoon unsalted butter ::: 179
+1 teaspoon unsalted butter, or as needed ::: 489
+1 teaspoon unsweetened cocoa powder, or more to taste ::: 594
+1 teaspoon vanilla ::: 551
+1 teaspoon vanilla extract ::: 9 11 21 40 42 52 71 73 83 102 104 114 126 181 183 188 204 205 218 228 228 228 233 241 298 333 361 371 373 386 391 393 397 403 446 461 464 465 468 471 486 489 525 553 564 586 591 596 604 609 625 629 633 637 652 673 696 727 768 781 808
+1 teaspoon water ::: 155 341
+1 teaspoon water to adjust texture, or more as needed ::: 343
+1 teaspoon water, if needed ::: 496
+1 teaspoon water, or more if needed (Optional) ::: 23 54 85 116
+1 teaspoon white sugar ::: 680
+1 teaspoon white sugar, or as needed ::: 23 54 85 116
+1 teaspoon white sugar, or more to taste ::: 709
+1 teaspoon white sugar, or to taste ::: 332
+1 teaspoon whole allspice ::: 7 38 69 100
+1 teaspoon whole cloves ::: 7 38 69 100
+1 tomato, halved and seeded ::: 779
+1 tray ice cubes ::: 781
+1 unpeeled Granny Smith apple, cored and chopped ::: 147
+1 unpeeled red apple, cored and chopped ::: 147
+1 vanilla bean ::: 448
+1 vanilla bean, split lengthwise ::: 419
+1 watermelon rind, peeled ::: 276
+1 wedge fresh lime, ice as needed ::: 282
+1 white onion, chopped ::: 826 829
+1 white onion, diced ::: 398 692
+1 white onion, thinly sliced ::: 518
+1 yellow bell pepper, diced ::: 398 692
+1 yellow onion, chopped ::: 565
+1 zucchini, shredded ::: 618
+1 ¼ cups all-purpose flour (or gluten-free flour mix) ::: 417
+1 ¼ cups all-purpose flour ::: 132 379 383 468
+1 ¼ cups applesauce ::: 133
+1 ¼ cups buttermilk ::: 573
+1 ¼ cups heavy cream, chilled ::: 652
+1 ¼ cups hot water ::: 391
+1 ¼ cups light brown sugar ::: 625
+1 ¼ cups milk ::: 579 640
+1 ¼ cups old-fashioned oats ::: 213
+1 ¼ cups plums, pitted and quartered ::: 462
+1 ¼ cups sliced fresh strawberries ::: 622
+1 ¼ cups sour cream ::: 553
+1 ¼ cups vegetable oil ::: 363
+1 ¼ cups water ::: 810
+1 ¼ cups white sugar ::: 130 553 579 673 784
+1 ¼ pounds round steak, cut into small pieces ::: 160
+1 ¼ pounds skinless, boneless chicken breast halves ::: 806
+1 ¼ teaspoons baking powder ::: 132 616
+1 ¼ teaspoons chopped garlic ::: 507
+1 ¼ teaspoons salt ::: 223
+1 ¼ teaspoons vanilla ::: 29 60 91 122
+1 ¼ teaspoons vanilla extract ::: 457 588
+1 ½ bananas, peeled and diced ::: 666
+1 ½ cups all-purpose flour ::: 25 27 56 58 87 89 118 120 157 162 170 173 175 217 218 323 407 424 456 484 539 550 552 568 572 574 583 584 586 591 592 604 610 616 617 620 629 637 689 745
+1 ½ cups almond milk ::: 520
+1 ½ cups bread crumbs ::: 619
+1 ½ cups brown sugar ::: 729
+1 ½ cups brown sugar, divided ::: 427
+1 ½ cups buttermilk ::: 560 572 593
+1 ½ cups canned sweetened mango pulp ::: 685
+1 ½ cups canola oil ::: 626
+1 ½ cups chicken broth ::: 214
+1 ½ cups chopped apples ::: 29 60 91 122
+1 ½ cups chopped cooked chicken ::: 818
+1 ½ cups chopped fresh mango ::: 681
+1 ½ cups chopped pecans ::: 457 476
+1 ½ cups cider vinegar ::: 580
+1 ½ cups confectioners' sugar ::: 603
+1 ½ cups crushed ice ::: 663
+1 ½ cups cubed papaya ::: 794
+1 ½ cups cubed whole wheat bread ::: 22 53 84 115
+1 ½ cups diced mango ::: 680
+1 ½ cups diced watermelon ::: 252
+1 ½ cups evaporated milk ::: 701
+1 ½ cups fresh green beans, cut into 1/2 inch pieces ::: 794
+1 ½ cups fresh mango, cubed ::: 672
+1 ½ cups ground almonds ::: 405
+1 ½ cups heavy cream ::: 366
+1 ½ cups ice cubes ::: 395
+1 ½ cups mashed banana ::: 600
+1 ½ cups mashed bananas ::: 593
+1 ½ cups mashed ripe avocado ::: 820
+1 ½ cups mashed ripe bananas ::: 478
+1 ½ cups milk ::: 179
+1 ½ cups packed brown sugar ::: 157 745
+1 ½ cups persimmon pulp ::: 577
+1 ½ cups plum jam ::: 495
+1 ½ cups reduced-fat frozen whipped topping, thawed ::: 442
+1 ½ cups ripe Hachiya persimmon pulp ::: 563
+1 ½ cups rolled oats ::: 427
+1 ½ cups sifted all-purpose flour ::: 551
+1 ½ cups sliced bamboo shoots, drained ::: 748
+1 ½ cups tomato and clam juice cocktail ::: 812
+1 ½ cups unbleached all-purpose flour ::: 589
+1 ½ cups vanilla ice cream ::: 395
+1 ½ cups water ::: 281 792
+1 ½ cups watermelon, seeded and diced ::: 249
+1 ½ cups wheat flour ::: 568
+1 ½ cups white sugar ::: 154 157 170 188 192 220 228 457 457 476 497 670 745 755
+1 ½ cups white sugar, divided ::: 399 489
+1 ½ cups white vinegar ::: 677
+1 ½ cups whole-milk ricotta cheese ::: 217
+1 ½ fluid ounces gin ::: 740
+1 ½ medium lemons, juiced, divided ::: 306
+1 ½ plums, pitted and chopped ::: 487
+1 ½ pounds boneless beef top sirloin, cut into thin bite-size slices ::: 823
+1 ½ pounds chicken legs, cut up ::: 518
+1 ½ pounds chicken thighs, or more to taste, pounded to an even thickness ::: 312
+1 ½ pounds fresh mangos, cut into chunks ::: 706
+1 ½ pounds pork belly, skin removed ::: 658
+1 ½ pounds tilapia fillets ::: 655
+1 ½ quarts seeded, cubed watermelon ::: 274
+1 ½ sticks unsalted butter, frozen ::: 513
+1 ½ tablespoons all-purpose flour ::: 14 45 76 107 412
+1 ½ tablespoons butter ::: 174
+1 ½ tablespoons chili powder ::: 401
+1 ½ tablespoons cinnamon sugar, or to taste ::: 459
+1 ½ tablespoons cornstarch ::: 198 407
+1 ½ tablespoons curry powder ::: 699
+1 ½ tablespoons dark soy sauce ::: 506
+1 ½ tablespoons fresh lime juice ::: 800
+1 ½ tablespoons ground white pepper ::: 677
+1 ½ tablespoons minced fresh rosemary ::: 223
+1 ½ tablespoons minced fresh thyme ::: 223
+1 ½ tablespoons unsweetened cocoa powder ::: 633
+1 ½ tablespoons vanilla extract, divided ::: 460
+1 ½ tablespoons white sugar ::: 672
+1 ½ teaspoons almond extract ::: 217
+1 ½ teaspoons baking powder ::: 192 319 325 344 468 478 552 604 617 755
+1 ½ teaspoons baking soda ::: 344 430 593 618 755 820
+1 ½ teaspoons balsamic glaze ::: 562
+1 ½ teaspoons butter (Optional) ::: 672
+1 ½ teaspoons chili powder ::: 520
+1 ½ teaspoons chipotle chile powder ::: 520
+1 ½ teaspoons cornstarch ::: 515 557
+1 ½ teaspoons curry powder ::: 14 45 76 107
+1 ½ teaspoons dark corn syrup ::: 457
+1 ½ teaspoons dried rosemary ::: 22 53 84 115
+1 ½ teaspoons extra-virgin olive oil ::: 562 830
+1 ½ teaspoons grated lemon zest ::: 466
+1 ½ teaspoons ground allspice ::: 713
+1 ½ teaspoons ground black pepper ::: 346
+1 ½ teaspoons ground cinnamon ::: 24 55 86 117 526 540 552 563 755
+1 ½ teaspoons ground cinnamon, divided ::: 6 37 68 99
+1 ½ teaspoons ground cinnamon, or to taste ::: 23 54 85 116
+1 ½ teaspoons ground cloves ::: 479
+1 ½ teaspoons harissa, or more to taste ::: 522
+1 ½ teaspoons mixed spice ::: 454
+1 ½ teaspoons olive oil ::: 686
+1 ½ teaspoons salt ::: 26 57 88 119 346 540 569 760 802
+1 ½ teaspoons soy sauce ::: 672
+1 ½ teaspoons vanilla extract ::: 173 192 193 215 314 556 587 656
+1 ½ teaspoons vinegar ::: 344 656
+1 ½ teaspoons white granulated sugar ::: 424
+1 ½ teaspoons white sugar (Optional) ::: 597
+1 ½ teaspoons white sugar ::: 145 569 595 661
+1 ¾ cups all-purpose flour ::: 325
+1 ¾ cups fresh figs ::: 213
+1 ¾ cups milk ::: 135
+1 ¾ cups rolled oats ::: 551
+1 ¾ cups unsweetened pineapple juice ::: 309 728
+1 ¾ cups white sugar ::: 382
+1 ¾ cups white sugar, divided ::: 152
+1 ¾ teaspoons baking powder ::: 323
+1 ⅓ cups canned pumpkin puree ::: 612
+1 ⅓ cups dark brown sugar ::: 726
+1 ⅓ cups margarine ::: 484
+1 ⅓ cups milk ::: 176 466 816
+1 ⅓ cups pineapple juice ::: 729 766
+1 ⅓ cups pitted prunes ::: 471
+1 ⅓ cups unsalted butter, room temperature and cut into chunks ::: 482
+1 ⅓ cups vegetable oil ::: 159
+1 ⅓ cups water ::: 802 833
+1 ⅓ cups white sugar ::: 160 193 496
+1 ⅔ cups all-purpose flour ::: 241
+1 ⅔ cups milk ::: 696
+1 ⅛ cups white sugar ::: 484
+1 ⅞ cups white sugar ::: 820
+1/4 cup juice reserved ::: 245
+10 (1 pint) canning jars with lids and rings, or as needed ::: 439
+10 (6 inch) corn tortillas ::: 831
+10 Italian plums, halved and pitted ::: 464
+10 candied cherries, quartered ::: 199
+10 cups all-purpose apples, peeled, cored and sliced ::: 4 35 66 97
+10 cups peeled, cored, and roughly chopped tart apples ::: 485
+10 cups pitted and halved fresh prune plums ::: 485
+10 cups water ::: 5 17 36 48 67 79 98 110
+10 dried Mission figs, chopped ::: 236
+10 fresh figs, stemmed and quartered ::: 214
+10 fresh peaches, pitted and chopped ::: 376
+10 fresh peaches, pitted and sliced ::: 384
+10 frozen strawberries ::: 666
+10 graham crackers, crushed ::: 570
+10 half-pint canning jars with lids and rings ::: 693
+10 ice cubes ::: 278
+10 large apples, quartered, water, to cover ::: 16 47 78 109
+10 maraschino cherries, halved ::: 739
+10 maraschino cherries, quartered ::: 181
+10 ounces arugula leaves ::: 530
+10 ounces fresh baby spinach leaves ::: 530
+10 ounces ground pork ::: 644
+10 ounces kale, shredded ::: 536
+10 pounds apples, quartered ::: 24 55 86 117
+10 red plums, pitted and chopped ::: 479
+10 whole almonds ::: 622
+12 (10 inch) flour tortillas ::: 760
+12 (3/4 inch thick) slices day-old French bread ::: 396
+12 (6 inch) corn tortillas ::: 823
+12 Black Mission figs, halved lengthwise ::: 227
+12 Italian prune plums ::: 481
+12 bite-size chunks fresh pineapple ::: 777
+12 cherry tomatoes ::: 777
+12 chicken wings ::: 305
+12 chocolate sandwich cookies with creme filling ::: 204
+12 cubes white sugar ::: 481
+12 cups boiling water ::: 206
+12 dates, pitted and chopped ::: 488
+12 fresh basil leaves, cut into thin strips ::: 234
+12 fresh figs, halved ::: 207
+12 fresh peaches, pitted and chopped ::: 360
+12 fresh peaches, pitted and sliced ::: 372
+12 fresh thyme leaves, or to taste ::: 438
+12 frozen puff pastry shells, thawed ::: 654
+12 large pears ::: 439
+12 large, thin slices prosciutto ::: 238
+12 maraschino cherries ::: 166
+12 maraschino cherries, with stems ::: 193
+12 medium Italian plums, halved and pitted ::: 459
+12 mint leaves, sliced thinly ::: 250
+12 ounces candied mixed fruit ::: 154
+12 ounces crushed peanuts ::: 603
+12 ounces persimmon flesh, cut into small chunks ::: 542
+12 ounces sifted self-rising flour ::: 154
+12 ounces smoked salmon, chopped ::: 695
+12 ounces tortilla chips ::: 837
+12 plums, pitted and halved ::: 455
+12 sugar cookies, crushed ::: 665
+12 whole cardamom pods ::: 474
+14 (3 inch) cinnamon stick ::: 280
+14 Italian prune plums, halved and pitted ::: 466
+14 frozen strawberries ::: 597
+14 small fresh figs, divided ::: 235
+15 cups cubed watermelon ::: 255
+15 habanero peppers, stemmed, or more to taste ::: 677
+15 half-pint canning jars with lids and rings ::: 485
+15 ice cubes ::: 782
+16 cups black or red plums, pitted and cut into eighths ::: 460
+16 cups fresh figs ::: 206
+16 cups sliced, semi-ripe mangos ::: 694
+16 ounces cottage cheese ::: 326
+16 ounces lean ground beef ::: 836
+16 saltine crackers ::: 829
+16 slices lemon ::: 324
+16 slices whole wheat bread ::: 657
+18 (3 inch) unbaked tart shells ::: 420
+18 cups thinly sliced apples ::: 5 36 67 98
+2 (.25 ounce) packages powdered gelatin (such as Knox®) ::: 701
+2 (.25 ounce) packages unflavored gelatin ::: 703
+2 (0.3 ounce) packages sugar-free cherry-flavored gelatin mix (such as Jell-O®) ::: 771
+2 (0.6 ounce) cakes cake yeast ::: 484
+2 (1 1/2 pound) pork tenderloins ::: 149
+2 (1/2-inch thick) pork chops ::: 128
+2 (10 ounce) jars maraschino cherries ::: 159
+2 (10 ounce) packages frozen sliced peaches(such as Cascadian Farm®), thawed and drained ::: 368
+2 (12 ounce) bags fresh cranberries, rinsed and sorted ::: 519
+2 (12 ounce) bottles barbeque sauce ::: 721
+2 (13.5 ounce) cans coconut milk, divided ::: 748
+2 (15 ounce) cans mandarin oranges, drained ::: 271
+2 (15 ounce) cans mandarin oranges, drained and juice reserved ::: 773
+2 (15 ounce) cans pears, drained and chopped ::: 404
+2 (15.25 ounce) cans peaches in light syrup ::: 358
+2 (16 ounce) cans peaches in heavy syrup ::: 353
+2 (16 ounce) cans sliced peaches in heavy syrup ::: 354
+2 (18.25 ounce) packages yellow cake mix ::: 159
+2 (2 ounce) packages powdered fruit pectin ::: 177
+2 (20 ounce) cans crushed pineapple, drained ::: 736
+2 (20 ounce) cans pineapple chunks, drained ::: 271
+2 (20 ounce) cans pineapple tidbits, drained ::: 309 728
+2 (21 ounce) cans cherry pie filling ::: 172
+2 (29 ounce) cans peaches ::: 371
+2 (29 ounce) cans sliced peaches in juice ::: 369
+2 (3 ounce) packages strawberry flavored gelatin (such as Jell-O®) ::: 210
+2 (3 ounce) packages strawberry-flavored Jell-O® mix ::: 237
+2 (3 ounce) pouches liquid pectin (such as CERTO®) ::: 216
+2 (3.4 ounce) packages instant vanilla pudding mix ::: 159
+2 (4 ounce) lobster tails ::: 310
+2 (6 ounce) cans pineapple juice ::: 724
+2 (6 ounce) skinless, boneless chicken breast halves ::: 330
+2 (6 ounce) tilapia fillets ::: 668
+2 (8 or 9 inch) white cake layers, baked and cooled ::: 166
+2 (8 ounce) packages cream cheese ::: 603
+2 (8 ounce) packages cream cheese, softened ::: 204 334 709
+2 (8 ounce) packages refrigerated crescent roll dough (such as Pillsbury® Recipe Creations®), divided ::: 334
+2 (9 inch) unbaked pie crusts ::: 140
+2 Bartlett pears, halved and cored ::: 409
+2 Golden Delicious apples, cored and thinly sliced ::: 145
+2 Honeycrisp apples, thinly sliced ::: 536
+2 Thai chiles, chopped ::: 788
+2 Valencia oranges, juiced ::: 313
+2 apples - peeled, cored and chopped ::: 25 56 87 118
+2 apples - peeled, cored, and thinly sliced ::: 407
+2 apples ::: 125
+2 avocados - peeled, pitted and diced ::: 722 800 803
+2 avocados - peeled, pitted and sliced ::: 831
+2 avocados - peeled, pitted, and chopped ::: 676
+2 avocados - pitted, peeled, and sliced the long way ::: 828
+2 avocados ::: 819
+2 avocados, diced ::: 817
+2 avocados, peeled and pitted ::: 805
+2 bananas ::: 166 621
+2 bananas, broken into chunks ::: 585
+2 bananas, mashed ::: 614 618 627
+2 bananas, peeled and halved lengthwise ::: 613
+2 bananas, peeled and sliced ::: 611
+2 bananas, sliced ::: 381 624
+2 carrots, peeled and cubed ::: 555
+2 carrots, shredded ::: 618
+2 chipotle peppers in adobo sauce ::: 760
+2 cinnamon sticks ::: 517 693
+2 cloves cloves garlic, minced ::: 794
+2 cloves garlic, chopped ::: 662
+2 cloves garlic, grated ::: 658
+2 cloves garlic, minced ::: 322 337 347 401 436 447 619 680 686 777 837
+2 cloves garlic, peeled and crushed ::: 763
+2 cloves garlic, peeled and minced ::: 697
+2 cloves minced garlic ::: 712
+2 cooked chicken breasts, shredded ::: 821
+2 cubes ice ::: 381
+2 cups Almond Breeze Hint of Honey almondmilk ::: 646
+2 cups Friendship Fruit Starter ::: 159
+2 cups Japanese sushi rice ::: 824
+2 cups all-purpose flour ::: 21 26 28 29 52 57 59 60 83 88 90 91 114 119 121 122 130 133 142 187 188 203 205 220 228 314 369 382 394 457 476 489 498 546 548 549 573 577 581 582 590 600 607 613 614 615 625 631 634 642 643 673 685 727 759 811
+2 cups apple cider vinegar ::: 439
+2 cups apples, peeled and diced ::: 26 57 88 119
+2 cups arugula ::: 261
+2 cups baby spinach leaves ::: 261
+2 cups bite sized watermelon chunks ::: 261
+2 cups boiling water ::: 771
+2 cups bread flour ::: 569
+2 cups broccoli florets ::: 535
+2 cups brown sugar ::: 563 665
+2 cups cantaloupe - peeled, seeded and pureed ::: 284
+2 cups castor sugar or superfine sugar ::: 656
+2 cups chicken broth ::: 529
+2 cups chopped fresh Black Mission figs ::: 211
+2 cups chopped fresh figs ::: 205
+2 cups chopped fresh pineapple ::: 479
+2 cups chopped mango ::: 673
+2 cups chopped walnuts ::: 159 553 571
+2 cups cold water ::: 291
+2 cups cooked brown rice ::: 695
+2 cups cranberry juice ::: 232
+2 cups crushed graham crackers ::: 199
+2 cups crushed ice ::: 277 659
+2 cups crushed ice, or as needed ::: 263
+2 cups crushed pineapple, drained with juice reserved ::: 763
+2 cups crushed pretzels ::: 660
+2 cups cubed fresh mango ::: 709
+2 cups cubed seeded watermelon ::: 257 263 277
+2 cups diced Roma tomatoes ::: 680
+2 cups diced honeydew melon ::: 292
+2 cups diced papaya ::: 783
+2 cups diced seedless watermelon ::: 294
+2 cups finely shredded mild Cheddar cheese ::: 423
+2 cups flaked coconut ::: 159 199
+2 cups flour ::: 319
+2 cups fresh Black Mission figs, stemmed and halved ::: 231
+2 cups fresh cherries, pits removed and cut in half ::: 184
+2 cups fresh cranberries ::: 563
+2 cups fresh figs, stemmed and quartered ::: 233
+2 cups fresh peaches - peeled, pitted and halved ::: 391
+2 cups fresh peaches - peeled, pitted, and sliced ::: 382
+2 cups fresh peaches, pitted and chopped ::: 373
+2 cups fresh peaches, pitted and mashed ::: 397
+2 cups frozen whipped topping, thawed ::: 195
+2 cups golden raisins ::: 159
+2 cups graham cracker crumbs ::: 603
+2 cups grated zucchini ::: 755
+2 cups half-and-half cream ::: 376 543
+2 cups halved fresh strawberries ::: 271
+2 cups heavy cream ::: 184
+2 cups honey ::: 215
+2 cups hot water or as needed ::: 532
+2 cups ice ::: 355 602 796
+2 cups ice cubes ::: 273 585
+2 cups ice cubes, or as needed ::: 313
+2 cups ice, divided ::: 740
+2 cups mango puree ::: 703
+2 cups mashed bananas ::: 626
+2 cups mashed overripe bananas ::: 590
+2 cups mashed ripe bananas ::: 605
+2 cups milk ::: 166 465 497 544 585 588 611 621 796
+2 cups milk chocolate chips ::: 664
+2 cups miniature colored marshmallows ::: 199
+2 cups of sliced fresh peaches or nectarines, or whole blueberries, strawberries, raspberries, blackberries or a combination of fruits (or a 12-ounce package of frozen berries) ::: 359
+2 cups oil, or as needed ::: 305
+2 cups orange juice ::: 288
+2 cups packed baby kale ::: 646
+2 cups packed brown sugar ::: 13 44 75 106
+2 cups papaya - peeled, seeded and cubed ::: 796
+2 cups peeled and diced apples ::: 427
+2 cups peeled and diced pears ::: 427
+2 cups peeled and sliced apples ::: 135
+2 cups peeled shredded pears ::: 434
+2 cups peeled, cored and sliced apples ::: 422
+2 cups peeled, pitted, and chopped peaches ::: 363
+2 cups persimmon pulp ::: 545 560 567 571 572 573
+2 cups pineapple juice ::: 760
+2 cups pineapple juice, divided ::: 747
+2 cups pitted cherries ::: 711
+2 cups pitted sour cherries ::: 152
+2 cups pitted sweet cherries ::: 180
+2 cups pitted tart cherries (such as Door County cherries) ::: 165
+2 cups plums, pitted and sliced ::: 493
+2 cups pomegranate juice ::: 505
+2 cups pureed persimmons ::: 553
+2 cups quartered fresh figs ::: 221
+2 cups raisin paste ::: 571
+2 cups ripe Hachiya persimmon pulp ::: 568
+2 cups roughly chopped spinach ::: 514 554
+2 cups seedless grapes ::: 271
+2 cups semisweet chocolate chips ::: 609
+2 cups shortbread cookie crumbs ::: 342
+2 cups shredded Cheddar cheese ::: 838
+2 cups shredded Mexican-style cheese blend ::: 800
+2 cups shredded carrots ::: 130
+2 cups shredded mozzarella cheese ::: 831
+2 cups shredded sharp Cheddar cheese ::: 772
+2 cups shredded zucchini ::: 498
+2 cups sifted confectioners' sugar ::: 158
+2 cups sliced fresh peaches ::: 163 370
+2 cups sliced fresh strawberries ::: 267 451 642
+2 cups strawberries ::: 232
+2 cups strawberries, hulled and sliced ::: 268
+2 cups sugar ::: 437 545
+2 cups sweetened dried cranberries ::: 719
+2 cups sweetened whipped cream ::: 656
+2 cups tonic water ::: 295
+2 cups torn romaine lettuce ::: 222
+2 cups uncooked jasmine rice ::: 672 748
+2 cups vanilla yogurt ::: 621
+2 cups vegetable oil for frying ::: 671
+2 cups vinegar ::: 693
+2 cups water ::: 283 294 535 672 702 721
+2 cups watermelon ::: 285
+2 cups white sugar ::: 9 21 26 40 52 57 71 83 88 102 114 119 197 284 363 373 430 434 439 519 560 567 568 571 572 573 590 626 727
+2 cups white sugar, or as needed ::: 317
+2 cups whole milk, or as needed ::: 361
+2 d'Anjou pears, halved and cored ::: 409
+2 dashes aromatic bitters (such as Peychaud's® ::: 171
+2 dried guajillo chiles, stemmed and seeded, or more to taste ::: 775
+2 drops yellow food coloring ::: 17 48 79 110
+2 egg whites ::: 616
+2 egg yolks ::: 496
+2 eggs ::: 21 26 52 57 83 88 114 119 181 187 325 394 405 412 418 456 461 478 495 496 497 539 543 567 571 586 598 600 609 618 664 709 761 768 832
+2 eggs, beaten ::: 309 406 464 481 560 614 728
+2 eggs, lightly beaten ::: 476
+2 eggs, well beaten ::: 572
+2 extra large eggs ::: 489
+2 firm green mangoes - peeled, pitted, and cut into matchsticks ::: 683
+2 firm plums, pitted and each cut into 4 wedges ::: 463
+2 firm ripe Bartlett pears, peeled, cored, and cut into 1 inch dice ::: 436
+2 fluid ounces champagne ::: 516
+2 fluid ounces club soda ::: 300
+2 fluid ounces gin ::: 300
+2 fluid ounces orange-flavored vodka ::: 313
+2 fluid ounces pineapple juice ::: 723
+2 fluid ounces pomegranate juice ::: 503
+2 fluid ounces rye whiskey ::: 171
+2 fluid ounces vodka ::: 503
+2 fluid ounces whiskey (rye or bourbon) ::: 155 341
+2 fresh figs ::: 232
+2 fresh figs, cut into 1-inch cubes ::: 230
+2 fresh figs, thinly sliced ::: 219
+2 fresh jalapeno peppers, seeded ::: 823
+2 fresh peaches - peeled, pitted, and sliced ::: 355 602
+2 fresh peaches, pitted and sliced ::: 374 674 767
+2 frozen bananas, peeled and chopped ::: 209
+2 gallons watermelon rind, white part only, cut into 1-inch cubes ::: 280
+2 green bell peppers, diced ::: 762
+2 green onion, chopped ::: 822
+2 green onion, thinly sliced ::: 717
+2 green onions, chopped ::: 766
+2 green onions, finely chopped ::: 147
+2 habanero peppers, seeded and minced ::: 708
+2 habanero peppers, stemmed ::: 715
+2 heads romaine lettuce, chopped ::: 230
+2 just-ripe bananas, sliced in 1/10-inch-thick rounds, or more as needed ::: 345 623
+2 kiwi, peeled and chopped ::: 666
+2 kiwifruit, peeled ::: 640
+2 kiwifruit, peeled, halved lengthwise, and sliced ::: 656
+2 kiwis, peeled and coarsely chopped ::: 662
+2 kiwis, peeled and sliced ::: 645 649 653 665
+2 large avocados - peeled, pitted, and cubed ::: 804
+2 large avocados - peeled, pitted, and diced ::: 287
+2 large egg yolks ::: 314
+2 large eggs ::: 29 60 91 122 133 154 157 204 323 338 459 482 545 574 582 612 613 615 629 631 634 727 745 773 784
+2 large eggs, beaten ::: 27 58 89 120 135
+2 large eggs, salt and ground black pepper to taste ::: 799
+2 large fresh peaches, cut into cubes ::: 267 451
+2 large green apples - peeled, cored, and cut into chunks ::: 23 54 85 116
+2 large heirloom tomatoes, thinly sliced ::: 392
+2 large nectarines, cut into cubes ::: 267 451
+2 large onions, chopped ::: 694
+2 large oranges ::: 519
+2 large potatoes, peeled and quartered ::: 473
+2 large ripe papayas ::: 784
+2 large tart apples ::: 519
+2 large tomatoes, chopped ::: 836
+2 large very ripe bananas, mashed ::: 604
+2 leaves fresh basil, cut into thin strips ::: 219
+2 lemon wedges ::: 330
+2 lemons, juiced ::: 267 303 451 504
+2 lemons, zested and juiced, divided ::: 334
+2 limes, juiced ::: 265 272 538 791 794
+2 limes, juiced, salt to taste ::: 538
+2 limes, quartered ::: 826
+2 mangoes, cut into cubes ::: 696 700
+2 mangos - peeled, pitted, and cut into small cubes ::: 786
+2 mangos - peeled, seeded, and diced ::: 697
+2 mangos - peeled, seeded, and sliced ::: 374 621 674 767
+2 mangos ::: 721
+2 mangos, peeled and diced, or to taste ::: 790
+2 mangos, peeled, seeded and chopped ::: 398 692
+2 medium Granny Smith apples, cored and chopped ::: 524
+2 medium bananas, sliced ::: 586
+2 medium eggs ::: 685
+2 medium limes, juiced ::: 788
+2 medium mangos - peeled, seeded and diced ::: 722
+2 medium papayas, cut in half lengthwise and seeded ::: 789
+2 medium sweet onions, sliced vertically ::: 149
+2 oranges - peeled, pith removed, and cut into segments ::: 230
+2 ounces candied mixed citrus peel ::: 154
+2 ounces chopped walnuts ::: 154 445
+2 ounces goat cheese, crumbled ::: 514 554
+2 ounces preserved stem ginger in syrup, chopped ::: 454
+2 papayas - halved lengthwise, seeded, peeled, and cut into 1/2-inch cubes ::: 786
+2 pears - peeled, cored and cut in half ::: 406
+2 pears - peeled, cored and sliced ::: 447
+2 persimmons, diced ::: 555
+2 pinches salt ::: 482
+2 pints fresh strawberries ::: 166
+2 pints fresh strawberries, sliced ::: 654
+2 pomegranates ::: 531
+2 pomegranates with the seeds removed ::: 527
+2 pomegranates, peeled and seeds separated ::: 519
+2 pounds Granny Smith apples (or other firm, crisp apples), peeled, quartered, cored and sliced 1/4-inch thick ::: 1 32 63 94
+2 pounds Granny Smith apples - peeled, cored and thinly sliced ::: 8 39 70 101
+2 pounds butternut squash- peeled, seeded and cubed ::: 555
+2 pounds cherries, pitted ::: 196
+2 pounds cooked shrimp, peeled and deveined ::: 812
+2 pounds fresh cherries, stems removed ::: 200
+2 pounds ground beef ::: 139
+2 pounds large sea scallops ::: 302
+2 pounds large shrimp - peeled, deveined and chopped ::: 829
+2 pounds mackerel fillets ::: 311
+2 pounds ripe mangoes ::: 670
+2 pounds skin-on, bone-in whole chicken legs (drumsticks and thighs) ::: 826
+2 pounds skinless, boneless chicken breast halves ::: 347
+2 pounds sliced frozen peaches ::: 364
+2 pounds watermelon ::: 264
+2 pounds watermelon, cubed ::: 262
+2 pounds white fish, cut into small cubes ::: 700
+2 ripe bananas, mashed ::: 612 615
+2 ripe bananas, mashed, or more to taste ::: 620
+2 ripe bananas, peeled ::: 552
+2 ripe peaches - halved, pitted, and sliced into half moons ::: 392
+2 ripe persimmons, pureed ::: 546 581
+2 roma (plum) tomatoes, chopped ::: 822
+2 salmon fillets, bones and skin removed, coarse salt to taste ::: 339
+2 serrano chile peppers, or to taste ::: 538
+2 serrano peppers, minced ::: 826
+2 shallots, chopped ::: 238
+2 shallots, sliced ::: 463
+2 sheets refrigerated pie crust ::: 364
+2 skin-on salmon fillets ::: 705
+2 skinless, boneless chicken breast halves - cut into thin strips ::: 748
+2 slices Italian bread ::: 799
+2 slices cooked bacon, crumbled ::: 809
+2 slices fresh peach, or more to taste ::: 400
+2 slices multigrain bread ::: 832
+2 slices tomato ::: 834
+2 slices whole wheat bread, toasted (Optional) ::: 834
+2 small eggs ::: 809
+2 small peaches, halved, pitted, and cut into 1/2-inch dice ::: 398 692
+2 sprigs fresh parsley, for garnish ::: 306
+2 sprigs fresh rosemary, chopped ::: 447
+2 sprigs fresh rosemary, leaves stripped ::: 566
+2 stalks celery, chopped ::: 14 45 76 107 826
+2 stalks green onions, chopped ::: 785
+2 tablespoons Dijon mustard ::: 308
+2 tablespoons Shaoxing cooking wine ::: 658
+2 tablespoons Southwest chipotle seasoning ::: 491
+2 tablespoons achiote powder ::: 775
+2 tablespoons all-purpose flour ::: 19 50 81 112 136 140 161 239 309 368 415 421 431 728 754
+2 tablespoons any flavor fruit jelly ::: 651
+2 tablespoons balsamic vinegar ::: 208 227 443 487 527
+2 tablespoons balsamic vinegar, or more to taste, salt and ground black pepper to taste ::: 265
+2 tablespoons balsamic vinegar, salt and ground black pepper to taste ::: 259
+2 tablespoons balsamic vinegar, salt and pepper to taste ::: 780
+2 tablespoons bitters, or to taste ::: 169
+2 tablespoons blanched slivered almonds ::: 662
+2 tablespoons blueberry juice (Optional) ::: 487
+2 tablespoons brown sugar ::: 23 30 54 61 85 92 116 123 125 128 245 470 676 722 751 758 766 770
+2 tablespoons butter ::: 11 23 42 54 73 85 104 116 140 190 239 306 340 346 347 352 452 569 588 619 766
+2 tablespoons butter, aluminum foil ::: 136
+2 tablespoons butter, cut into 8 pieces ::: 378
+2 tablespoons butter, melted ::: 334 385 420 475 543 573
+2 tablespoons butter, room temperature ::: 480
+2 tablespoons butter, softened ::: 388 438 611
+2 tablespoons canola oil ::: 312 676 690
+2 tablespoons capers, drained ::: 330
+2 tablespoons chamoy (Mexican chili fruit condiment) ::: 714
+2 tablespoons chia seeds, or more to taste ::: 191
+2 tablespoons chicken stock ::: 644
+2 tablespoons chili powder ::: 649
+2 tablespoons chopped cilantro, divided, salt and ground black pepper to taste ::: 644
+2 tablespoons chopped fresh chives ::: 445
+2 tablespoons chopped fresh cilantro ::: 290 522 686 698 705 780
+2 tablespoons chopped fresh flat-leaf parsley ::: 676
+2 tablespoons chopped fresh mint ::: 223 522
+2 tablespoons chopped fresh mint, or more to taste ::: 289
+2 tablespoons chopped fresh parsley ::: 830
+2 tablespoons chopped green onion (Optional), salt to taste ::: 672
+2 tablespoons chopped green onion tops ::: 770
+2 tablespoons chopped macadamia nuts ::: 667
+2 tablespoons chopped onion ::: 819
+2 tablespoons chopped pecans ::: 575
+2 tablespoons chopped red onion ::: 833
+2 tablespoons chopped shallots ::: 507
+2 tablespoons chopped shallots, salt and freshly ground black pepper to taste ::: 698
+2 tablespoons chopped walnuts ::: 443
+2 tablespoons cider vinegar ::: 649
+2 tablespoons coarse granulated sugar, or as needed (Optional) ::: 414
+2 tablespoons confectioners' sugar ::: 466
+2 tablespoons cornstarch ::: 151 642 649 751 761 766 777
+2 tablespoons cream cheese ::: 796
+2 tablespoons creme de cassis liqueur ::: 223
+2 tablespoons crushed pineapple, or more to taste ::: 747
+2 tablespoons dried cherries, chopped ::: 176
+2 tablespoons dry mustard powder ::: 161 754
+2 tablespoons extra virgin olive oil ::: 227 677
+2 tablespoons extra-virgin olive oil ::: 254 305 392 536 698
+2 tablespoons finely chopped almonds (Optional) ::: 512
+2 tablespoons finely chopped fresh cilantro ::: 655
+2 tablespoons finely chopped lemongrass ::: 312
+2 tablespoons finely chopped unsalted, dry-roasted peanuts ::: 779
+2 tablespoons fish sauce ::: 683 779 788 794
+2 tablespoons fresh lemon juice ::: 302 308 336 526
+2 tablespoons fresh lemon zest ::: 325
+2 tablespoons fresh lime juice ::: 680
+2 tablespoons freshly grated Parmesan cheese ::: 340
+2 tablespoons freshly ground cardamom ::: 532
+2 tablespoons garlic powder, divided ::: 346
+2 tablespoons gin, or to taste ::: 295
+2 tablespoons good quality bourbon whiskey ::: 402
+2 tablespoons grapeseed oil or olive oil ::: 827
+2 tablespoons grated lemon zest ::: 271
+2 tablespoons ground black pepper ::: 721
+2 tablespoons ground cinnamon ::: 10 41 72 103 532
+2 tablespoons guacamole ::: 834
+2 tablespoons heavy cream ::: 160 486
+2 tablespoons honey ::: 208 419 506 654 658 671 690 789
+2 tablespoons honey, or to taste ::: 229 585 657
+2 tablespoons ketchup ::: 506
+2 tablespoons lemon juice ::: 11 42 73 104 243 260 270 307 311 327 333 352 493 536 542 550 805
+2 tablespoons light brown sugar ::: 512
+2 tablespoons light corn syrup ::: 182
+2 tablespoons lime juice ::: 290 398 649 683 686 686 692 709 779 783
+2 tablespoons lime juice, or more to taste ::: 254
+2 tablespoons lime zest ::: 682
+2 tablespoons maple syrup ::: 191 520 757
+2 tablespoons maple syrup, divided ::: 533 576
+2 tablespoons margarine ::: 464 465
+2 tablespoons margarine, melted ::: 752
+2 tablespoons mayonnaise ::: 690
+2 tablespoons melted butter ::: 432
+2 tablespoons milk ::: 20 51 82 113 181 750
+2 tablespoons minced fresh mint ::: 529
+2 tablespoons minced fresh parsley ::: 529
+2 tablespoons minced shallots ::: 337
+2 tablespoons olive oil ::: 223 225 259 274 327 330 340 508 518 523 555 672 676 686 791 819
+2 tablespoons olive oil, divided ::: 238
+2 tablespoons olive oil, or as needed, divided ::: 705
+2 tablespoons olive oil, or to taste ::: 535
+2 tablespoons olive oil, salt and ground black pepper to taste ::: 529
+2 tablespoons packed brown sugar ::: 441 469
+2 tablespoons paprika ::: 686
+2 tablespoons peanut butter ::: 594
+2 tablespoons peanut butter, or to taste ::: 687
+2 tablespoons pickled ginger ::: 802
+2 tablespoons pomegranate juice ::: 509
+2 tablespoons pomegranate molasses ::: 506
+2 tablespoons pomegranate seeds ::: 505
+2 tablespoons pomegranate vinegar ::: 522
+2 tablespoons poppy seeds ::: 784
+2 tablespoons raspberry vinegar ::: 645
+2 tablespoons red wine vinegar ::: 270 470 817
+2 tablespoons rum ::: 483
+2 tablespoons salt ::: 649
+2 tablespoons salted butter, cut into bits ::: 168
+2 tablespoons sherry ::: 774
+2 tablespoons soy sauce ::: 327 671 751 777
+2 tablespoons soy sauce, or more to taste ::: 747
+2 tablespoons sugar (Optional) ::: 518
+2 tablespoons sugar ::: 251
+2 tablespoons taco seasoning mix, divided ::: 806
+2 tablespoons tapioca ::: 455
+2 tablespoons toasted pine nuts ::: 208
+2 tablespoons tomato paste ::: 565
+2 tablespoons turbinado sugar ::: 527
+2 tablespoons unsalted butter, melted ::: 126 275
+2 tablespoons unsalted butter, room temperature and cut into chunks ::: 482
+2 tablespoons vegetable oil ::: 203 470 699 765 837
+2 tablespoons vegetable oil, divided, or more as needed ::: 149
+2 tablespoons wasabi paste ::: 824
+2 tablespoons water ::: 190 212 286 396 622 708
+2 tablespoons water, or as needed ::: 495 757
+2 tablespoons wheat germ ::: 569
+2 tablespoons white balsamic vinegar ::: 250
+2 tablespoons white sugar ::: 6 37 68 99 179 368 402 409 418 431 482 490 653 672 785
+2 tablespoons white sugar, or as needed ::: 516
+2 tablespoons white sugar, or to taste ::: 211 266 398 692
+2 tablespoons white vinegar ::: 775
+2 tablespoons whole almonds, or as desired (Optional) ::: 685
+2 tablespoons whole cloves ::: 367
+2 teaspoons Dijon mustard ::: 433
+2 teaspoons Dijon-style prepared mustard ::: 834
+2 teaspoons Mexican vanilla extract ::: 664
+2 teaspoons Worcestershire sauce ::: 715
+2 teaspoons all-purpose flour ::: 465 492
+2 teaspoons all-purpose flour, or as needed ::: 364
+2 teaspoons baking powder ::: 25 27 56 58 87 89 118 120 162 163 175 187 205 226 370 379 383 385 386 589 605 609 689
+2 teaspoons baking soda ::: 130 540 545 563 564 567 568 571 590 673 727
+2 teaspoons balsamic vinegar ::: 207
+2 teaspoons butter ::: 125
+2 teaspoons chia seeds ::: 640
+2 teaspoons chili-lime seasoning (such as Tajin®) ::: 714
+2 teaspoons chopped fresh chives, or to taste ::: 809
+2 teaspoons cider vinegar ::: 492
+2 teaspoons coconut oil ::: 662
+2 teaspoons confectioners' sugar ::: 652 654
+2 teaspoons cornstarch ::: 15 46 77 108 414 776
+2 teaspoons crushed garlic ::: 693
+2 teaspoons curry powder ::: 713
+2 teaspoons diced onion ::: 444
+2 teaspoons distilled white vinegar ::: 652
+2 teaspoons finely chopped crystallized ginger ::: 431
+2 teaspoons garlic powder ::: 139
+2 teaspoons ground allspice ::: 425 485
+2 teaspoons ground cayenne pepper ::: 485
+2 teaspoons ground cinnamon (Optional) ::: 387
+2 teaspoons ground cinnamon ::: 5 17 21 36 48 52 67 79 83 98 110 114 129 130 131 137 141 215 284 488 558 571 605 673 730
+2 teaspoons ground cinnamon, divided ::: 144
+2 teaspoons ground cumin ::: 713 806
+2 teaspoons ground dried chile pepper ::: 693
+2 teaspoons ground ginger ::: 485 694
+2 teaspoons ground nutmeg ::: 425 485 571 694
+2 teaspoons honey ::: 332 721 808
+2 teaspoons hot chili sauce (such as Sriracha®) ::: 770
+2 teaspoons hot pepper sauce ::: 831
+2 teaspoons hot water ::: 228
+2 teaspoons lemon juice ::: 177 256 368 593 672 675
+2 teaspoons lemon zest ::: 333
+2 teaspoons lemon zest, finely chopped ::: 657
+2 teaspoons light brown sugar ::: 312
+2 teaspoons lime juice ::: 825
+2 teaspoons maple extract ::: 236
+2 teaspoons milk ::: 23 54 85 116
+2 teaspoons minced fresh ginger root ::: 436 693
+2 teaspoons minced garlic ::: 312
+2 teaspoons minced garlic, kosher salt and ground black pepper to taste ::: 527
+2 teaspoons oyster sauce ::: 658
+2 teaspoons prepared mustard ::: 766
+2 teaspoons pumpkin pie spice ::: 612
+2 teaspoons red pepper flakes ::: 672
+2 teaspoons salt ::: 17 48 79 110 150 303 686 775
+2 teaspoons smoked paprika ::: 520
+2 teaspoons soy sauce ::: 312
+2 teaspoons vanilla ::: 466
+2 teaspoons vanilla extract ::: 13 26 44 57 75 88 106 119 130 157 197 323 376 434 457 497 498 545 552 593 599 615 745 755 804
+2 teaspoons vanilla sugar ::: 482
+2 teaspoons vegetable oil ::: 149
+2 teaspoons water ::: 134 654
+2 teaspoons white balsamic vinegar ::: 261 262
+2 teaspoons white sugar ::: 252 293
+2 thick slices French bread ::: 438
+2 tomatoes, chopped ::: 823
+2 tomatoes, diced ::: 697
+2 tomatoes, seeded and chopped ::: 798
+2 very ripe bananas ::: 633
+2 wedges lemon ::: 310
+2 ¼ cups all-purpose baking mix ::: 455
+2 ¼ cups all-purpose flour ::: 150 192 664
+2 ¼ cups diced fresh mango ::: 693
+2 ¼ cups hot vegetable broth ::: 508
+2 ¼ cups milk ::: 252
+2 ¼ cups sifted all-purpose flour ::: 181
+2 ¼ cups sifted cake flour ::: 193
+2 ¼ cups unsalted butter, at room temperature ::: 495
+2 ¼ pounds Italian prune plums, halved and pitted ::: 482
+2 ½ cups all-purpose flour ::: 180 356 545 598 609 612 768 784
+2 ½ cups apples - peeled, cored, and sliced ::: 12 43 74 105
+2 ½ cups blanched almond flour ::: 191
+2 ½ cups chocolate chips ::: 556
+2 ½ cups confectioners' sugar ::: 495
+2 ½ cups cooked and cubed ham ::: 766
+2 ½ cups crushed cornflakes cereal ::: 181
+2 ½ cups dried currants ::: 160
+2 ½ cups fresh bread crumbs ::: 454
+2 ½ cups ground cherries ::: 190
+2 ½ cups ice, divided ::: 300
+2 ½ cups orange juice ::: 725
+2 ½ cups persimmon pulp ::: 544
+2 ½ cups pineapple juice ::: 725
+2 ½ cups pitted and sliced plums ::: 486
+2 ½ cups pomegranate juice ::: 532
+2 ½ cups raisins ::: 160
+2 ½ cups sliced peaches ::: 380
+2 ½ cups water ::: 624 693
+2 ½ cups water, divided ::: 282
+2 ½ cups white sugar ::: 159 159
+2 ½ fluid ounces club soda, or as needed ::: 503
+2 ½ gallons water ::: 280
+2 ½ ounces Gorgonzola cheese, crumbled ::: 445
+2 ½ pounds fresh peaches - peeled, pitted and chopped ::: 361
+2 ½ quarts chicken stock ::: 826
+2 ½ tablespoons fresh lemon juice, or more to taste ::: 318
+2 ½ tablespoons mayonnaise ::: 825
+2 ½ tablespoons paprika ::: 677
+2 ½ tablespoons raspberry jam ::: 645
+2 ½ tablespoons salt ::: 677
+2 ½ tablespoons sesame seeds ::: 828
+2 ½ teaspoons active dry yeast ::: 569
+2 ½ teaspoons baking powder ::: 157 193 217 461 745
+2 ½ teaspoons dried sage ::: 22 53 84 115
+2 ½ teaspoons lemon zest ::: 344
+2 ½ teaspoons minced garlic ::: 450
+2 ½ teaspoons salt, divided ::: 309 619 728
+2 ½ teaspoons white sugar, divided, or more to taste ::: 297
+2 ¾ cups all-purpose flour ::: 478
+2 ⅓ cups white sugar ::: 693
+2 ⅔ cups all-purpose flour ::: 820
+2 ⅛ cups white sugar ::: 593
+20 ounces pineapple chunks, drained ::: 760
+20 pitted dates ::: 575
+20 ripe Fuyu persimmons, peeled and coarsely chopped ::: 547
+24 almonds ::: 207
+24 cloves garlic ::: 301
+24 kiwis, peeled and mashed ::: 639
+24 maraschino cherries ::: 729
+25 Italian prune plums ::: 473
+25 clear, plastic (10 ounce) cups ::: 665
+26 cups white sugar, divided ::: 280
+26 ounces canned mango pulp ::: 701
+27 prickly pears (cactus fruit) ::: 429
+28 whole cloves ::: 280
+3 (11 ounce) cans mandarin oranges, drained ::: 309 728
+3 (12 inch) flour tortillas, canola cooking spray ::: 666
+3 (14 ounce) cans chicken broth ::: 806
+3 (32 ounce) cartons fat-free, low-sodium chicken broth ::: 322
+3 (4 ounce) cans chopped green chile peppers, drained ::: 837
+3 (8 ounce) packages cream cheese, softened ::: 553
+3 (9 inch) refrigerated prerolled pie crusts ::: 144
+3 1-pint canning jars with lids and rings, or as needed ::: 237
+3 Granny Smith apples - peeled, cored and sliced ::: 148
+3 Hachiya persimmons, pulp extracted ::: 556
+3 Thai green chiles ::: 779
+3 apples -- peeled, cored, and chopped ::: 31 62 93 124
+3 apples, cut into chunks ::: 446
+3 apples, unpeeled and halved ::: 639
+3 baby cucumbers, seeded and cut into cubes ::: 254
+3 bananas (ripe or very ripe work best) ::: 591
+3 bananas, mashed ::: 592 610 629
+3 bananas, peeled ::: 394
+3 bananas, peeled and sliced lengthwise and crosswise ::: 587
+3 bananas, sliced ::: 786
+3 canned figs ::: 245
+3 carrots, chopped ::: 826
+3 celery ribs, sliced ::: 762
+3 cinnamon sticks ::: 7 38 69 100
+3 clementine oranges, quartered ::: 169
+3 cloves garlic ::: 788
+3 cloves garlic, chopped ::: 694
+3 cloves garlic, cut into thirds ::: 223
+3 cloves garlic, halved ::: 775
+3 cloves garlic, minced ::: 671
+3 cloves garlic, minced, or more to taste ::: 791
+3 cloves garlic, peeled ::: 779
+3 cooked, boneless chicken breast halves, diced ::: 178
+3 cups 100 proof vodka ::: 460
+3 cups all-purpose flour ::: 284 344 363 373 434 461 540 556 563 593 605 626 755
+3 cups apples - peeled, cored and chopped ::: 27 58 89 120 131
+3 cups arugula ::: 262
+3 cups bread flour ::: 480
+3 cups cherries, pitted ::: 168
+3 cups chicken broth ::: 303
+3 cups chopped cabbage ::: 147
+3 cups chopped plums ::: 498
+3 cups chopped watermelon ::: 290
+3 cups chopped, cooked chicken meat ::: 798
+3 cups cold skim milk ::: 596
+3 cups cold water ::: 248
+3 cups confectioners' sugar ::: 307
+3 cups cooked rice ::: 826
+3 cups cubed English cucumber ::: 255
+3 cups cubed cantaloupe ::: 275
+3 cups cubed seeded watermelon ::: 253
+3 cups distilled white vinegar ::: 694
+3 cups fresh figs, stemmed and quartered ::: 237
+3 cups golden raisins ::: 187
+3 cups green leaf lettuce, rinsed and torn ::: 509
+3 cups ice, or as needed ::: 503
+3 cups leafy salad green mix ::: 501
+3 cups mango - peeled, seeded, and cubed ::: 689
+3 cups mangos, peeled, seeded and chopped ::: 710
+3 cups mashed fresh ripe figs ::: 210
+3 cups pecans ::: 575
+3 cups peeled, sliced carrots, salt and ground black pepper to taste ::: 537
+3 cups pitted tart red cherries ::: 203
+3 cups pitted, chopped fresh cherries ::: 177
+3 cups shredded cabbage ::: 707
+3 cups sifted all-purpose flour ::: 430 497
+3 cups sliced Bartlett pears ::: 415
+3 cups stemmed and coarsely chopped figs ::: 216
+3 cups sugar ::: 448
+3 cups vanilla bean ice cream ::: 151
+3 cups water ::: 9 40 71 102 169 266
+3 cups water, or as needed ::: 146
+3 cups white sugar ::: 169 177 210 237 240 264 540 561
+3 cups whole milk ::: 483
+3 egg whites ::: 286
+3 egg whites, room temperature ::: 193
+3 egg yolks ::: 286 495
+3 egg yolks, beaten ::: 588
+3 egg, beaten ::: 382
+3 eggs ::: 179 213 228 416 434 457 462 466 498 568 593 599 673 682 689 729 783 798 820
+3 eggs, beaten ::: 220 454 544 611
+3 eggs, lightly beaten ::: 363 391 573
+3 fresh thyme sprigs, or more to taste ::: 463
+3 frozen cranberries ::: 516
+3 green onions, chopped ::: 690 798
+3 green onions, thinly sliced ::: 695
+3 ice cubes ::: 628 681
+3 kiwifruit, peeled and diced ::: 655
+3 kiwis, peeled and finely chopped ::: 661
+3 large avocados, peeled and pitted ::: 716
+3 large bananas, mashed ::: 584
+3 large eggs ::: 130 156 284 299 626 741 764
+3 large eggs, at room temperature ::: 217
+3 large green bell peppers, seeded and coarsely chopped ::: 439
+3 large limes, cut into wedges ::: 705
+3 large onions, coarsely chopped ::: 439
+3 large ripe d'Anjou pears - peeled, cored, and diced ::: 420
+3 large ripe mangoes, peeled, pitted, and diced ::: 699
+3 large ripe peaches - peeled, pitted, and sliced ::: 489
+3 lemons - rinsed, sliced and seeded ::: 264
+3 lemons ::: 317
+3 lemons, juiced ::: 494
+3 medium Granny Smith apples - peeled, cored, and sliced into eighths ::: 149
+3 medium carrots, chopped, or more to taste ::: 322
+3 oranges, juiced ::: 494
+3 ounces Colby-Monterey Jack cheese, sliced ::: 834
+3 ounces persimmon skin, finely sliced ::: 542
+3 ounces pineapple juice ::: 732
+3 ounces prosciutto ::: 219
+3 pears - peeled, cored and cut into wedges ::: 512
+3 pears - peeled, cored and sliced ::: 416 418
+3 pears - peeled, cored, and quartered ::: 405
+3 pears, thinly sliced ::: 450
+3 portobello mushrooms, cut into quarters ::: 777
+3 pounds Fuyu persimmons - peeled, cored, and sliced ::: 541
+3 pounds Italian prune plums ::: 496
+3 pounds assorted chicken pieces such as breasts, thighs, wings, and drumsticks ::: 776
+3 pounds bone-in chicken pieces ::: 532
+3 pounds lamb shoulder blade chops, salt and freshly ground pepper to taste ::: 505
+3 pounds pork butt, cut into 2-inch cubes ::: 760
+3 pounds potatoes, peeled and cut into thick wedges ::: 303
+3 puff pastry rectangles ::: 472
+3 ribs celery, chopped ::: 322
+3 ripe bananas, mashed ::: 582 583 607 631
+3 ripe mangoes - peeled, pitted, and diced ::: 705
+3 saffron threads (Optional) ::: 670
+3 skinless, boneless chicken breast halves ::: 346
+3 slices cantaloupe, peeled and seeded ::: 281
+3 slices cooked turkey bacon, chopped, divided ::: 825
+3 slices prosciutto, trimmed of all fat and cut into strips ::: 229
+3 slices smoked turkey breast ::: 834
+3 sprigs cilantro, or more to taste, leaves removed and stems discarded ::: 683
+3 sprigs fresh basil, stems removed ::: 259
+3 sprigs fresh mint ::: 293
+3 strips orange zest ::: 263
+3 tablespoons all-purpose flour ::: 2 33 64 95 190 541 762 773
+3 tablespoons all-purpose flour, or more as needed ::: 422
+3 tablespoons apple cider vinegar ::: 529
+3 tablespoons balsamic vinegar ::: 793
+3 tablespoons balsamic vinegar, salt and freshly ground black pepper to taste ::: 222
+3 tablespoons brown sugar ::: 660 774
+3 tablespoons butter ::: 1 19 32 50 63 81 94 112 337 461
+3 tablespoons butter, softened ::: 158 365 410
+3 tablespoons canola oil, divided ::: 520
+3 tablespoons champagne vinegar ::: 528
+3 tablespoons chocolate flavored protein powder ::: 622
+3 tablespoons chopped almonds ::: 420
+3 tablespoons chopped fresh cilantro ::: 716
+3 tablespoons cold water, or more as needed , Reynolds® Parchment Paper, Reynolds Wrap® Aluminum Foil ::: 417
+3 tablespoons corn syrup ::: 158
+3 tablespoons cornstarch ::: 168 364 397 675 747 750
+3 tablespoons crumbled Gorgonzola cheese ::: 452
+3 tablespoons extra virgin olive oil, salt and pepper to taste ::: 336
+3 tablespoons extra-virgin olive oil ::: 214 222 261
+3 tablespoons fish sauce ::: 748
+3 tablespoons fresh lemon juice ::: 347
+3 tablespoons fresh lime juice ::: 293 684
+3 tablespoons grenadine syrup ::: 725
+3 tablespoons ground cumin ::: 837
+3 tablespoons habanero hot sauce ::: 651
+3 tablespoons heavy cream ::: 179
+3 tablespoons honey ::: 223 801 813
+3 tablespoons ketchup ::: 327
+3 tablespoons lemon juice ::: 5 17 36 48 67 79 98 110 215 258 344 726
+3 tablespoons lime juice ::: 255
+3 tablespoons margarine ::: 468 559
+3 tablespoons margarine, melted ::: 455
+3 tablespoons melted butter ::: 553 709 735
+3 tablespoons milk ::: 133 461
+3 tablespoons minced garlic ::: 302
+3 tablespoons minced white onion ::: 726
+3 tablespoons olive oil ::: 262 265 522 531 697 777
+3 tablespoons olive oil, divided ::: 738
+3 tablespoons olive oil, divided, salt and pepper to taste ::: 301
+3 tablespoons orange-flavored liqueur (such as Cointreau®) ::: 653
+3 tablespoons pomegranate seeds ::: 514 554
+3 tablespoons powdered fruit pectin ::: 348 426
+3 tablespoons rice vinegar ::: 802 810
+3 tablespoons soy sauce ::: 738 774 777
+3 tablespoons sugar ::: 473
+3 tablespoons unsalted butter ::: 436
+3 tablespoons unsalted shelled pistachios ::: 508
+3 tablespoons vegetable oil ::: 201 613
+3 tablespoons vegetable oil, divided ::: 762
+3 tablespoons water ::: 182 710
+3 tablespoons white sugar ::: 190 273 327 334 455 553 648 802 816
+3 tablespoons white wine vinegar ::: 690
+3 teaspoons baking powder ::: 188 614 768
+3 teaspoons baking soda ::: 599
+3 teaspoons bread machine yeast ::: 480
+3 teaspoons chopped fresh thyme, divided ::: 149
+3 teaspoons ground cinnamon ::: 30 61 92 123
+3 teaspoons ground cinnamon, divided ::: 599
+3 teaspoons vanilla sugar ::: 30 61 92 123
+3 tomatoes, seeded and chopped ::: 700
+3 very ripe bananas ::: 637
+3 ¼ cups self-rising flour ::: 513
+3 ¼ cups white sugar, divided ::: 460 599
+3 ½ cups boiling water ::: 316
+3 ½ cups white sugar ::: 376
+3 ½ ounces compressed fresh yeast ::: 495
+3 ½ pounds apples, cored and diced ::: 146
+3 ½ tablespoons rum ::: 587
+3 ½ tablespoons water ::: 30 61 92 123
+3 ¾ cups cubed white bread ::: 22 53 84 115
+30 chicken wing sections ::: 671
+4 (12 fluid ounce) cans or bottles lemon-lime soda (such as Sprite®) ::: 374 674 767
+4 (14 ounce) cans vegetable broth, salt and pepper to taste ::: 837
+4 (4 ounce) fillets orange roughy ::: 335
+4 (4 ounce) mahi mahi fillets ::: 672
+4 (4 ounce) pork chops ::: 245
+4 (6 inch) corn tortillas ::: 822
+4 (6 ounce) fillets salmon ::: 523
+4 (6 ounce) mahi mahi fillets, cut into 1-inch slices ::: 676
+4 (6 ounce) salmon steaks ::: 697
+4 (6 ounce) tuna steaks ::: 783
+4 (750 milliliter) bottles moscato wine ::: 374 674 767
+4 (8 ounce) packages reduced-fat cream cheese, softened ::: 665
+4 Bosc pears - cored, peeled, stems left on ::: 448
+4 Conference pears - peeled, halved, and cored ::: 419
+4 Cornish game hens ::: 301
+4 Fuyu persimmons, peeled and chopped ::: 580
+4 Granny Smith apples - peeled, cored and coarsely shredded ::: 651
+4 Granny Smith apples - peeled, cored and finely diced ::: 160
+4 Granny Smith apples - peeled, cored and sliced ::: 11 42 73 104
+4 Granny Smith apples - peeled, cored, and sliced ::: 10 41 72 103
+4 apples - peeled, cored and chopped ::: 3 34 65 96
+4 avocados, halved and pitted ::: 821 835
+4 bananas, sliced ::: 588 596 603
+4 black plums, pitted and thinly sliced ::: 468
+4 boneless pork chops ::: 751
+4 boneless pork chops, salt and ground black pepper to taste ::: 470
+4 cloves garlic, chopped ::: 760
+4 cloves garlic, minced ::: 485 715 770
+4 cloves garlic, pressed ::: 491
+4 cloves garlic, sliced ::: 505
+4 cubes ice cubes ::: 688
+4 cucumbers, trimmed and cut into chunks ::: 272
+4 cups 1/2-inch cubes watermelon ::: 256
+4 cups French bread, torn into small pieces ::: 391
+4 cups Mission figs, stemmed ::: 215
+4 cups all-purpose flour ::: 496 544 567 571
+4 cups apple cider vinegar ::: 401
+4 cups apples - peeled, cored and diced ::: 21 52 83 114
+4 cups arugula ::: 208
+4 cups assorted cut-up fruit (kiwi, strawberries, blueberries, drained canned mandarin oranges) ::: 641
+4 cups boiling water, or as needed ::: 161 754
+4 cups cherries (with pits) ::: 179
+4 cups chicken broth ::: 14 45 76 107 555
+4 cups chopped pecans ::: 183
+4 cups chopped walnuts ::: 532
+4 cups crushed ice ::: 494
+4 cups cubed seeded watermelon ::: 260 267 282 451
+4 cups cubed seedless watermelon ::: 278
+4 cups cubed watermelon ::: 248 287
+4 cups diced seedless watermelon ::: 258
+4 cups fresh baby spinach, torn ::: 287
+4 cups fresh peaches - pitted, skinned, and sliced ::: 397
+4 cups heavy cream ::: 376
+4 cups mashed raspberries ::: 320
+4 cups packed brown sugar ::: 401
+4 cups peeled and sliced fresh peaches ::: 379
+4 cups peeled and sliced mango ::: 675
+4 cups peeled and sliced pears ::: 421
+4 cups peeled, cored and chopped apple ::: 449
+4 cups peeled, cored and chopped pears ::: 430 449
+4 cups pitted cherries ::: 174
+4 cups pitted sour cherries ::: 170
+4 cups pitted tart red cherries ::: 153
+4 cups pomegranate juice ::: 504 518
+4 cups pomegranate juice, divided ::: 521
+4 cups reduced sodium chicken broth ::: 436
+4 cups seedless watermelon, diced ::: 270
+4 cups shredded, cooked chicken ::: 722
+4 cups sliced fresh peaches ::: 351 389
+4 cups soft bread cubes ::: 135
+4 cups spring mix ::: 270
+4 cups strong brewed black tea, chilled ::: 494
+4 cups unsweetened apple juice ::: 24 55 86 117
+4 cups vegetable broth ::: 235
+4 cups water ::: 11 42 73 104 200 206 276 419 787
+4 cups white sugar ::: 129 276 320 367 474 639 706
+4 cups young arugula leaves, rinsed and dried ::: 827
+4 drops red food coloring ::: 479
+4 egg whites ::: 430
+4 egg whites, at room temperature ::: 515 557
+4 eggs ::: 126 180 188 192 197 373 483 484 540 563 734 755
+4 firm pears - peeled, cored, and halved, or more as needed ::: 411
+4 flounder fillets ::: 350
+4 fluid ounces pineapple juice ::: 740
+4 fresh fig slices ::: 217
+4 fresh figs ::: 246
+4 fresh figs, chopped into 1/2-inch pieces ::: 217
+4 fresh peaches, or as needed ::: 366
+4 habanero chiles - stemmed, halved, and seeded ::: 706
+4 half pint canning jars with lids and rings ::: 177
+4 ice cubes ::: 167 606 733
+4 ice cubes, crushed, or as needed ::: 247
+4 inch piece fresh ginger root, peeled and minced ::: 699
+4 jalapeno peppers, coarsely chopped ::: 439
+4 kiwis, peeled and seeded ::: 654
+4 large cloves fresh garlic, peeled and sliced ::: 343
+4 large eggs ::: 315 632 739 744
+4 large eggs, beaten ::: 590
+4 large pears - peeled, cored and sliced ::: 403
+4 large ripe persimmons, peeled and sliced ::: 559
+4 large russet potatoes ::: 481
+4 large tart apples - peeled, cored and sliced 1/4 inch thick ::: 15 46 77 108
+4 limes, juiced ::: 700
+4 mangos - peeled, seeded, and cubed ::: 684
+4 maraschino cherries, halved for garnish ::: 189
+4 medium apples - peeled, cored and sliced ::: 502
+4 medium apples - peeled, cored, and chopped ::: 141
+4 medium mangos - peeled, seeded, and cubed ::: 698
+4 medium red onions, thinly sliced ::: 532
+4 oranges ::: 321
+4 ounces candied mixed fruit peel, chopped ::: 454
+4 ounces cream cheese, softened ::: 821
+4 ounces feta cheese, cut into 1/4-inch cubes ::: 262
+4 ounces herbed goat cheese (chevre) ::: 207
+4 ounces honey-flavored goat cheese ::: 219
+4 ounces milk chocolate, chopped ::: 418
+4 ounces shredded Swiss cheese ::: 444
+4 ounces shredded suet ::: 454
+4 ounces sliced provolone cheese ::: 445
+4 passion fruits ::: 652
+4 peaches, halved and pitted ::: 246
+4 pears, cored and cut into 1/2-inch slices ::: 432
+4 pears, cut into chunks ::: 446
+4 plums - peeled, pitted, and cut into small chunks ::: 458
+4 plums, halved and pitted ::: 469
+4 plums, pitted and chopped ::: 454
+4 pounds fresh clingstone peaches, blanched and peeled ::: 367
+4 pounds medium pears, quartered and cored ::: 437
+4 pounds pork spareribs ::: 795
+4 pounds sliced peeled peaches ::: 401
+4 ripe Fuyu persimmons, chopped into small pieces ::: 574
+4 ripe avocados, peeled and pitted ::: 538
+4 ripe bananas, cut into chunks ::: 625
+4 ripe bananas, mashed ::: 598 634
+4 ripe peaches, halved and pitted ::: 378
+4 roma (plum) tomatoes, diced ::: 800
+4 roma (plum) tomatoes, seeded and chopped ::: 817
+4 saffron threads ::: 508
+4 scoops vanilla ice cream ::: 378
+4 sheets nori (dry seaweed) ::: 810
+4 sheets nori seaweed sheets ::: 802
+4 skinless, boneless chicken breast halves ::: 327 792
+4 slices Japanese milk bread, crusts removed ::: 647
+4 slices lime ::: 282
+4 slices watermelon ::: 282
+4 slices whole-grain bread ::: 830
+4 sprigs fresh mint leaves for garnish (Optional) ::: 512
+4 sprigs fresh rosemary ::: 331 339
+4 tablespoons all-purpose flour ::: 170
+4 tablespoons balsamic vinaigrette ::: 499
+4 tablespoons butter ::: 137 310 359
+4 tablespoons butter, melted ::: 560
+4 tablespoons canola oil, divided ::: 823
+4 tablespoons olive oil ::: 686
+4 tablespoons quick-cooking tapioca ::: 174
+4 tablespoons sour cream ::: 495
+4 tablespoons sour cream, olive oil ::: 644
+4 tablespoons unsalted butter ::: 402
+4 tablespoons unsalted butter, melted ::: 22 53 84 115
+4 tablespoons white sugar ::: 495
+4 tablespoons white sugar, divided ::: 356
+4 tart green apples ::: 137
+4 teaspoons baking powder ::: 482
+4 teaspoons cider vinegar ::: 766
+4 teaspoons ground allspice ::: 694
+4 teaspoons margarine ::: 387
+4 teaspoons olive oil, divided ::: 566
+4 teaspoons vanilla extract ::: 665
+4 teaspoons vanilla sugar ::: 484
+4 thin slices prosciutto, finely chopped ::: 235
+4 tomatoes, chopped ::: 398 692
+4 tomatoes, cut into 1-inch dice ::: 250
+4 tuna steaks ::: 686
+4 ½ cups all-purpose flour ::: 599
+4 ½ cups mashed ripe pears ::: 348 426
+4 ½ cups white sugar ::: 5 17 36 48 67 79 98 110 360 429
+4 ½ pounds plums, pitted and diced ::: 467
+4 ¾ cups all-purpose flour ::: 482
+40 buttery round crackers (such as Ritz®), crushed ::: 772
+40 crackers ::: 242
+5 (3 inch) cinnamon sticks ::: 367
+5 Bartlett pears, peeled and chopped ::: 412
+5 Granny Smith apples -- peeled, cored, quartered, and thinly sliced ::: 144
+5 cloves cloves garlic, minced or pressed through a garlic press ::: 318
+5 cubes ice ::: 816
+5 cups apples - peeled, cored and sliced ::: 136
+5 cups chopped onions ::: 485
+5 cups coarsely chopped mixed fruit (apples, plums, and pears) ::: 453
+5 cups confectioners' sugar ::: 333
+5 cups cubed seeded watermelon ::: 688
+5 cups peeled, cubed, and seeded watermelon ::: 269
+5 cups plums, pitted and sliced ::: 461
+5 cups pureed persimmons ::: 561
+5 cups sliced peeled peaches ::: 352
+5 cups white sugar ::: 216 485
+5 dried pitted prunes, chopped ::: 477
+5 eggs ::: 396
+5 firm pears ::: 402
+5 fresh blueberries ::: 797
+5 fresh peaches - peeled, pitted and halved ::: 383
+5 fresh plums, pitted and coarsely chopped ::: 470
+5 green onions, chopped ::: 700
+5 kiwis, peeled and diced ::: 651
+5 leaves fresh basil, or more to taste ::: 562
+5 maraschino cherries, or more to taste ::: 169
+5 medium Roma (plum) tomatoes, diced ::: 785
+5 medium ripe plums, pitted and sliced ::: 489
+5 ounces chopped preserved ginger ::: 401
+5 ounces glace cherries, roughly chopped ::: 154
+5 ounces white sugar ::: 542
+5 overripe Fuyu persimmons, mashed ::: 558
+5 pods cardamom, crushed ::: 419
+5 pounds fresh Damson or Damask plums ::: 474
+5 pounds watermelon, cut into bite-size cubes ::: 289
+5 quarts very ripe plums, pitted, or as needed ::: 491
+5 roma (plum) tomatoes, diced ::: 829
+5 slices white bread, cubed ::: 734
+5 slices white bread, torn ::: 744
+5 small red hot chile peppers, seeded and chopped ::: 694
+5 tablespoons butter ::: 223
+5 teaspoons chopped fresh basil ::: 223
+5 ½ cups all-purpose flour, or more as needed ::: 495
+5 ½ pounds apples - peeled, cored and finely chopped ::: 129
+6 (1/2 inch thick) slices Italian bread, toasted, sea salt and ground black pepper to taste ::: 227
+6 apples - peeled, cored, and sliced ::: 6 37 68 99
+6 apples ::: 20 51 82 113
+6 corn tortillas ::: 705
+6 cups Fuyu persimmons, peeled and thinly sliced ::: 570
+6 cups brown sugar ::: 694
+6 cups fresh plums, pitted and quartered ::: 484
+6 cups ice cubes ::: 248
+6 cups malt vinegar ::: 485
+6 cups mixed baby greens ::: 450
+6 cups peeled, cored, and sliced pears ::: 425
+6 cups quartered fresh figs ::: 240
+6 cups sifted confectioners' sugar, divided ::: 193
+6 cups thinly sliced apples ::: 18 19 49 50 80 81 111 112
+6 cups water ::: 448
+6 cups water, or more as needed ::: 304
+6 cups white sugar ::: 491 694
+6 drops red food coloring ::: 193
+6 egg whites ::: 471 652 656
+6 eggs ::: 553
+6 figs, chopped ::: 238
+6 flour tortillas ::: 644
+6 fluid ounces cola-flavored carbonated beverage ::: 194
+6 fresh Brussels sprouts, cored and separated into leaves ::: 520
+6 fresh figs, halved ::: 209
+6 fresh figs, quartered ::: 222
+6 fresh figs, stemmed and quartered ::: 212 239
+6 fresh peaches - pitted, skinned, and sliced ::: 388
+6 green beans, cut into 1 inch pieces ::: 779
+6 green maraschino cherries, chopped ::: 189
+6 habanero peppers, stemmed ::: 671
+6 half pint canning jars with lids and rings ::: 210
+6 half-pint canning jars with lids and rings ::: 24 55 86 117
+6 hard-boiled eggs, peeled and halved ::: 825
+6 ice cubes ::: 594 633 808
+6 large Granny Smith apples, peeled and cored ::: 9 40 71 102
+6 large apples - peeled, cored, and sliced ::: 30 61 92 123
+6 large eggs, beaten ::: 376
+6 large fresh peaches, pitted and cut into eighths ::: 377
+6 large pears, peeled and sliced ::: 413
+6 leaves basil ::: 223
+6 leaves fresh basil ::: 392
+6 leaves mint ::: 223
+6 lemons ::: 304
+6 lemons, juiced ::: 349
+6 ounces Burrata cheese, thickly sliced ::: 227
+6 ounces crumbled blue cheese ::: 289
+6 ounces fresh tomatillos - husked, rinsed, and halved ::: 814
+6 ounces goat cheese, softened ::: 242
+6 ounces pineapple juice ::: 720
+6 pounds apples ::: 17 48 79 110
+6 red maraschino cherries, chopped ::: 189
+6 ripe persimmons ::: 575
+6 sheets nori (dry seaweed) ::: 824
+6 skinless, boneless chicken breast halves ::: 238 306
+6 slices bacon ::: 798
+6 slices lemon, for garnish ::: 306
+6 slices pear (such as Bosc), salt to taste ::: 438
+6 tablespoons all-purpose flour ::: 772
+6 tablespoons butter, divided ::: 235
+6 tablespoons butter, melted ::: 544
+6 tablespoons chicken soup base ::: 324
+6 tablespoons cold, unsalted butter, cut into pieces ::: 196
+6 tablespoons rice wine vinegar ::: 824
+6 tablespoons white sugar ::: 281 286
+6 tablespoons white sugar, divided ::: 466
+6 thin slices Brie cheese, or more to taste ::: 438
+6 thin slices prosciutto, cut into thin strips ::: 239
+6 very ripe bananas, mashed ::: 599
+6 wooden craft sticks, cooking spray ::: 20 51 82 113
+6 ½ ounces 70% dark chocolate, chopped ::: 405
+6 ½ tablespoons butter, softened ::: 405
+60 maraschino cherries with stems ::: 158
+7 cups peeled, cored and sliced apples ::: 140
+7 cups pitted and quartered plums ::: 497
+7 ounces dried Mission figs, diced ::: 224
+7 ounces halloumi cheese, cut into 1-inch slabs ::: 522
+7 ripe mangoes, cored and chopped ::: 677
+7 tablespoons brown sugar ::: 420
+7 tablespoons ice-cold water, or more as needed, divided ::: 424
+7 tablespoons milk ::: 495
+7 teaspoons salt ::: 491
+7 ½ cups white sugar ::: 146 348 426 504
+8 (8 inch) flour tortillas ::: 707
+8 Black Mission figs, cut in half ::: 229
+8 apples, cored and chopped ::: 143
+8 banana peppers ::: 619
+8 black mission figs, cut in quarters ::: 234
+8 cups all-purpose flour ::: 484
+8 cups chicken broth ::: 324
+8 cups chopped spinach ::: 818
+8 cups cold water, or as needed ::: 317
+8 cups cubed seeded watermelon ::: 283
+8 cups mixed salad greens ::: 719
+8 cups peeled and sliced pears ::: 431
+8 cups peeled, cored and chopped pears ::: 435
+8 cups spinach, rinsed and torn into bite-size pieces ::: 645
+8 cups water, divided ::: 269
+8 cups white sugar ::: 206 425 435 479
+8 egg yolks ::: 324
+8 eggs ::: 159
+8 fresh figs, quartered ::: 208
+8 fresh mint leaves ::: 505
+8 half-pint canning jars with lids and rings ::: 491
+8 half-pint canning jars with lids and rings, or as needed ::: 348 426
+8 ice cubes ::: 801
+8 large tart apples ::: 13 44 75 106
+8 mangoes - peeled, seeded, and sliced ::: 702
+8 maraschino cherries ::: 752
+8 ounces cooked chicken breast, chopped ::: 322
+8 ounces frozen whipped topping, thawed ::: 326
+8 ounces grape tomatoes, halved ::: 262
+8 ounces orzo pasta ::: 322
+8 ounces shredded Cheddar cheese ::: 822 836
+8 ounces smoked salmon, cut into long strips ::: 824
+8 poblano peppers ::: 500
+8 sheets nori (dry seaweed) ::: 828
+8 skinless, boneless chicken breast halves - cut into 2 inch pieces ::: 774
+8 skinless, boneless chicken thighs, salt and ground black pepper to taste ::: 214
+8 small Granny Smith apples, or as needed ::: 2 33 64 95
+8 sprigs fresh rosemary, divided ::: 301
+8 sprigs mint ::: 653
+8 strawberries, quartered ::: 645
+8 tablespoons all-purpose flour ::: 286
+8 tablespoons butter, divided ::: 329
+8 tablespoons cold unsalted butter, cut into 1/2-inch cubes ::: 417
+8 tablespoons sour cream ::: 822
+8 taco shells ::: 676
+8 teaspoons brown sugar ::: 378
+8 wooden chopsticks for handles ::: 13 44 75 106
+9 ounces penne pasta ::: 452
+9 ounces pitted prunes ::: 483
+9 ounces prepared mustard ::: 439
+9 tablespoons milk ::: 344
+9 tablespoons water ::: 569
+butter-flavored cooking spray ::: 642
+cooking spray ::: 334 410 544 610 616 634 638 729 737
+cooking spray with flour ::: 156 741
+ice ::: 171 732
+nonstick cooking spray ::: 217 545
+pastry for a double-crust 9-inch pie ::: 675
+¼ avocado - peeled, pitted and sliced ::: 834
+¼ cantaloupe - peeled, seeded and cubed ::: 251
+¼ cup agave nectar ::: 575
+¼ cup agave syrup ::: 547
+¼ cup aged balsamic vinegar ::: 211 234
+¼ cup alfalfa sprouts (Optional) ::: 499
+¼ cup all-purpose flour ::: 188 192 225 324 403 406 461 497
+¼ cup apple cider vinegar ::: 758
+¼ cup applesauce ::: 616
+¼ cup apricot preserves, pressed through sieve to remove lumps ::: 641
+¼ cup balsamic vinegar ::: 214 224 450 719 721
+¼ cup basil leaves ::: 256
+¼ cup bean sprouts ::: 834
+¼ cup blanched slivered almonds ::: 166 793
+¼ cup blueberries ::: 221
+¼ cup bourbon whiskey ::: 224
+¼ cup brandy ::: 151
+¼ cup brown sugar ::: 28 59 90 121 241 412 414 456 468 559 671 776
+¼ cup butter ::: 14 15 45 46 76 77 107 108 143 163 215 228 333 370 383 384 406 408 411 431 488 587 776
+¼ cup butter, melted ::: 132 172 311 391 570 572 579 620 759 759
+¼ cup butter, softened ::: 205 637
+¼ cup candied mixed fruit peel, chopped ::: 488
+¼ cup canola oil ::: 226 242 524
+¼ cup chopped basil leaves, olive oil cooking spray ::: 328
+¼ cup chopped cilantro ::: 805
+¼ cup chopped fresh basil leaves ::: 785
+¼ cup chopped fresh cilantro ::: 538 707 783 800 803 826
+¼ cup chopped fresh cilantro, or to taste ::: 791
+¼ cup chopped fresh parsley ::: 318
+¼ cup chopped green onion (white part only) ::: 770
+¼ cup chopped onion ::: 128 805
+¼ cup chopped pecans ::: 175
+¼ cup chopped seedless watermelon ::: 295
+¼ cup chopped tomatoes ::: 821
+¼ cup chopped walnuts (Optional) ::: 591 620
+¼ cup chopped walnuts ::: 607 673
+¼ cup cilantro leaves, chopped ::: 794
+¼ cup coarsely chopped walnuts ::: 587
+¼ cup coconut-flavored rum (such as Malibu®) ::: 725
+¼ cup cold unsalted butter, cut into pieces ::: 330
+¼ cup cold water ::: 151 198 258 356 761
+¼ cup confectioners' sugar ::: 189 581
+¼ cup cornstarch ::: 153 196
+¼ cup cranberry vinaigrette ::: 501
+¼ cup cream of coconut ::: 663
+¼ cup crumbled blue cheese ::: 443 447
+¼ cup crumbled blue cheese, salt and pepper to taste ::: 447
+¼ cup crumbled feta cheese ::: 524
+¼ cup crumbled goat cheese, or as needed ::: 229
+¼ cup crumbled goat cheese, or to taste, seeds of 1 pomegranate ::: 520
+¼ cup crushed walnuts ::: 501
+¼ cup currants ::: 223
+¼ cup dark brown sugar ::: 757
+¼ cup diced avocado ::: 695
+¼ cup diced cucumber ::: 695
+¼ cup diced mango ::: 695
+¼ cup diced red onion ::: 817
+¼ cup dried cranberries ::: 443 444
+¼ cup dried currants ::: 488
+¼ cup dry white wine ::: 330
+¼ cup extra-virgin olive oil ::: 243 270
+¼ cup extra-virgin olive oil, salt and pepper to taste ::: 783
+¼ cup farina ::: 481
+¼ cup finely chopped red bell pepper ::: 686
+¼ cup finely chopped red onion ::: 756
+¼ cup flax seed meal ::: 213
+¼ cup fresh cilantro, chopped ::: 812
+¼ cup fresh green beans, cut into 1-inch pieces ::: 788
+¼ cup fresh lemon juice ::: 561 639
+¼ cup fresh lime juice ::: 698 725 812 817
+¼ cup fresh pomegranate seeds ::: 534
+¼ cup freshly squeezed lime juice ::: 282 790
+¼ cup golden brown sugar ::: 218
+¼ cup granular sucralose sweetener (such as Splenda®) ::: 510
+¼ cup grated Parmesan cheese (Optional) ::: 322
+¼ cup grated Parmesan cheese ::: 208 827
+¼ cup heavy cream ::: 560
+¼ cup heavy whipping cream ::: 572 689
+¼ cup honey ::: 161 226 754 790
+¼ cup honey, or to taste ::: 316
+¼ cup ice, or as desired ::: 640
+¼ cup ketchup ::: 812
+¼ cup lemon juice ::: 202 253 330 348 426 429 449 541 580 659
+¼ cup light brown sugar ::: 677
+¼ cup light brown sugar, packed ::: 570
+¼ cup lightly packed brown sugar ::: 591
+¼ cup lime juice ::: 263 277 787
+¼ cup low sodium soy sauce ::: 765
+¼ cup low-fat milk ::: 718
+¼ cup maple syrup ::: 411 441
+¼ cup margarine ::: 135 324
+¼ cup mayonnaise ::: 828
+¼ cup melted butter ::: 134 342 416 583
+¼ cup milk ::: 148 394 475 604 617 627 629
+¼ cup minced fresh mint (chocolate mint preferred) ::: 267 451
+¼ cup minced onion ::: 538
+¼ cup oat bran ::: 477
+¼ cup oats ::: 691
+¼ cup olive oil ::: 211 250 287 443
+¼ cup olive oil, or as needed ::: 835
+¼ cup orange juice ::: 151 166 381 407 437 537
+¼ cup packed brown sugar ::: 205 461 492 752
+¼ cup packed cilantro leaves ::: 814
+¼ cup peanuts ::: 788
+¼ cup pecans ::: 393
+¼ cup pickling spice ::: 401
+¼ cup pine nuts ::: 818 827
+¼ cup pineapple juice ::: 595
+¼ cup pomegranate juice ::: 537
+¼ cup pomegranate seeds, divided ::: 538
+¼ cup powdered sugar ::: 325
+¼ cup prepared horseradish ::: 812
+¼ cup quick-cooking oats ::: 127
+¼ cup raisins ::: 135 789
+¼ cup red bell pepper, chopped ::: 756
+¼ cup red curry paste ::: 748
+¼ cup red onion, minced ::: 529
+¼ cup red wine vinegar ::: 308 785
+¼ cup reduced-fat mayonnaise ::: 707
+¼ cup rice vinegar ::: 828
+¼ cup salsa ::: 800
+¼ cup salt ::: 693
+¼ cup seasoned bread crumbs ::: 712
+¼ cup seasoned rice vinegar, juice from one lime ::: 679
+¼ cup shredded Gruyere cheese ::: 222
+¼ cup sliced fresh strawberries ::: 695
+¼ cup slivered almonds ::: 189
+¼ cup small dried Mission figs ::: 242
+¼ cup soy sauce ::: 470 695
+¼ cup sugar ::: 641 782
+¼ cup superfine sugar ::: 515 557
+¼ cup sweetened condensed milk ::: 796
+¼ cup teriyaki sauce ::: 726
+¼ cup toasted pecans, chopped ::: 222
+¼ cup toasted slivered almonds (Optional) ::: 469
+¼ cup toasted walnut pieces ::: 447
+¼ cup tomato paste ::: 795
+¼ cup unsalted butter ::: 126 715
+¼ cup unsalted butter, cut into pieces and softened ::: 319
+¼ cup unsalted butter, melted ::: 689
+¼ cup unsweetened cocoa powder ::: 604
+¼ cup vanilla yogurt ::: 681
+¼ cup vegetable oil ::: 350 618 682 785
+¼ cup vinaigrette dressing, or to taste ::: 230
+¼ cup vinegar ::: 776
+¼ cup walnut oil ::: 287 441
+¼ cup walnuts ::: 789
+¼ cup water ::: 2 33 64 95 205 233 285 347 366 659 703 722
+¼ cup water, or as needed ::: 467
+¼ cup white balsamic vinegar ::: 292 433
+¼ cup white balsamic vinegar, salt and ground black pepper to taste ::: 289
+¼ cup white rice ::: 14 45 76 107
+¼ cup white sugar ::: 3 8 23 34 39 54 65 70 85 96 101 116 134 144 166 176 224 226 244 246 271 277 278 379 387 428 480 481 507 689 748 796 807
+¼ cup white sugar, or more to taste ::: 781
+¼ cup white sugar, or to taste ::: 381 787
+¼ cup white vinegar ::: 182 760
+¼ cup white wine ::: 337
+¼ cup white wine vinegar ::: 447
+¼ cup whole milk ::: 625
+¼ cup whole milk, or more as needed ::: 156 741
+¼ cup yellow mustard ::: 677
+¼ cup yogurt ::: 618
+¼ fluid ounce Benedictine® liqueur ::: 740
+¼ fluid ounce triple sec ::: 740
+¼ fresh pineapple - peeled, cored and cubed ::: 606 733
+¼ honeydew melon - peeled, seeded and cubed ::: 251
+¼ lime, juiced ::: 295
+¼ medium red onion, sliced very thin ::: 499
+¼ pound butter, melted ::: 603
+¼ purple onion, thinly sliced ::: 683
+¼ red bell pepper, thinly sliced ::: 683
+¼ teaspoon almond extract ::: 168 174 203 205
+¼ teaspoon baking powder ::: 4 35 66 97 173 434
+¼ teaspoon baking soda ::: 4 35 66 97 173 456 579 609
+¼ teaspoon brown sugar ::: 534
+¼ teaspoon butter ::: 474
+¼ teaspoon butter flavored extract ::: 286
+¼ teaspoon cayenne pepper ::: 726
+¼ teaspoon cherry extract ::: 151
+¼ teaspoon chili powder ::: 256 257
+¼ teaspoon coarsely ground black pepper ::: 506
+¼ teaspoon cream of tartar ::: 241 286 471
+¼ teaspoon dried rosemary ::: 245 505
+¼ teaspoon fine salt ::: 314
+¼ teaspoon freshly ground black pepper ::: 441 775
+¼ teaspoon garlic powder ::: 743 774
+¼ teaspoon garlic salt, ground black pepper to taste ::: 800
+¼ teaspoon ground allspice ::: 133 136
+¼ teaspoon ground black pepper ::: 238 245 308 347 690 743 758 806 821 838
+¼ teaspoon ground black pepper, or to taste ::: 149
+¼ teaspoon ground cardamom ::: 407
+¼ teaspoon ground cinnamon ::: 127 132 143 182 218 288 316 389 404 411 446 477 527 553 564 759
+¼ teaspoon ground cloves ::: 129 182 414 490 517 547 550 551 578
+¼ teaspoon ground coriander ::: 257
+¼ teaspoon ground cumin ::: 257
+¼ teaspoon ground fennel seed (Optional) ::: 713
+¼ teaspoon ground ginger ::: 231 470 774 777
+¼ teaspoon ground ginger, or more to taste ::: 574
+¼ teaspoon ground nutmeg ::: 5 17 36 48 67 79 98 110 133 136 182 275 352 383 385 388 397 407 437 512 526 551
+¼ teaspoon ground nutmeg, or more to taste ::: 574
+¼ teaspoon ground paprika ::: 506
+¼ teaspoon ground white pepper ::: 324
+¼ teaspoon honey ::: 735
+¼ teaspoon hot chile paste, or to taste ::: 783
+¼ teaspoon kosher salt ::: 176 256
+¼ teaspoon lemon pepper seasoning, or to taste ::: 239
+¼ teaspoon nutmeg ::: 143
+¼ teaspoon red pepper flakes ::: 505 534
+¼ teaspoon saffron powder ::: 532
+¼ teaspoon salt ::: 12 23 43 54 74 85 105 116 129 130 133 140 173 175 197 238 240 245 257 286 325 337 351 352 359 403 412 417 461 464 468 543 548 548 579 581 588 593 611 617 620 629 636 717 739 821
+¼ teaspoon salt, Ground pepper, to taste ::: 270
+¼ teaspoon sea salt ::: 433 506 662
+¼ teaspoon vanilla extract ::: 399
+¼ teaspoon white pepper ::: 337
+½ (12 fluid ounce) can frozen orange juice concentrate ::: 479
+½ (12 ounce) package vanilla wafer cookies ::: 611
+½ (12 ounce) package vanilla wafers ::: 596
+½ (17.3 ounce) package frozen puff pastry, thawed ::: 411
+½ (17.5 ounce) package frozen puff pastry, thawed ::: 141
+½ (4 ounce) log Montchevre® honey goat cheese ::: 270
+½ (4 pound) watermelon, seeded and cubed ::: 272
+½ (8 ounce) package cream cheese ::: 238
+½ (8 ounce) package cream cheese, softened ::: 409
+½ Spanish onion, finely chopped ::: 686
+½ apple - peeled, cored, and diced ::: 139
+½ apple, cored and chopped ::: 14 45 76 107
+½ avocado - peeled, pitted, and diced ::: 833
+½ avocado, diced ::: 822
+½ avocado, peeled and sliced ::: 808
+½ banana, cut into chunks ::: 691
+½ cantaloupe - peeled, seeded, and cubed ::: 279
+½ carrot, cut into matchsticks ::: 534
+½ cucumber, peeled ::: 742
+½ cucumber, peeled, cut into small strips ::: 802
+½ cup 1% milk ::: 808
+½ cup English toffee-flavored baking bits (such as Heath®) ::: 551
+½ cup Quaker® Oats ::: 718
+½ cup Worcestershire sauce ::: 485
+½ cup ale ::: 454
+½ cup all-purpose flour ::: 19 50 81 112 179 330 351 352 408 427 431 461 502 759
+½ cup all-purpose flour for dusting ::: 201
+½ cup almond milk ::: 678
+½ cup apple cider vinegar ::: 491 677 699
+½ cup apple juice ::: 245 479
+½ cup applesauce ::: 213 568
+½ cup apricot jam, warmed ::: 407
+½ cup balsamic vinegar ::: 223
+½ cup blueberries ::: 475
+½ cup brandy ::: 246
+½ cup brown sugar ::: 15 46 77 108 137 143 212 213 351 371 386 399 408 413 425 502 605 629 664 699 715 804
+½ cup brown sugar, divided ::: 708
+½ cup burrata cheese ::: 566
+½ cup butter ::: 9 10 29 40 41 60 71 72 91 102 103 122 144 152 157 160 170 173 220 323 353 372 375 385 396 413 484 486 546 631 664 739 745
+½ cup butter or margarine, melted ::: 357
+½ cup butter, chilled ::: 407
+½ cup butter, melted ::: 4 35 66 97 131 358 379 481 586 729 736
+½ cup butter, melted, or to taste ::: 772
+½ cup butter, room temperature ::: 362
+½ cup butter, softened ::: 12 43 74 105 218 325 383 394 427 462 497 577 582 615 625 629 820
+½ cup buttermilk ::: 228 241 513 784
+½ cup cake flour ::: 581
+½ cup canned sweetened condensed milk ::: 564
+½ cup canola oil ::: 549 604
+½ cup chili garlic sauce ::: 722
+½ cup chopped blanched almonds ::: 454
+½ cup chopped candied pecans ::: 441
+½ cup chopped celery ::: 324 619 806
+½ cup chopped cucumber ::: 833
+½ cup chopped dried cherries ::: 175 191
+½ cup chopped fresh cilantro ::: 680 829
+½ cup chopped fresh cilantro, cracked black pepper, sea salt ::: 255
+½ cup chopped fresh cilantro, salt and ground black pepper to taste ::: 700
+½ cup chopped fresh mango ::: 707
+½ cup chopped fresh pineapple ::: 707
+½ cup chopped green bell pepper ::: 290
+½ cup chopped kiwi ::: 667
+½ cup chopped macadamia nuts ::: 712 783
+½ cup chopped onion ::: 14 45 76 107 324 401 619 719
+½ cup chopped onions ::: 806
+½ cup chopped pecans ::: 133 192 193 382 618 764 771
+½ cup chopped pineapple ::: 663
+½ cup chopped pitted dates ::: 693
+½ cup chopped red onion ::: 707
+½ cup chopped red onion, pico de gallo salsa ::: 760
+½ cup chopped roasted and salted almonds ::: 223
+½ cup chopped strawberries ::: 663
+½ cup chopped toasted walnuts ::: 574
+½ cup chopped toasted walnuts, ground black pepper to taste ::: 452
+½ cup chopped walnuts (Optional) ::: 19 50 81 112 319 394
+½ cup chopped walnuts ::: 31 62 93 124 130 141 185 191 218 539 578 586 598 629 631 634 645 768
+½ cup chopped walnuts, ⅜ cup halved candied cherries ::: 454
+½ cup cider vinegar ::: 706
+½ cup coarsely chopped pecans ::: 172
+½ cup coarsely chopped prunes ::: 223
+½ cup coconut oil ::: 191
+½ cup cold butter ::: 6 37 68 99 351
+½ cup cold milk (Optional) ::: 624
+½ cup cold water ::: 15 46 77 108 142
+½ cup confectioners' sugar ::: 409 642
+½ cup confectioners' sugar, or as needed ::: 614
+½ cup corn kernels ::: 818
+½ cup cream cheese ::: 407
+½ cup crumbled Gorgonzola cheese ::: 230
+½ cup crumbled blue cheese ::: 441
+½ cup crumbled feta ::: 499
+½ cup crumbled feta cheese ::: 261
+½ cup crushed pineapple with syrup ::: 762
+½ cup crushed pistachios ::: 529
+½ cup dark brown sugar ::: 454
+½ cup dark chocolate chips (Optional) ::: 414
+½ cup dark rum (such as Meyer's®) ::: 725
+½ cup diced mango ::: 718
+½ cup diced onion ::: 139 680
+½ cup diced red onion ::: 676
+½ cup diced red pepper ::: 676
+½ cup dried cherries ::: 618
+½ cup dried cranberries ::: 1 32 63 94 574
+½ cup dry bread crumbs ::: 484
+½ cup dry white wine ::: 235 340 555
+½ cup evaporated milk ::: 220 493
+½ cup finely chopped Brazil nuts ::: 535
+½ cup finely chopped cabbage ::: 534
+½ cup finely chopped onion ::: 758
+½ cup finely chopped red bell pepper ::: 147
+½ cup finely chopped red onion ::: 812
+½ cup finely diced red onion ::: 535
+½ cup fresh blueberries ::: 656
+½ cup fresh cilantro, chopped ::: 531
+½ cup fresh figs, finely chopped ::: 241
+½ cup fresh figs, halved ::: 218
+½ cup fresh ginger root, chopped ::: 694
+½ cup fresh lemon juice ::: 248 283 322 324
+½ cup fresh spinach ::: 808
+½ cup frozen blueberries ::: 720
+½ cup frozen mango chunks ::: 687 691
+½ cup grape tomatoes ::: 655
+½ cup grated Parmesan cheese ::: 452 619
+½ cup ground almonds ::: 189
+½ cup guava juice ::: 784
+½ cup half and half ::: 436
+½ cup halved seedless grapes ::: 647
+½ cup hazelnuts, chopped ::: 270
+½ cup heavy cream ::: 486 654 712
+½ cup heavy cream, heated ::: 14 45 76 107
+½ cup heavy whipping cream ::: 452 647
+½ cup honey ::: 612 795
+½ cup hot water (Optional) ::: 493
+½ cup hot water ::: 175
+½ cup ice ::: 678
+½ cup ice cubes, or as needed ::: 155 296 341
+½ cup ice, or as needed ::: 295
+½ cup imitation crabmeat, finely chopped ::: 828
+½ cup ketchup ::: 762
+½ cup lemon juice ::: 444 762
+½ cup light brown sugar ::: 196
+½ cup light olive oil ::: 289
+½ cup light, extra-virgin olive oil ::: 343
+½ cup low-fat plain Greek-style yogurt ::: 510
+½ cup low-fat vanilla yogurt ::: 678
+½ cup mandarin orange segments ::: 647
+½ cup maraschino cherries, chopped ::: 202
+½ cup maraschino cherry juice ::: 198
+½ cup margarine ::: 456 685 734
+½ cup margarine, melted ::: 386
+½ cup margarine, softened ::: 478 600 764
+½ cup mayonnaise ::: 31 62 93 124 441 758
+½ cup melted butter ::: 156 741 768
+½ cup milk ::: 365 383 395 614
+½ cup minced fresh mint leaves ::: 265
+½ cup mint leaves, sliced thinly ::: 254
+½ cup mixed salad greens ::: 834
+½ cup oatmeal ::: 568
+½ cup old-fashioned rolled oats ::: 226
+½ cup olive oil ::: 180 308 318 433 447
+½ cup orange juice ::: 167 247 469 691 775
+½ cup orange juice, or as needed ::: 704
+½ cup packed brown sugar ::: 2 19 33 50 64 81 95 112 156 190 541 618 731 741
+½ cup packed brown sugar, divided ::: 526
+½ cup packed light brown sugar ::: 383 453
+½ cup peanut butter ::: 585
+½ cup pecans ::: 428 807
+½ cup peeled sliced kiwi ::: 647
+½ cup pine nuts ::: 246
+½ cup pineapple juice ::: 198 751
+½ cup pitted and sliced cherries ::: 475
+½ cup pitted and sliced plums ::: 475
+½ cup pitted black olive halves ::: 274
+½ cup pomegranate juice ::: 511 524
+½ cup pomegranate seeds ::: 501 529
+½ cup pomegranate seeds, or to taste ::: 499
+½ cup raisins (Optional) ::: 19 31 50 62 81 93 112 124
+½ cup raisins ::: 130 141 488 539 578 693 820
+½ cup raw macadamia nuts ::: 533 576
+½ cup red candied cherries ::: 187
+½ cup red wine vinegar ::: 707
+½ cup roasted peanuts, chopped ::: 794
+½ cup rolled oats ::: 502 510 597 618 635
+½ cup salt ::: 485
+½ cup shortening ::: 170 193 548 578
+½ cup shortening, chilled ::: 142
+½ cup shredded Cheddar cheese ::: 408 838
+½ cup shredded Parmesan cheese, or more to taste ::: 821
+½ cup shredded carrots ::: 324
+½ cup shredded coconut ::: 266 618 673
+½ cup shredded mozzarella cheese ::: 238
+½ cup skim milk ::: 510
+½ cup sliced almonds ::: 694
+½ cup sliced almonds, or to taste ::: 427
+½ cup sliced cantaloupe ::: 247
+½ cup sliced fresh strawberries ::: 782
+½ cup sliced green bell pepper ::: 765
+½ cup sliced red bell pepper ::: 765
+½ cup sliced red onion (Optional) ::: 441
+½ cup sliced strawberries ::: 647
+½ cup slivered almonds ::: 196
+½ cup slivered almonds, toasted ::: 201
+½ cup sour cream ::: 586
+½ cup spearmint leaves, coarsely chopped ::: 276
+½ cup sugar ::: 1 32 63 94 404 719
+½ cup superfine sugar ::: 405
+½ cup sweetened condensed milk ::: 173
+½ cup toasted almonds ::: 212
+½ cup toasted sliced almonds ::: 450
+½ cup tomatoes, diced ::: 838
+½ cup unbleached all-purpose flour ::: 126
+½ cup uncooked long-grain white rice ::: 176
+½ cup unsalted butter ::: 2 33 64 95 371 418 541 581 636
+½ cup unsalted butter, at room temperature ::: 307 459
+½ cup unsalted butter, cubed ::: 299
+½ cup unsalted butter, frozen ::: 424
+½ cup unsalted butter, melted ::: 275 354 502 617
+½ cup unsalted butter, softened ::: 412 598 744 784
+½ cup unsweetened apple juice ::: 177
+½ cup unsweetened cocoa powder ::: 173 804
+½ cup unsweetened flaked coconut (Optional) ::: 656
+½ cup unsweetened flaked coconut ::: 130
+½ cup vanilla soy milk ::: 704
+½ cup vanilla yogurt ::: 801
+½ cup vegetable oil ::: 26 57 88 119 133 175 532 539 550 568 574 607 811
+½ cup very ripe persimmon pulp ::: 569
+½ cup walnut pieces (Optional) ::: 612
+½ cup walnut pieces ::: 499
+½ cup walnuts ::: 549
+½ cup water ::: 4 35 66 97 221 248 249 253 263 271 291 385 397 446 455 476 492 527 682 688 795
+½ cup wheat bran ::: 629
+½ cup whipped topping ::: 204
+½ cup whiskey ::: 241
+½ cup white sugar ::: 2 10 33 41 64 72 95 103 131 151 159 179 195 201 213 218 220 241 248 263 275 286 334 349 361 364 365 383 386 389 403 410 412 415 418 423 444 462 464 478 484 486 493 502 541 543 589 591 604 612 642 643 649 664 675 702 703 759
+½ cup white sugar, divided ::: 126
+½ cup white sugar, or more to taste ::: 269 620
+½ cup white sugar, or to taste ::: 198 291 772
+½ cup white vinegar, or more to taste ::: 198
+½ cup white wine ::: 331 433 795
+½ cup whole cloves ::: 731
+½ cup whole milk ::: 484
+½ cup yogurt ::: 595
+½ fluid ounce cherry-flavored brandy ::: 740
+½ fluid ounce grenadine syrup ::: 740
+½ fluid ounce lime juice ::: 740
+½ fluid ounce orange-flavored liqueur ::: 503
+½ fluid ounce simple syrup ::: 300
+½ fresh pineapple - peeled, cored, and chopped ::: 655
+½ fresh pineapple - peeled, cored, and cut into chunks ::: 374 674 767
+½ green bell pepper, julienned ::: 748
+½ large chilled seedless watermelon, cut into 1-inch cubes ::: 265
+½ large onion, chopped ::: 823
+½ lemon, juiced ::: 196 409 558 819 830
+½ lemon, peeled ::: 742
+½ lemon, zested ::: 267 451
+½ lime ::: 714
+½ lime, juiced ::: 257 266
+½ lime, juiced, salt and pepper to taste ::: 803
+½ lime, juiced, salt to taste ::: 814
+½ mango - peeled, seeded and diced ::: 712
+½ mango, chopped, or more to taste ::: 678
+½ medium banana, mashed ::: 635
+½ medium carrot, peeled and shredded, salt and ground black pepper to taste ::: 788
+½ medium cucumber, sliced into thin strips ::: 810
+½ medium mango - peeled and diced ::: 666
+½ medium red onion, diced ::: 785
+½ orange, juiced ::: 700
+½ package taco seasoning mix ::: 838
+½ pomegranate, peeled and seeds separated ::: 523
+½ pomegranate, skin and light-colored membrane removed ::: 502
+½ pound chopped candied mixed fruit peel ::: 160
+½ pound fresh strawberries, quartered ::: 719
+½ pound imitation crabmeat, flaked ::: 802
+½ pound plums, pitted and chopped into small bite-size pieces ::: 494
+½ pound seedless green grapes, halved ::: 494
+½ pound strawberries, quartered ::: 655
+½ pound walnuts, toasted and finely ground in a food processor ::: 518
+½ red bell pepper, chopped ::: 717
+½ red bell pepper, julienned ::: 748
+½ red onion, cut into matchsticks ::: 669
+½ red onion, diced ::: 783
+½ red onion, thinly sliced ::: 530
+½ ripe avocado, sliced ::: 799
+½ seedless watermelon ::: 291
+½ shallot, diced ::: 520
+½ shallot, minced ::: 528
+½ small Thai chile pepper, minced ::: 679
+½ small onion, chopped ::: 748
+½ small red onion, diced ::: 340
+½ sweet onion, peeled and diced ::: 780
+½ tablespoon honey, ground black pepper to taste ::: 509
+½ teaspoon Chinese five-spice powder ::: 658
+½ teaspoon Worcestershire sauce ::: 776
+½ teaspoon almond extract ::: 162 175 421
+½ teaspoon baking powder ::: 126 133 213 218 462 498 545 548 578 627 637
+½ teaspoon baking soda ::: 29 60 91 122 154 181 191 220 228 241 319 478 548 578 581 604 613 616 625 768
+½ teaspoon balsamic vinegar ::: 221
+½ teaspoon black pepper ::: 680 712
+½ teaspoon butter ::: 146
+½ teaspoon cardamom (Optional) ::: 518
+½ teaspoon celery seed (Optional) ::: 690
+½ teaspoon chili powder ::: 565
+½ teaspoon chili powder, or to taste, salt and ground black pepper to taste ::: 705
+½ teaspoon crushed red pepper flakes, salt and pepper to taste ::: 777
+½ teaspoon dried oregano, salt and ground black pepper to taste ::: 322
+½ teaspoon dried thyme ::: 22 53 84 115 322
+½ teaspoon dry mustard ::: 453
+½ teaspoon finely grated orange zest ::: 151
+½ teaspoon fresh cracked pepper ::: 528
+½ teaspoon freshly ground black pepper ::: 450 662 713
+½ teaspoon garlic powder ::: 453 762 830
+½ teaspoon garlic salt ::: 290
+½ teaspoon garlic, minced ::: 695
+½ teaspoon gluten-free baking powder ::: 197
+½ teaspoon grated fresh ginger ::: 215 240
+½ teaspoon grated lemon zest ::: 298
+½ teaspoon grated nutmeg ::: 413
+½ teaspoon grated orange zest ::: 298 561
+½ teaspoon ground allspice ::: 24 55 86 117 348 412 426
+½ teaspoon ground ancho chile powder ::: 775
+½ teaspoon ground black pepper ::: 139 178 303 760 762 817 830
+½ teaspoon ground black pepper, divided ::: 619
+½ teaspoon ground cinnamon (Optional) ::: 484
+½ teaspoon ground cinnamon ::: 3 12 15 19 28 34 43 46 50 59 65 74 77 81 90 96 105 108 112 121 126 133 136 145 160 231 240 241 275 352 364 372 407 422 455 461 466 469 490 512 543 548 551 572 573 578 579 587 616 792
+½ teaspoon ground cinnamon, Dressing: ::: 536
+½ teaspoon ground cinnamon, or more to taste ::: 26 57 88 119
+½ teaspoon ground cinnamon, or to taste ::: 353
+½ teaspoon ground cinnamon, salt and ground black pepper to taste ::: 492
+½ teaspoon ground cloves ::: 24 55 86 117 160 348 426 430 546 548 568
+½ teaspoon ground coriander ::: 223
+½ teaspoon ground cumin ::: 492 565
+½ teaspoon ground ginger ::: 284 402 553 618 743 765
+½ teaspoon ground mustard ::: 128
+½ teaspoon ground nutmeg ::: 9 28 40 59 71 90 102 121 126 126 160 348 357 414 426 440 461 502 540 546 548 563 568
+½ teaspoon honey (Optional) ::: 167
+½ teaspoon kosher salt ::: 261 262 308 625
+½ teaspoon kosher salt, or other course-grain salt ::: 343
+½ teaspoon lemon extract ::: 421
+½ teaspoon lemon pepper ::: 335
+½ teaspoon lemon zest ::: 461 558
+½ teaspoon minced fresh ginger root ::: 672
+½ teaspoon mustard powder ::: 785
+½ teaspoon nutmeg ::: 371
+½ teaspoon olive oil ::: 575
+½ teaspoon onion powder ::: 830
+½ teaspoon orange blossom water (Optional) ::: 515 557
+½ teaspoon paprika, salt to taste ::: 738
+½ teaspoon poppy seeds (Optional) ::: 690
+½ teaspoon red pepper flakes ::: 565
+½ teaspoon salt ::: 21 25 27 29 52 56 58 60 83 87 89 91 114 118 120 122 139 157 160 162 178 181 188 205 220 226 239 241 347 365 373 379 383 386 415 423 440 444 450 456 475 476 481 489 497 534 539 544 545 546 552 564 565 566 568 573 574 577 578 584 586 589 591 592 599 604 607 609 612 614 615 631 634 668 673 676 680 690 736 745 756 758 759 762 811 819 823 830 838
+½ teaspoon salt, divided ::: 193
+½ teaspoon salt, ground black pepper to taste ::: 128
+½ teaspoon sea salt ::: 191
+½ teaspoon seasoned pepper blend ::: 655
+½ teaspoon sweet paprika ::: 287
+½ teaspoon vanilla ::: 641
+½ teaspoon vanilla extract (Optional) ::: 597
+½ teaspoon vanilla extract ::: 135 174 176 212 240 275 307 325 409 415 421 456 475 548 573 589 611 627 636 647
+½ teaspoon white sugar ::: 756
+½ teaspoon white vinegar ::: 515 557
+½ vanilla bean, split (Optional) ::: 179
+¾ (14 ounce) can coconut milk ::: 672
+¾ cup Shiraz or other dry red wine ::: 526
+¾ cup all-purpose flour ::: 6 37 68 99 359 365 410 636
+¾ cup apple juice ::: 453
+¾ cup applesauce ::: 128
+¾ cup blue cheese, crumbled ::: 798
+¾ cup blueberries ::: 468
+¾ cup brown sugar ::: 9 40 71 102 651
+¾ cup butter ::: 154 187 302 457 551 593 599
+¾ cup butter, melted ::: 660
+¾ cup butter, room temperature ::: 193
+¾ cup butter, sliced into pats, or more if needed ::: 390
+¾ cup buttermilk ::: 457 820
+¾ cup canola oil ::: 719
+¾ cup chopped celery ::: 22 53 84 115
+¾ cup chopped dried apricots ::: 492
+¾ cup chopped pecans ::: 820
+¾ cup chopped pitted prunes ::: 492
+¾ cup cold butter, cut into pieces ::: 344
+¾ cup cold milk ::: 681
+¾ cup cranberries ::: 8 39 70 101
+¾ cup crumbled feta cheese ::: 274
+¾ cup crushed gingersnap cookies ::: 709
+¾ cup cubed Havarti cheese ::: 450
+¾ cup dried cranberries ::: 22 53 84 115
+¾ cup dried currants ::: 150
+¾ cup finely minced mango ::: 679
+¾ cup fresh lemon juice ::: 299
+¾ cup fresh lime juice ::: 829
+¾ cup frozen unsalted butter ::: 314
+¾ cup grape juice (such as Welch's®) ::: 659
+¾ cup halved, thinly sliced red onion ::: 274
+¾ cup ketchup, or more to taste ::: 747
+¾ cup light brown sugar ::: 574 598
+¾ cup milk ::: 163 209 279 323 359 370 375 386 468 589 759
+¾ cup old-fashioned oats ::: 6 37 68 99
+¾ cup olive oil ::: 450
+¾ cup orange juice ::: 209 319 630
+¾ cup packed fresh spinach leaves ::: 601
+¾ cup peeled, cored and sliced apple ::: 475
+¾ cup peeled, cored and sliced pear ::: 475
+¾ cup pineapple juice ::: 639
+¾ cup pomegranate juice ::: 510 526
+¾ cup raisins (Optional) ::: 612
+¾ cup raisins ::: 150
+¾ cup self-rising flour ::: 375
+¾ cup semisweet chocolate chips ::: 617
+¾ cup shortening ::: 181
+¾ cup soft goat cheese ::: 238
+¾ cup softened butter ::: 673
+¾ cup sour cream ::: 553
+¾ cup sugar ::: 359 404
+¾ cup sweetened flaked coconut ::: 709
+¾ cup turkey stock ::: 22 53 84 115
+¾ cup unsalted butter, softened ::: 217 369 399
+¾ cup vanilla yogurt ::: 167
+¾ cup vegetable oil ::: 434
+¾ cup water ::: 3 34 65 96 398 670 692 708
+¾ cup white sugar ::: 16 19 25 47 50 56 78 81 87 109 112 118 141 162 163 168 184 200 204 221 299 314 319 370 371 380 388 394 459 461 465 475 515 539 552 557 580 584 588 592 603 610 613 616 750 773
+¾ cup white sugar, or more to taste ::: 18 49 80 111
+¾ cup white tequila ::: 263
+¾ fluid ounce Benedictine liqueur ::: 171
+¾ fluid ounce lemon juice ::: 297 300
+¾ fluid ounce vodka (such as Absolut®) ::: 297
+¾ mini semisweet chocolate chips ::: 604
+¾ ounce lemon zest, finely sliced ::: 542
+¾ pint fresh strawberries, hulled ::: 659
+¾ teaspoon baking powder ::: 284 314 454
+¾ teaspoon ground allspice ::: 820
+¾ teaspoon ground cinnamon ::: 820
+¾ teaspoon ground nutmeg ::: 755
+¾ teaspoon salt ::: 196 319 376 441 713 768 820
+¾ teaspoon vanilla extract ::: 681
+⅓ bunch fresh parsley ::: 742
+⅓ cup aged balsamic vinegar ::: 505
+⅓ cup all-purpose flour ::: 196 384 388 416 588 611
+⅓ cup apple cider vinegar ::: 441
+⅓ cup baking cocoa ::: 204
+⅓ cup brown sugar ::: 7 38 69 100 147 407 411 431 488 553
+⅓ cup brown sugar substitute ::: 393
+⅓ cup butter, melted ::: 584 591 592
+⅓ cup candied pecans ::: 524
+⅓ cup chopped cilantro ::: 690
+⅓ cup chopped fresh cilantro ::: 817
+⅓ cup chopped hazelnuts ::: 461
+⅓ cup chopped red bell pepper ::: 833
+⅓ cup chopped red onion ::: 522
+⅓ cup coconut milk ::: 804
+⅓ cup coconut oil, melted ::: 552
+⅓ cup confectioners' sugar for decoration ::: 338
+⅓ cup crumbled blue cheese ::: 501
+⅓ cup crumbled goat cheese ::: 818
+⅓ cup cubed apples (Optional) ::: 178
+⅓ cup diced celery ::: 178
+⅓ cup dried cherries ::: 178
+⅓ cup extra-virgin olive oil ::: 668
+⅓ cup finely chopped almonds ::: 410
+⅓ cup fresh lemon juice ::: 298
+⅓ cup fresh lime juice ::: 278
+⅓ cup honey ::: 677
+⅓ cup ketchup ::: 565 770 776
+⅓ cup lemon juice ::: 216 275
+⅓ cup lime juice ::: 651 722
+⅓ cup lime juice, or more to taste ::: 269
+⅓ cup low-fat mayonnaise ::: 178
+⅓ cup low-fat plain yogurt ::: 718
+⅓ cup low-sodium chicken broth ::: 301
+⅓ cup maple syrup ::: 432
+⅓ cup maraschino cherries, chopped ::: 181
+⅓ cup margarine ::: 468
+⅓ cup mayonnaise ::: 147
+⅓ cup melted butter ::: 610
+⅓ cup melted margarine ::: 792
+⅓ cup milk ::: 25 56 87 118 162 193 549 782
+⅓ cup minced fresh parsley ::: 22 53 84 115
+⅓ cup olive oil ::: 303
+⅓ cup packed brown sugar ::: 298 759 762
+⅓ cup plain yogurt ::: 456 691
+⅓ cup pomegranate juice ::: 523
+⅓ cup pomegranate seeds ::: 509
+⅓ cup raisins ::: 569
+⅓ cup raisins, ⅜ cup dried currants, ⅜ cup golden raisins ::: 454
+⅓ cup rolled oats ::: 196
+⅓ cup seasoned rice vinegar ::: 770
+⅓ cup shredded mozzarella cheese ::: 447
+⅓ cup strawberry preserves ::: 654
+⅓ cup tequila ::: 277
+⅓ cup thinly sliced, stemmed Calimyrna figs ::: 223
+⅓ cup toasted, chopped pecans ::: 178
+⅓ cup vegetable oil ::: 25 56 87 118 156 162 241 338 589 612 645 729 741
+⅓ cup water ::: 471
+⅓ cup white sugar ::: 344 421 471 549 642
+⅓ cup white sugar, or more to taste ::: 196
+⅓ cup white sugar, or to taste ::: 165 366
+⅓ cup white wine ::: 301
+⅓ teaspoon ground allspice ::: 677
+⅓ teaspoon salt ::: 344
+⅔ cup all-purpose flour ::: 404 466
+⅔ cup apple cider vinegar ::: 747
+⅔ cup brown sugar ::: 233
+⅔ cup butter ::: 404 461
+⅔ cup butter, softened ::: 497 609
+⅔ cup buttermilk ::: 598
+⅔ cup canola oil ::: 430
+⅔ cup cocoa powder ::: 197
+⅔ cup dark brown sugar ::: 587
+⅔ cup fresh orange juice ::: 298
+⅔ cup milk ::: 27 58 89 120 455
+⅔ cup milk, room temperature ::: 193
+⅔ cup packed light brown sugar ::: 636
+⅔ cup pomegranate seeds ::: 524
+⅔ cup quinoa ::: 833
+⅔ cup semisweet chocolate chips ::: 636
+⅔ cup tangy coconut and chili vindaloo sauce (such as Maya Kaimal®) ::: 565
+⅔ cup uncooked short-grain white rice ::: 802
+⅔ cup vegetable oil ::: 444 563
+⅔ cup water ::: 540 726
+⅔ cup white sugar ::: 136 402 413 611 617 634
+⅔ large pineapple - peeled, cored, and chopped into small chunks ::: 775
+⅛ cup chopped cilantro ::: 760
+⅛ cup ground almonds ::: 454
+⅛ teaspoon almond extract ::: 718
+⅛ teaspoon cayenne pepper (Optional) ::: 713
+⅛ teaspoon cayenne pepper ::: 257
+⅛ teaspoon cayenne pepper, sea salt to taste ::: 825
+⅛ teaspoon cream of tartar ::: 652
+⅛ teaspoon cumin ::: 469
+⅛ teaspoon freshly ground black pepper ::: 219
+⅛ teaspoon ground black pepper ::: 311 524
+⅛ teaspoon ground cardamom ::: 469
+⅛ teaspoon ground cinnamon ::: 128 176
+⅛ teaspoon ground cloves ::: 241 470 526 580
+⅛ teaspoon ground ginger ::: 526
+⅛ teaspoon ground nutmeg ::: 19 50 81 112 140 402 469
+⅛ teaspoon ground paprika ::: 311
+⅛ teaspoon ground white pepper ::: 231
+⅛ teaspoon pepper ::: 302
+⅛ teaspoon salt ::: 31 62 93 124 174 192 218 278 364 461 524 572 627
+⅛ teaspoon sea salt ::: 570

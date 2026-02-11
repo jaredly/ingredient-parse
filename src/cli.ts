@@ -6,7 +6,7 @@ import type { ParsedIngredient } from "./types";
 import { humanReadableFraction } from "./humanReadableFraction";
 
 function usage(): void {
-    console.log('Usage: bun run src/cli.ts [--line "..." | --file path] [--markdown]');
+    console.log('Usage: bun run src/cli.ts [--line "..." | --file path] [--markdown] [--text] [--ingredient-list]');
 }
 
 function markdownEscape(value: string): string {
@@ -106,10 +106,74 @@ const textView = (row: ParsedIngredient): string => {
         .join("\n");
 };
 
+const STRIP_WORDS = new Set([
+    "fresh",
+    "thawed",
+    "frozen",
+    "dried",
+    "chopped",
+    "minced",
+    "diced",
+    "sliced",
+    "grated",
+    "peeled",
+    "seeded",
+    "halved",
+    "trimmed",
+    "crushed",
+    "rinsed",
+    "divided",
+    "roughly",
+    "finely",
+    "coarsely",
+    "thinly",
+    "lightly",
+    "small",
+    "medium",
+    "large",
+    "whole",
+    "skinless",
+    "boneless",
+    "lean",
+    "packed",
+]);
+
+function cleanIngredientName(name: string): string {
+    const normalized = name
+        .toLowerCase()
+        .replace(/\([^)]*\)|\[[^\]]*\]/g, " ")
+        .replace(/[^a-z0-9\s-]/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    if (!normalized) return "";
+
+    const cleaned = normalized
+        .split(" ")
+        .filter((word) => word && !STRIP_WORDS.has(word))
+        .join(" ")
+        .trim();
+    return cleaned;
+}
+
+function gatherHighConfidenceIngredients(parsed: ParsedIngredient): string[] {
+    const names: string[] = [];
+    if (parsed.confidence === "high" && parsed.ingredient) {
+        const cleaned = cleanIngredientName(parsed.ingredient);
+        if (cleaned) names.push(cleaned);
+    }
+    if (parsed.alternatives.length > 0) {
+        for (const alt of parsed.alternatives) {
+            names.push(...gatherHighConfidenceIngredients(alt));
+        }
+    }
+    return names;
+}
+
 const args = process.argv.slice(2);
 const parser = createIngredientParser(process.cwd());
 const markdownMode = args.includes("--markdown");
 const textMode = args.includes("--text");
+const ingredientListMode = args.includes("--ingredient-list");
 
 if (args.length === 0) {
     usage();
@@ -120,7 +184,10 @@ const lineIndex = args.indexOf("--line");
 const lineValue = lineIndex >= 0 ? args[lineIndex + 1] : undefined;
 if (lineValue) {
     const parsed = parser.parseLine(lineValue);
-    if (textMode) {
+    if (ingredientListMode) {
+        const names = [...new Set(gatherHighConfidenceIngredients(parsed))].sort((a, b) => a.localeCompare(b));
+        console.log(names.join("\n"));
+    } else if (textMode) {
         console.log(textView(parsed));
     } else if (markdownMode) {
         console.log(renderMarkdownTable([parsed]));
@@ -140,7 +207,11 @@ if (fileValue) {
         .filter(Boolean);
 
     const parsedLines = lines.map((line) => parser.parseLine(line));
-    if (textMode) {
+    if (ingredientListMode) {
+        const all = parsedLines.flatMap(gatherHighConfidenceIngredients);
+        const names = [...new Set(all)].sort((a, b) => a.localeCompare(b));
+        console.log(names.join("\n"));
+    } else if (textMode) {
         console.log(parsedLines.map(textView).join("\n\n"));
     } else if (markdownMode) {
         console.log(renderMarkdownTable(parsedLines));

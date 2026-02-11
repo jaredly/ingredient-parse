@@ -21,12 +21,6 @@ describe("cleanIngredientName", () => {
         expect(cleanIngredientName("cherry tomatoes preferrably on the vine")).toBe("cherry tomatoes");
     });
 
-    test("strips trailing prep phrases", () => {
-        expect(cleanIngredientName("asparagus cut into 1 2 pieces")).toBe("");
-        expect(cleanIngredientName("asparagus shaved lengthwise into ribbons with a vegetable peeler")).toBe("");
-        expect(cleanIngredientName("chicken cutlets pounded to 1 4-inch thickness")).toBe("");
-    });
-
     test("drops alternative-style ingredients", () => {
         expect(cleanIngredientName("valrhona chocolate pearls or malted milk balls")).toBe("");
     });

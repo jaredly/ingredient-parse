@@ -142,6 +142,8 @@ export const UNIT_ALIASES: Record<string, string> = {
     gallons: "gallon",
     scoop: "scoop",
     scoops: "scoop",
+    cube: "cube",
+    cubes: "cube",
     qt: "quart",
     "qt.": "quart",
     quart: "quart",

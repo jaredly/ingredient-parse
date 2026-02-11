@@ -7,6 +7,35 @@ export interface IngredientLexicon {
     hasMatch(fragment: string): boolean;
 }
 
+function singularizeWord(word: string): string {
+    if (word.endsWith("ies") && word.length > 3) return `${word.slice(0, -3)}y`;
+    if (word.endsWith("es") && word.length > 3) return word.slice(0, -2);
+    if (word.endsWith("s") && word.length > 2) return word.slice(0, -1);
+    return word;
+}
+
+function phraseVariants(phrase: string): string[] {
+    const variants = new Set<string>([phrase]);
+    const words = phrase.split(" ").filter(Boolean);
+    if (words.length === 0) return [...variants];
+
+    for (let i = 0; i < words.length; i += 1) {
+        const word = words[i];
+        if (!word) continue;
+        const singular = singularizeWord(word);
+        if (singular !== word) {
+            const copy = words.slice();
+            copy[i] = singular;
+            variants.add(copy.join(" "));
+        }
+    }
+
+    // Also try singularizing all words for fully plural phrases.
+    const singularAll = words.map((w) => singularizeWord(w)).join(" ");
+    variants.add(singularAll);
+    return [...variants];
+}
+
 function normalizeTerm(term: string): string {
     return normalizeForLookup(term)
         .replace(/\b(whole|fresh|dried|ground|large|small|medium|lean|skinless|boneless)\b/g, "")
@@ -30,14 +59,18 @@ export function loadLexicon(repoRoot: string): IngredientLexicon {
         hasMatch(fragment: string): boolean {
             const normalized = normalizeTerm(fragment);
             if (!normalized) return false;
-            if (terms.has(normalized)) return true;
+            for (const variant of phraseVariants(normalized)) {
+                if (terms.has(variant)) return true;
+            }
 
             const words = normalized.split(" ");
             if (words.length > 1) {
                 for (let width = Math.min(4, words.length); width >= 1; width -= 1) {
                     for (let i = 0; i + width <= words.length; i += 1) {
                         const gram = words.slice(i, i + width).join(" ");
-                        if (terms.has(gram)) return true;
+                        for (const variant of phraseVariants(gram)) {
+                            if (terms.has(variant)) return true;
+                        }
                     }
                 }
             }

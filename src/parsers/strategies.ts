@@ -99,6 +99,7 @@ function scoreFromFacts(params: {
     hasIngredient: boolean;
     hasLexiconMatch: boolean;
     prepCount: number;
+    ingredientWordCount: number;
 }): number {
     let score = 10;
     if (params.hasQuantity) score += 30;
@@ -107,6 +108,10 @@ function scoreFromFacts(params: {
     if (params.hasLexiconMatch) score += 25;
     else score -= 15;
     if (params.prepCount > 0) score += 5;
+    // Count-based ingredients like "2 apples" are often valid without explicit units.
+    if (params.hasQuantity && !params.hasUnit && params.hasIngredient && params.prepCount === 0 && params.ingredientWordCount <= 3) {
+        score += 10;
+    }
     return Math.max(0, Math.min(100, score));
 }
 
@@ -187,6 +192,7 @@ export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon): Pa
         hasIngredient,
         hasLexiconMatch,
         prepCount: tokens.prepFragments.length,
+        ingredientWordCount: (parsed.ingredient ?? "").split(/\s+/).filter(Boolean).length,
     });
     parsed.confidence = deriveConfidence(score);
 
@@ -209,6 +215,7 @@ export function parseWithoutLeadAmount(raw: string, lexicon: IngredientLexicon):
         hasIngredient,
         hasLexiconMatch,
         prepCount: parsed.prep ? 1 : 0,
+        ingredientWordCount: (parsed.ingredient ?? "").split(/\s+/).filter(Boolean).length,
     });
     parsed.confidence = deriveConfidence(score);
     return { parsed, score };

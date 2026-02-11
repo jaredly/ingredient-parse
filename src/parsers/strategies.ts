@@ -31,9 +31,7 @@ function splitAlternatives(raw: string): string[] {
         if (depth !== 0) continue;
 
         const ahead = raw.slice(i, i + 4).toLowerCase();
-        const prev = i > 0 ? (raw[i - 1] ?? " ") : " ";
-        const next = i + 2 < raw.length ? (raw[i + 2] ?? " ") : " ";
-        if (ahead === " or " && /\s/.test(prev) && /\s/.test(next)) {
+        if (ahead === " or ") {
             const part = raw.slice(start, i).trim();
             if (part) parts.push(part);
             start = i + 4;

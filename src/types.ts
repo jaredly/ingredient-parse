@@ -16,6 +16,7 @@ export interface ParsedIngredient {
     raw: string;
     quantity?: Quantity;
     alternativeQuantity?: AlternativeQuantity;
+    unitQuantity?: AlternativeQuantity;
     unit?: string;
     ingredient?: string;
     prep?: string;

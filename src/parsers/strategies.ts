@@ -73,6 +73,11 @@ function scoreFromFacts(params: {
     return Math.max(0, Math.min(100, score));
 }
 
+function isCountLikeUnit(unit: string | undefined): boolean {
+    if (!unit) return true;
+    return ["package", "can", "jar", "bottle", "stick", "clove", "bunch", "sprig"].includes(unit);
+}
+
 function extractAlternativeQuantity(comments: string[]): { alternativeQuantity?: AlternativeQuantity; remainingComments: string[] } {
     for (let i = 0; i < comments.length; i += 1) {
         const comment = comments[i];
@@ -112,9 +117,22 @@ export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon): Pa
     if (tokens.ingredientFragment) parsed.ingredient = tokens.ingredientFragment;
     const prep = tokens.prepFragments.join(", ");
     if (prep) parsed.prep = prep;
-    const { alternativeQuantity, remainingComments } = extractAlternativeQuantity(tokens.comments);
+    let alternativeQuantity = tokens.alternativeQuantity;
+    let remainingComments = tokens.comments;
+    if (!alternativeQuantity) {
+        const extracted = extractAlternativeQuantity(tokens.comments);
+        alternativeQuantity = extracted.alternativeQuantity;
+        remainingComments = extracted.remainingComments;
+    }
+
     parsed.comments = remainingComments;
-    if (alternativeQuantity) parsed.alternativeQuantity = alternativeQuantity;
+    if (alternativeQuantity) {
+        if (tokens.quantity && isCountLikeUnit(parsed.unit)) {
+            parsed.unitQuantity = alternativeQuantity;
+        } else {
+            parsed.alternativeQuantity = alternativeQuantity;
+        }
+    }
 
     const hasIngredient = Boolean(parsed.ingredient);
     const hasLexiconMatch = hasIngredient ? lexicon.hasMatch(parsed.ingredient ?? "") : false;
@@ -167,6 +185,7 @@ export function parseIngredientLine(raw: string, lexicon: IngredientLexicon): Pa
         };
         if (best.quantity) result.quantity = best.quantity;
         if (best.alternativeQuantity) result.alternativeQuantity = best.alternativeQuantity;
+        if (best.unitQuantity) result.unitQuantity = best.unitQuantity;
         if (best.unit) result.unit = best.unit;
         if (best.ingredient) result.ingredient = best.ingredient;
         if (best.prep) result.prep = best.prep;

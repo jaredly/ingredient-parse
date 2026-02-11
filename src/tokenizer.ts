@@ -1,4 +1,5 @@
 import { canonicalizeUnit, normalizeForLookup, normalizeText, parseLeadingQuantity } from "./normalize";
+import type { AlternativeQuantity } from "./types";
 
 export interface IngredientTokens {
     raw: string;
@@ -11,6 +12,7 @@ export interface IngredientTokens {
         approximate?: boolean;
     };
     unit?: string;
+    alternativeQuantity?: AlternativeQuantity;
     ingredientFragment: string;
     prepFragments: string[];
     comments: string[];
@@ -64,6 +66,32 @@ function splitPrepAndIngredient(fragment: string): {
     };
 }
 
+function parseAlternativeQuantity(fragment: string): AlternativeQuantity | undefined {
+    const normalized = fragment
+        .trim()
+        .replace(/^(\d+(?:\s+\d+\/\d+|\/\d+)?)\s*-\s*([a-zA-Z.]+)/, "$1 $2")
+        .replace(/^([¼½¾⅐⅑⅒⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])\s*-\s*([a-zA-Z.]+)/, "$1 $2")
+        .replace(/^(\d+(?:\.\d+)?)([a-zA-Z]+)/, "$1 $2");
+
+    const quantity = parseLeadingQuantity(normalized);
+    if (!quantity) return undefined;
+
+    const unitToken = quantity.rest.split(/\s+/).find(Boolean);
+    if (!unitToken) return undefined;
+    const unit = canonicalizeUnit(unitToken);
+    if (!unit) return undefined;
+
+    const alt: AlternativeQuantity = {
+        raw: quantity.raw,
+        unit,
+    };
+    if (quantity.value !== undefined) alt.value = quantity.value;
+    if (quantity.min !== undefined) alt.min = quantity.min;
+    if (quantity.max !== undefined) alt.max = quantity.max;
+    if (quantity.approximate !== undefined) alt.approximate = quantity.approximate;
+    return alt;
+}
+
 export function tokenizeIngredientLine(raw: string): IngredientTokens {
     const normalized = normalizeText(raw);
     const lead = parseLeadingQuantity(normalized);
@@ -80,6 +108,28 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
         if (lead.approximate !== undefined) nextQuantity.approximate = lead.approximate;
         quantity = nextQuantity;
         tail = lead.rest;
+    }
+
+    let alternativeQuantity: AlternativeQuantity | undefined;
+    const leadingParen = tail.match(/^\(([^)]+)\)\s*/);
+    if (leadingParen?.[1]) {
+        const altFromParen = parseAlternativeQuantity(leadingParen[1]);
+        if (altFromParen) {
+            alternativeQuantity = altFromParen;
+            tail = tail.slice(leadingParen[0].length).trim();
+        }
+    }
+
+    if (!alternativeQuantity) {
+        const hyphenatedSize = tail.match(/^((?:\d+\s+)?\d+\/\d+|\d+(?:\.\d+)?)\s*-\s*([a-zA-Z.]+)\b\s+(.*)$/);
+        if (hyphenatedSize?.[1] && hyphenatedSize[2] && hyphenatedSize[3]) {
+            const candidate = `${hyphenatedSize[1]} ${hyphenatedSize[2]}`;
+            const altFromHyphen = parseAlternativeQuantity(candidate);
+            if (altFromHyphen) {
+                alternativeQuantity = altFromHyphen;
+                tail = hyphenatedSize[3].trim();
+            }
+        }
     }
 
     let unit: string | undefined;
@@ -116,5 +166,6 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
     };
     if (quantity) result.quantity = quantity;
     if (unit) result.unit = unit;
+    if (alternativeQuantity) result.alternativeQuantity = alternativeQuantity;
     return result;
 }

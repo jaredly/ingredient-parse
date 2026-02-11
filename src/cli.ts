@@ -36,14 +36,27 @@ function alternativeQuantityCell(parsed: ParsedIngredient): string {
     return q.unit ? `${value} ${q.unit}` : value;
 }
 
+function unitQuantityCell(parsed: ParsedIngredient): string {
+    if (!parsed.unitQuantity) return "";
+    const q = parsed.unitQuantity;
+    let value = q.raw;
+    if (q.value !== undefined) value = String(q.value);
+    if (q.min !== undefined || q.max !== undefined) {
+        const min = q.min !== undefined ? String(q.min) : "";
+        const max = q.max !== undefined ? String(q.max) : "";
+        value = `${min}-${max}`;
+    }
+    return q.unit ? `${value} ${q.unit}` : value;
+}
+
 function renderMarkdownTable(rows: ParsedIngredient[]): string {
     const header = [
-        "| raw | quantity | alternativeQuantity | unit | ingredient | prep | confidence | strategy | comments | alternatives |",
-        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+        "| raw | quantity | alternativeQuantity | unitQuantity | unit | ingredient | prep | confidence | strategy | comments | alternatives |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
     ];
     const body = rows.map((parsed) => {
         const comments = parsed.comments.join("; ");
-        return `| ${markdownEscape(parsed.raw)} | ${markdownEscape(quantityCell(parsed))} | ${markdownEscape(alternativeQuantityCell(parsed))} | ${markdownEscape(parsed.unit ?? "")} | ${markdownEscape(parsed.ingredient ?? "")} | ${markdownEscape(parsed.prep ?? "")} | ${parsed.confidence} | ${markdownEscape(parsed.strategy)} | ${markdownEscape(comments)} | ${parsed.alternatives.length} |`;
+        return `| ${markdownEscape(parsed.raw)} | ${markdownEscape(quantityCell(parsed))} | ${markdownEscape(alternativeQuantityCell(parsed))} | ${markdownEscape(unitQuantityCell(parsed))} | ${markdownEscape(parsed.unit ?? "")} | ${markdownEscape(parsed.ingredient ?? "")} | ${markdownEscape(parsed.prep ?? "")} | ${parsed.confidence} | ${markdownEscape(parsed.strategy)} | ${markdownEscape(comments)} | ${parsed.alternatives.length} |`;
     });
     return [...header, ...body].join("\n");
 }

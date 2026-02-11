@@ -134,20 +134,6 @@ function parseFractionToken(token: string): number | undefined {
     return undefined;
 }
 
-function parseCompactFractionToken(token: string): number | undefined {
-    if (!/^\d{2}$/.test(token)) return undefined;
-    const numerator = Number(token[0]);
-    const denominator = Number(token[1]);
-    if (!Number.isFinite(numerator) || !Number.isFinite(denominator) || denominator === 0) {
-        return undefined;
-    }
-    // OCR often drops "/" in common fractions like 14 -> 1/4, 23 -> 2/3, 12 -> 1/2.
-    if (numerator < denominator && [2, 3, 4, 5, 6, 8].includes(denominator)) {
-        return numerator / denominator;
-    }
-    return undefined;
-}
-
 export function parseLeadingQuantity(fragment: string): {
     raw: string;
     value?: number;
@@ -170,7 +156,6 @@ export function parseLeadingQuantity(fragment: string): {
     const tokens = remaining.split(" ");
     const t0 = tokens[0]?.toLowerCase() ?? "";
     const t1 = tokens[1]?.toLowerCase() ?? "";
-    const t2 = tokens[2]?.toLowerCase() ?? "";
 
     const rangeMatch = t0.match(/^(\d+(?:\.\d+)?)\s*[-to]+\s*(\d+(?:\.\d+)?)$/i);
     if (rangeMatch) {
@@ -204,34 +189,11 @@ export function parseLeadingQuantity(fragment: string): {
 
     const v0 = parseFractionToken(t0);
     const v1 = parseFractionToken(t1);
-    const compact0 = parseCompactFractionToken(t0);
-    const compact1 = parseCompactFractionToken(t1);
 
-    if (v0 !== undefined && Number.isInteger(v0) && (v1 !== undefined || compact1 !== undefined)) {
-        const second = v1 ?? compact1;
-        if (second !== undefined && second < 1) {
-            return {
-                raw: `${tokens[0]} ${tokens[1]}`,
-                value: v0 + second,
-                approximate,
-                rest: tokens.slice(2).join(" ").trim(),
-            };
-        }
-    }
-
-    if (compact0 !== undefined && t1) {
-        return {
-            raw: t0,
-            value: compact0,
-            approximate,
-            rest: tokens.slice(1).join(" ").trim(),
-        };
-    }
-
-    if (v0 !== undefined && Number.isInteger(v0) && compact1 !== undefined && t2) {
+    if (v0 !== undefined && Number.isInteger(v0) && v1 !== undefined && v1 < 1) {
         return {
             raw: `${tokens[0]} ${tokens[1]}`,
-            value: v0 + compact1,
+            value: v0 + v1,
             approximate,
             rest: tokens.slice(2).join(" ").trim(),
         };

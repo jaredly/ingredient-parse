@@ -72,8 +72,16 @@ const PREP_PHRASE_HINTS = [
 ];
 
 function startsWithAdjective(fragment: string): boolean {
-    const first = fragment.trim().split(/\s+/)[0]?.toLowerCase();
-    return first ? LEADING_ADJECTIVES.has(first) : false;
+    const words = fragment
+        .trim()
+        .split(/\s+/)
+        .map((w) => w.toLowerCase());
+    const first = words[0];
+    const second = words[1];
+    if (!first) return false;
+    if (LEADING_ADJECTIVES.has(first)) return true;
+    if ((first === "and" || first === "or") && second && LEADING_ADJECTIVES.has(second)) return true;
+    return false;
 }
 
 function splitPrepAndIngredient(fragment: string): {

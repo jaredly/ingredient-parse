@@ -579,7 +579,7 @@
                    1 | leaf       | bay                  | bay                            | 1 bay leaf
                    1 | bunch      | swiss chard          | Swiss chard                    | 1 bunch Swiss chard, stems and center ribs cut out and chopped together, leaves coarsely chopped separately
                                                                                           - prep: stems and center ribs cut out and chopped together, leaves coarsely chopped separately
-                   1 | bunch      | cilantro,            | fresh cilantro, chopped        | 1 bunch fresh cilantro, chopped
+                   1 | bunch      | cilantro             | fresh cilantro, chopped        | 1 bunch fresh cilantro, chopped
                    1 | bunch      | green onions         | green onions                   | 1 bunch green onions, chopped
                                                                                           - prep: chopped
                    1 | bunch      | green onions         | green onions                   | 1 bunch green onions, finely chopped
@@ -787,8 +787,8 @@
                    1 | cup        | pecans               | pecans                         | 1 cup pecans, chopped
                                                                                           - prep: chopped
                    1 | cup        | kiwi                 | peeled and quartered kiwi      | 1 cup peeled and quartered kiwi
-                   1 | cup        | peeled, chopped c... | peeled, chopped cucumber       | 1 cup peeled, chopped cucumber
-                   1 | cup        | peeled, cored and... | peeled, cored and sliced pears | 1 cup peeled, cored and sliced pears
+                   1 | cup        | cucumber             | peeled, chopped cucumber       | 1 cup peeled, chopped cucumber
+                   1 | cup        | pears                | peeled, cored and sliced pears | 1 cup peeled, cored and sliced pears
                    1 | cup        | peeled               | peeled                         | 1 cup peeled, pitted and sliced peaches
                                                                                           - prep: pitted and sliced peaches
                    1 | cup        | persimmon pulp       | persimmon pulp                 | 1 cup persimmon pulp
@@ -902,12 +902,12 @@
                    1 | fluid o... | triple sec liqueur   | triple sec liqueur             | 1 fluid ounce triple sec liqueur
                    1 |            |                      | fresh Thai or Serrano chile    | 1 fresh Thai or Serrano chile, finely minced
                                                                                           - prep: finely minced
-                   1 |            | jalapeno pepper,     | fresh jalapeno pepper, chopped | 1 fresh jalapeno pepper, chopped
+                   1 |            | jalapeno pepper      | fresh jalapeno pepper, chopped | 1 fresh jalapeno pepper, chopped
                    1 |            | mango                | fresh mango                    | 1 fresh mango - peeled, pitted, and chopped
                                                                                           - prep: peeled, pitted, and chopped
                    1 |            | peach                | fresh peach                    | 1 fresh peach - peeled, pitted and sliced
                                                                                           - prep: peeled, pitted and sliced
-                   1 |            | peach,               | fresh peach, chopped           | 1 fresh peach, chopped (Optional)
+                   1 |            | peach                | fresh peach, chopped           | 1 fresh peach, chopped (Optional)
                                                                                           - comments: Optional
                    1 |            | pineapple            | fresh pineapple                | 1 fresh pineapple - peeled, cored and chopped
                                                                                           - prep: peeled, cored and chopped
@@ -919,7 +919,7 @@
                                                                                           - comments: Optional
                                                                                           - prep: peeled, cored, and sliced
                    1 |            | pineapple            | fresh pineapple                | 1 fresh pineapple
-                   1 |            | pineapple,           | fresh pineapple, peeled and... | 1 fresh pineapple, peeled and sliced
+                   1 |            | pineapple            | fresh pineapple, peeled and... | 1 fresh pineapple, peeled and sliced
                    1 |            | green bell pepper    | green bell pepper              | 1 green bell pepper, chopped
                                                                                           - prep: chopped
                    1 |            | green chile pepper   | green chile pepper             | 1 green chile pepper, chopped
@@ -994,8 +994,8 @@
                    1 |            | peach                | large fresh peach              | 1 large fresh peach - peeled, pitted, and diced
                                                                                           - prep: peeled, pitted, and diced
                    1 |            | jicama, peeled an... | large jicama, peeled and cu... | 1 large jicama, peeled and cut into matchsticks
-                   1 |            | kiwi fruit,          | large kiwi fruit, peeled       | 1 large kiwi fruit, peeled
-                   1 |            | kiwi fruit,          | large kiwi fruit, peeled an... | 1 large kiwi fruit, peeled and chopped
+                   1 |            | kiwi fruit           | large kiwi fruit, peeled       | 1 large kiwi fruit, peeled
+                   1 |            | kiwi fruit           | large kiwi fruit, peeled an... | 1 large kiwi fruit, peeled and chopped
                    1 |            | mango                | large mango                    | 1 large mango - peeled, seeded and diced
                                                                                           - prep: peeled, seeded and diced
                    1 |            | mango                | large mango                    | 1 large mango - peeled, seeded and halved
@@ -1003,35 +1003,35 @@
                    1 |            | mango, peeled and... | large mango, peeled and pitted | 1 large mango, peeled and pitted
                    1 |            | orange-fleshed sw... | large orange-fleshed sweet ... | 1 large orange-fleshed sweet potato, peeled
                    1 |            | papaya, peeled an... | large papaya, peeled and diced | 1 large papaya, peeled and diced
-                   1 |            | pear,                | large pear, peeled and cubed   | 1 large pear, peeled and cubed
+                   1 |            | pear                 | large pear, peeled and cubed   | 1 large pear, peeled and cubed
                    1 |            | pear                 | large pear                     | 1 large pear, thinly sliced, ice cubes
                                                                                           - prep: thinly sliced, ice cubes
                    1 |            | pomegranate, peel... | large pomegranate, peeled a... | 1 large pomegranate, peeled and seeds separated, salt and freshly ground black pepper
                                                                                           - prep: salt and freshly ground black pepper
-                   1 |            | pomegranate,         | large pomegranate, seeded      | 1 large pomegranate, seeded
-                   1 |            | red apple, cored     | large red apple, cored and ... | 1 large red apple, cored and very thinly sliced
+                   1 |            | pomegranate          | large pomegranate, seeded      | 1 large pomegranate, seeded
+                   1 |            | red apple            | large red apple, cored and ... | 1 large red apple, cored and very thinly sliced
                    1 |            | red bell pepper, ... | large red bell pepper, seed... | 1 large red bell pepper, seeded and diced
-                   1 |            | red onion,           | large red onion, chopped       | 1 large red onion, chopped
+                   1 |            | red onion            | large red onion, chopped       | 1 large red onion, chopped
                    1 |            | red onion            | large red onion                | 1 large red onion, cut into 12 wedges
                                                                                           - prep: cut into 12 wedges
                    1 |            | red onion            | large red onion                | 1 large red onion, diced
                                                                                           - prep: diced
                    1 |            | avocado              | large ripe avocado             | 1 large ripe avocado - halved, seeded, and flesh scooped out of peel
                                                                                           - prep: halved, seeded, and flesh scooped out of peel
-                   1 |            | but firm pear,       | large ripe but firm pear, p... | 1 large ripe but firm pear, peeled and thinly sliced
-                   1 |            | tomato,              | large ripe tomato, chopped     | 1 large ripe tomato, chopped
+                   1 |            | but firm pear        | large ripe but firm pear, p... | 1 large ripe but firm pear, peeled and thinly sliced
+                   1 |            | tomato               | large ripe tomato, chopped     | 1 large ripe tomato, chopped
                    1 |            | seedless watermelon  | large seedless watermelon      | 1 large seedless watermelon, cut into 1-inch cubes
                                                                                           - prep: cut into 1-inch cubes
                    1 |            | shallot              | large shallot                  | 1 large shallot, sliced lengthwise
                                                                                           - prep: sliced lengthwise
-                   1 |            | sweet onion,         | large sweet onion, chopped     | 1 large sweet onion, chopped
+                   1 |            | sweet onion          | large sweet onion, chopped     | 1 large sweet onion, chopped
                    1 |            | sweet onion          | large sweet onion              | 1 large sweet onion, minced
                                                                                           - prep: minced
                    1 |            | sweet onion          | large sweet onion              | 1 large sweet onion, thinly sliced
                                                                                           - prep: thinly sliced
                    1 |            | tart apple           | large tart apple               | 1 large tart apple - peeled, cored and sliced
                                                                                           - prep: peeled, cored and sliced
-                   1 | strip      | unripe papaya,       | large unripe papaya, peeled... | 1 large unripe papaya, peeled and cut into thin strips
+                   1 | strip      | unripe papaya        | large unripe papaya, peeled... | 1 large unripe papaya, peeled and cut into thin strips
                    1 |            | watermelon           | large watermelon               | 1 large watermelon
                    1 |            | yellow bell pepper   | large yellow bell pepper       | 1 large yellow bell pepper, diced
                                                                                           - prep: diced
@@ -1095,12 +1095,12 @@
                    1 |            | avocado              | medium avocado                 | 1 medium avocado, diced (Optional)
                                                                                           - comments: Optional
                                                                                           - prep: diced
-                   1 |            | butternut squash,    | medium butternut squash, se... | 1 medium butternut squash, seeded and cubed
+                   1 |            | butternut squash     | medium butternut squash, se... | 1 medium butternut squash, seeded and cubed
                    1 |            | lemon                | medium lemon                   | 1 medium lemon, juiced
                                                                                           - prep: juiced
                    1 |            | lime                 | medium lime                    | 1 medium lime, juiced
                                                                                           - prep: juiced
-                   1 |            | onion,               | medium onion, chopped          | 1 medium onion, chopped
+                   1 |            | onion                | medium onion, chopped          | 1 medium onion, chopped
                    1 |            | orange               | medium orange                  | 1 medium orange, juiced
                                                                                           - prep: juiced
                    1 |            | papaya               | medium papaya                  | 1 medium papaya - peeled, seeded and halved
@@ -1196,7 +1196,7 @@
                                                                                           - prep: peeled, cored, and cut into 6 wedges
                    1 | slice      | pineapple            | pineapple                      | 1 pineapple slice
                    1 | pint       | blueberries          | blueberries                    | 1 pint blueberries
-                   1 | pint       | blackberries,        | fresh blackberries, chopped    | 1 pint fresh blackberries, chopped
+                   1 | pint       | blackberries         | fresh blackberries, chopped    | 1 pint fresh blackberries, chopped
                    1 | pint       | blueberries          | fresh blueberries              | 1 pint fresh blueberries
                    1 | pint       | half-and-half cream  | half-and-half cream            | 1 pint half-and-half cream
                    1 | pint       | vanilla ice cream    | vanilla ice cream              | 1 pint vanilla ice cream
@@ -1218,7 +1218,7 @@
                                                                                           - prep: peeled, quartered, cored, and sliced 1/4-inch thick
                    1 | pound      | pork loin            | boneless pork loin             | 1 pound boneless pork loin, cut into 1 inch cubes
                                                                                           - prep: cut into 1 inch cubes
-                   1 | pound      | boneless, skinles... | boneless, skinless chicken ... | 1 pound boneless, skinless chicken breast, cut into strips
+                   1 | pound      | chicken breast       | boneless, skinless chicken ... | 1 pound boneless, skinless chicken breast, cut into strips
                                                                                           - prep: cut into strips
                    1 | pound      | chicken tenders      | chicken tenders                | 1 pound chicken tenders, salt and ground black pepper to taste
                                                                                           - prep: salt and ground black pepper to taste
@@ -1241,9 +1241,9 @@
                                                                                           - prep: cut into 4 pieces
                    1 | pound      | seedless grapes      | seedless grapes                | 1 pound seedless grapes, halved
                                                                                           - prep: halved
-                   1 | pound      | skinless, boneles... | skinless, boneless chicken ... | 1 pound skinless, boneless chicken breast halves, cut into 1-inch cubes
+                   1 | pound      | chicken breast ha... | skinless, boneless chicken ... | 1 pound skinless, boneless chicken breast halves, cut into 1-inch cubes
                                                                                           - prep: cut into 1-inch cubes
-                   1 | pound      | skinless, boneles... | skinless, boneless chicken ... | 1 pound skinless, boneless chicken breast meat - cubed
+                   1 | pound      | chicken breast meat  | skinless, boneless chicken ... | 1 pound skinless, boneless chicken breast meat - cubed
                                                                                           - prep: cubed
                    1 |            | pre-baked pizza c... | pre-baked pizza crust          | 1 pre-baked pizza crust
                    1 |            | 9-inch focaccia f... | precooked 9-inch focaccia f... | 1 precooked 9-inch focaccia flatbread
@@ -1285,7 +1285,7 @@
                    1 |            | mango                | ripe mango                     | 1 ripe mango
                    1 |            | pear                 | ripe pear                      | 1 ripe pear - peeled, cored, and chopped
                                                                                           - prep: peeled, cored, and chopped
-                   1 |            | persimmon,           | ripe persimmon, chopped        | 1 ripe persimmon, chopped
+                   1 |            | persimmon            | ripe persimmon, chopped        | 1 ripe persimmon, chopped
                    1 | scoop      | chocolate-flavore... | chocolate-flavored protein ... | 1 scoop chocolate-flavored protein powder
                    1 | scoop      | vanilla ice cream    | vanilla ice cream              | 1 scoop vanilla ice cream
                    1 | scoop      | vanilla whey prot... | vanilla whey protein powder    | 1 scoop vanilla whey protein powder
@@ -1308,7 +1308,7 @@
                                                                                           - comments: follow package directions
                                                                                           - prep: thawed but still cold
                    1 |            | shortcrust pastry... | shortcrust pastry crust        | 1 shortcrust pastry crust
-                   1 |            | skinless, boneles... | skinless, boneless chicken ... | 1 skinless, boneless chicken breast half - cut into cubes
+                   1 |            | chicken breast half  | skinless, boneless chicken ... | 1 skinless, boneless chicken breast half - cut into cubes
                                                                                           - prep: cut into cubes
                    1 | slice      | pineapple            | fresh pineapple                | 1 slice fresh pineapple
                    1 | slice      | orange               | orange                         | 1 slice orange
@@ -1331,7 +1331,7 @@
                                                                                           - prep: cut into matchsticks
                    1 |            | red bell pepper      | small red bell pepper          | 1 small red bell pepper, diced
                                                                                           - prep: diced
-                   1 |            | red onion,           | small red onion, chopped       | 1 small red onion, chopped
+                   1 |            | red onion            | small red onion, chopped       | 1 small red onion, chopped
                    1 |            | red onion            | small red onion                | 1 small red onion, halved and sliced into thin half-moons
                                                                                           - prep: halved and sliced into thin half-moons
                    1 |            | red onion            | small red onion                | 1 small red onion, sliced
@@ -1354,7 +1354,7 @@
                    1 |            | splash lemon-lime... | splash lemon-lime soda         | 1 splash lemon-lime soda (such as Sprite®)
                                                                                           - comments: such as Sprite®
                    1 | sprig      | cilantro for garnish | cilantro for garnish           | 1 sprig cilantro for garnish
-                   1 | sprig      | cilantro,            | fresh cilantro, chopped        | 1 sprig fresh cilantro, chopped
+                   1 | sprig      | cilantro             | fresh cilantro, chopped        | 1 sprig fresh cilantro, chopped
                    1 | stalk      | celery               | celery                         | 1 stalk celery
                    1 | stick      | butter               | butter                         | 1 stick butter
                    1 | stick      | unsalted butter      | unsalted butter                | 1 stick unsalted butter, room temperature
@@ -1706,7 +1706,7 @@
                1 ¹⁄₄ | cup        | white sugar          | white sugar                    | 1 ¼ cups white sugar
                1 ¹⁄₄ | pound      | round steak          | round steak                    | 1 ¼ pounds round steak, cut into small pieces
                                                                                           - prep: cut into small pieces
-               1 ¹⁄₄ | pound      | skinless, boneles... | skinless, boneless chicken ... | 1 ¼ pounds skinless, boneless chicken breast halves
+               1 ¹⁄₄ | pound      | chicken breast ha... | skinless, boneless chicken ... | 1 ¼ pounds skinless, boneless chicken breast halves
                1 ¹⁄₄ | teaspoon   | baking powder        | baking powder                  | 1 ¼ teaspoons baking powder
                1 ¹⁄₄ | teaspoon   | garlic               | chopped garlic                 | 1 ¼ teaspoons chopped garlic
                1 ¹⁄₄ | teaspoon   | salt                 | salt                           | 1 ¼ teaspoons salt
@@ -1787,7 +1787,7 @@
                1 ¹⁄₂ | pound      | tilapia fillets      | tilapia fillets                | 1 ½ pounds tilapia fillets
                1 ¹⁄₂ | quart      | seeded               | seeded                         | 1 ½ quarts seeded, cubed watermelon
                                                                                           - prep: cubed watermelon
-               1 ¹⁄₂ | stick      | unsalted butter,     | unsalted butter, frozen        | 1 ½ sticks unsalted butter, frozen
+               1 ¹⁄₂ | stick      | unsalted butter      | unsalted butter, frozen        | 1 ½ sticks unsalted butter, frozen
                1 ¹⁄₂ | tablespoon | all-purpose flour    | all-purpose flour              | 1 ½ tablespoons all-purpose flour
                1 ¹⁄₂ | tablespoon | butter               | butter                         | 1 ½ tablespoons butter
                1 ¹⁄₂ | tablespoon | chili powder         | chili powder                   | 1 ½ tablespoons chili powder
@@ -1869,11 +1869,11 @@
                                                                                           - prep: quartered
                   10 | cup        | all-purpose apples   | all-purpose apples             | 10 cups all-purpose apples, peeled, cored and sliced
                                                                                           - prep: peeled, cored and sliced
-                  10 | cup        | peeled, cored        | peeled, cored                  | 10 cups peeled, cored, and roughly chopped tart apples
+                  10 | cup        | cored                | peeled, cored                  | 10 cups peeled, cored, and roughly chopped tart apples
                                                                                           - prep: and roughly chopped tart apples
                   10 | cup        | pitted and halved... | pitted and halved fresh pru... | 10 cups pitted and halved fresh prune plums
                   10 | cup        | water                | water                          | 10 cups water
-                  10 |            | mission figs,        | dried Mission figs, chopped    | 10 dried Mission figs, chopped
+                  10 |            | mission figs         | dried Mission figs, chopped    | 10 dried Mission figs, chopped
                   10 |            | figs                 | fresh figs                     | 10 fresh figs, stemmed and quartered
                                                                                           - prep: stemmed and quartered
                   10 |            | peaches              | fresh peaches                  | 10 fresh peaches, pitted and chopped
@@ -1927,7 +1927,7 @@
                   12 |            | puff pastry shells   | frozen puff pastry shells      | 12 frozen puff pastry shells, thawed
                                                                                           - prep: thawed
                   12 |            | pears                | large pears                    | 12 large pears
-                  12 |            | large, thin slice... | large, thin slices prosciutto  | 12 large, thin slices prosciutto
+                  12 |            | slices prosciutto    | large, thin slices prosciutto  | 12 large, thin slices prosciutto
                   12 |            | maraschino cherries  | maraschino cherries            | 12 maraschino cherries
                   12 |            | maraschino cherries  | maraschino cherries            | 12 maraschino cherries, with stems
                                                                                           - prep: with stems
@@ -2046,7 +2046,7 @@
                                                                                           - alt: 4 ounce
                    2 | can        | pineapple juice      | pineapple juice                | 2 (6 ounce) cans pineapple juice
                                                                                           - unit: 6 ounce
-                   2 |            | skinless, boneles... | skinless, boneless chicken ... | 2 (6 ounce) skinless, boneless chicken breast halves
+                   2 |            | chicken breast ha... | skinless, boneless chicken ... | 2 (6 ounce) skinless, boneless chicken breast halves
                                                                                           - alt: 6 ounce
                    2 |            | tilapia fillets      | tilapia fillets                | 2 (6 ounce) tilapia fillets
                                                                                           - alt: 6 ounce
@@ -2212,7 +2212,7 @@
                    2 | cup        | diced pears          | peeled and diced pears         | 2 cups peeled and diced pears
                    2 | cup        | apples               | peeled and sliced apples       | 2 cups peeled and sliced apples
                    2 | cup        | pears                | peeled shredded pears          | 2 cups peeled shredded pears
-                   2 | cup        | peeled, cored and... | peeled, cored and sliced ap... | 2 cups peeled, cored and sliced apples
+                   2 | cup        | apples               | peeled, cored and sliced ap... | 2 cups peeled, cored and sliced apples
                    2 | cup        | peeled               | peeled                         | 2 cups peeled, pitted, and chopped peaches
                                                                                           - prep: pitted, and chopped peaches
                    2 | cup        | persimmon pulp       | persimmon pulp                 | 2 cups persimmon pulp
@@ -2298,12 +2298,12 @@
                                                                                           - prep: cut into 1-inch cubes
                    2 |            | figs                 | fresh figs                     | 2 fresh figs, thinly sliced
                                                                                           - prep: thinly sliced
-                   2 |            | jalapeno peppers,    | fresh jalapeno peppers, seeded | 2 fresh jalapeno peppers, seeded
+                   2 |            | jalapeno peppers     | fresh jalapeno peppers, seeded | 2 fresh jalapeno peppers, seeded
                    2 |            | peaches              | fresh peaches                  | 2 fresh peaches - peeled, pitted, and sliced
                                                                                           - prep: peeled, pitted, and sliced
                    2 |            | peaches              | fresh peaches                  | 2 fresh peaches, pitted and sliced
                                                                                           - prep: pitted and sliced
-                   2 |            | bananas,             | frozen bananas, peeled and ... | 2 frozen bananas, peeled and chopped
+                   2 |            | bananas              | frozen bananas, peeled and ... | 2 frozen bananas, peeled and chopped
                    2 | gallon     | watermelon rind      | watermelon rind                | 2 gallons watermelon rind, white part only, cut into 1-inch cubes
                                                                                           - prep: white part only, cut into 1-inch cubes
                    2 |            | green bell peppers   | green bell peppers             | 2 green bell peppers, diced
@@ -2352,12 +2352,12 @@
                                                                                           - prep: thinly sliced
                    2 |            | nectarines           | large nectarines               | 2 large nectarines, cut into cubes
                                                                                           - prep: cut into cubes
-                   2 |            | onions,              | large onions, chopped          | 2 large onions, chopped
+                   2 |            | onions               | large onions, chopped          | 2 large onions, chopped
                    2 |            | oranges              | large oranges                  | 2 large oranges
-                   2 |            | potatoes,            | large potatoes, peeled and ... | 2 large potatoes, peeled and quartered
+                   2 |            | potatoes             | large potatoes, peeled and ... | 2 large potatoes, peeled and quartered
                    2 |            | papayas              | large ripe papayas             | 2 large ripe papayas
                    2 |            | tart apples          | large tart apples              | 2 large tart apples
-                   2 |            | tomatoes,            | large tomatoes, chopped        | 2 large tomatoes, chopped
+                   2 |            | tomatoes             | large tomatoes, chopped        | 2 large tomatoes, chopped
                    2 |            | bananas              | large very ripe bananas        | 2 large very ripe bananas, mashed
                                                                                           - prep: mashed
                    2 | leaf       | basil                | fresh basil                    | 2 leaves fresh basil, cut into thin strips
@@ -2386,7 +2386,7 @@
                                                                                           - prep: peeled and diced
                    2 |            | mangos               | mangos                         | 2 mangos, peeled, seeded and chopped
                                                                                           - prep: peeled, seeded and chopped
-                   2 |            | granny smith appl... | medium Granny Smith apples,... | 2 medium Granny Smith apples, cored and chopped
+                   2 |            | granny smith apples  | medium Granny Smith apples,... | 2 medium Granny Smith apples, cored and chopped
                    2 |            | bananas              | medium bananas                 | 2 medium bananas, sliced
                                                                                           - prep: sliced
                    2 |            | eggs                 | medium eggs                    | 2 medium eggs
@@ -2444,7 +2444,7 @@
                    2 | pound      | skin-on              | skin-on                        | 2 pounds skin-on, bone-in whole chicken legs (drumsticks and thighs)
                                                                                           - comments: drumsticks and thighs
                                                                                           - prep: bone-in whole chicken legs
-                   2 | pound      | skinless, boneles... | skinless, boneless chicken ... | 2 pounds skinless, boneless chicken breast halves
+                   2 | pound      | chicken breast ha... | skinless, boneless chicken ... | 2 pounds skinless, boneless chicken breast halves
                    2 | pound      | peaches              | sliced frozen peaches          | 2 pounds sliced frozen peaches
                    2 | pound      | watermelon           | watermelon                     | 2 pounds watermelon
                    2 | pound      | watermelon           | watermelon                     | 2 pounds watermelon, cubed
@@ -2455,7 +2455,7 @@
                                                                                           - prep: mashed
                    2 |            | bananas              | ripe bananas                   | 2 ripe bananas, mashed, or more to taste
                                                                                           - prep: mashed
-                   2 |            | bananas,             | ripe bananas, peeled           | 2 ripe bananas, peeled
+                   2 |            | bananas              | ripe bananas, peeled           | 2 ripe bananas, peeled
                    2 |            | peaches              | ripe peaches                   | 2 ripe peaches - halved, pitted, and sliced into half moons
                                                                                           - prep: halved, pitted, and sliced into half moons
                    2 |            | persimmons           | ripe persimmons                | 2 ripe persimmons, pureed
@@ -2474,7 +2474,7 @@
                                                                                           - prep: sliced
                    2 | sheet      | pie crust            | refrigerated pie crust         | 2 sheets refrigerated pie crust
                    2 |            | skin-on salmon fi... | skin-on salmon fillets         | 2 skin-on salmon fillets
-                   2 |            | skinless, boneles... | skinless, boneless chicken ... | 2 skinless, boneless chicken breast halves - cut into thin strips
+                   2 |            | chicken breast ha... | skinless, boneless chicken ... | 2 skinless, boneless chicken breast halves - cut into thin strips
                                                                                           - prep: cut into thin strips
                    2 | slice      | italian bread        | Italian bread                  | 2 slices Italian bread
                    2 | slice      | bacon                | cooked bacon                   | 2 slices cooked bacon, crumbled
@@ -2490,7 +2490,7 @@
                                                                                           - prep: halved, pitted, and cut into 1/2-inch dice
                    2 | sprig      | parsley              | fresh parsley                  | 2 sprigs fresh parsley, for garnish
                                                                                           - prep: for garnish
-                   2 | sprig      | rosemary,            | fresh rosemary, chopped        | 2 sprigs fresh rosemary, chopped
+                   2 | sprig      | rosemary             | fresh rosemary, chopped        | 2 sprigs fresh rosemary, chopped
                    2 | sprig      | rosemary             | fresh rosemary                 | 2 sprigs fresh rosemary, leaves stripped
                                                                                           - prep: leaves stripped
                    2 | stalk      | celery               | celery                         | 2 stalks celery, chopped
@@ -2560,7 +2560,7 @@
                    2 | tablespoon | cream cheese         | cream cheese                   | 2 tablespoons cream cheese
                    2 | tablespoon | creme de cassis l... | creme de cassis liqueur        | 2 tablespoons creme de cassis liqueur
                    2 | tablespoon | crushed pineapple    | crushed pineapple              | 2 tablespoons crushed pineapple, or more to taste
-                   2 | tablespoon | cherries,            | dried cherries, chopped        | 2 tablespoons dried cherries, chopped
+                   2 | tablespoon | cherries             | dried cherries, chopped        | 2 tablespoons dried cherries, chopped
                    2 | tablespoon | dry mustard powder   | dry mustard powder             | 2 tablespoons dry mustard powder
                    2 | tablespoon | extra virgin oliv... | extra virgin olive oil         | 2 tablespoons extra virgin olive oil
                    2 | tablespoon | extra-virgin oliv... | extra-virgin olive oil         | 2 tablespoons extra-virgin olive oil
@@ -2799,7 +2799,7 @@
                   20 | ounce      | pineapple chunks     | pineapple chunks               | 20 ounces pineapple chunks, drained
                                                                                           - prep: drained
                   20 |            | pitted dates         | pitted dates                   | 20 pitted dates
-                  20 |            | fuyu persimmons,     | ripe Fuyu persimmons, peele... | 20 ripe Fuyu persimmons, peeled and coarsely chopped
+                  20 |            | fuyu persimmons      | ripe Fuyu persimmons, peele... | 20 ripe Fuyu persimmons, peeled and coarsely chopped
                   24 |            | almonds              | almonds                        | 24 almonds
                   24 | clove      | garlic               | garlic                         | 24 cloves garlic
                   24 |            | kiwis                | kiwis                          | 24 kiwis, peeled and mashed
@@ -2960,14 +2960,14 @@
                    3 |            | eggs                 | large eggs                     | 3 large eggs
                    3 |            | eggs                 | large eggs                     | 3 large eggs, at room temperature
                                                                                           - prep: at room temperature
-                   3 |            | green bell peppers,  | large green bell peppers, s... | 3 large green bell peppers, seeded and coarsely chopped
+                   3 |            | green bell peppers   | large green bell peppers, s... | 3 large green bell peppers, seeded and coarsely chopped
                    3 |            | limes                | large limes                    | 3 large limes, cut into wedges
                                                                                           - prep: cut into wedges
                    3 |            | onions               | large onions                   | 3 large onions, coarsely chopped
                                                                                           - prep: coarsely chopped
                    3 |            | d'anjou pears        | large ripe d'Anjou pears       | 3 large ripe d'Anjou pears - peeled, cored, and diced
                                                                                           - prep: peeled, cored, and diced
-                   3 |            | mangoes,             | large ripe mangoes, peeled     | 3 large ripe mangoes, peeled, pitted, and diced
+                   3 |            | mangoes              | large ripe mangoes, peeled     | 3 large ripe mangoes, peeled, pitted, and diced
                                                                                           - prep: pitted, and diced
                    3 |            | peaches              | large ripe peaches             | 3 large ripe peaches - peeled, pitted, and sliced
                                                                                           - prep: peeled, pitted, and sliced
@@ -2978,7 +2978,7 @@
                                                                                           - prep: juiced
                    3 |            | granny smith apples  | medium Granny Smith apples     | 3 medium Granny Smith apples - peeled, cored, and sliced into eighths
                                                                                           - prep: peeled, cored, and sliced into eighths
-                   3 |            | carrots,             | medium carrots, chopped        | 3 medium carrots, chopped, or more to taste
+                   3 |            | carrots              | medium carrots, chopped        | 3 medium carrots, chopped, or more to taste
                    3 |            | oranges              | oranges                        | 3 oranges, juiced
                                                                                           - prep: juiced
                    3 | ounce      | colby-monterey ja... | Colby-Monterey Jack cheese     | 3 ounces Colby-Monterey Jack cheese, sliced
@@ -3018,7 +3018,7 @@
                                                                                           - prep: peeled, pitted, and diced
                    3 |            | saffron threads      | saffron threads                | 3 saffron threads (Optional)
                                                                                           - comments: Optional
-                   3 |            | skinless, boneles... | skinless, boneless chicken ... | 3 skinless, boneless chicken breast halves
+                   3 |            | chicken breast ha... | skinless, boneless chicken ... | 3 skinless, boneless chicken breast halves
                    3 | slice      | cantaloupe           | cantaloupe                     | 3 slices cantaloupe, peeled and seeded
                                                                                           - prep: peeled and seeded
                    3 | slice      | turkey bacon         | cooked turkey bacon            | 3 slices cooked turkey bacon, chopped, divided
@@ -3213,8 +3213,8 @@
                    4 | cup        | peaches              | peeled and sliced fresh pea... | 4 cups peeled and sliced fresh peaches
                    4 | cup        | mango                | peeled and sliced mango        | 4 cups peeled and sliced mango
                    4 | cup        | pears                | peeled and sliced pears        | 4 cups peeled and sliced pears
-                   4 | cup        | peeled, cored and... | peeled, cored and chopped a... | 4 cups peeled, cored and chopped apple
-                   4 | cup        | peeled, cored and... | peeled, cored and chopped p... | 4 cups peeled, cored and chopped pears
+                   4 | cup        | apple                | peeled, cored and chopped a... | 4 cups peeled, cored and chopped apple
+                   4 | cup        | pears                | peeled, cored and chopped p... | 4 cups peeled, cored and chopped pears
                    4 | cup        | pitted cherries      | pitted cherries                | 4 cups pitted cherries
                    4 | cup        | pitted sour cherries | pitted sour cherries           | 4 cups pitted sour cherries
                    4 | cup        | pitted tart red c... | pitted tart red cherries       | 4 cups pitted tart red cherries
@@ -3262,13 +3262,13 @@
                                                                                           - prep: coarsely chopped
                    4 |            | kiwis                | kiwis                          | 4 kiwis, peeled and seeded
                                                                                           - prep: peeled and seeded
-                   4 | large c... | garlic,              | fresh garlic, peeled and sl... | 4 large cloves fresh garlic, peeled and sliced
+                   4 | large c... | garlic               | fresh garlic, peeled and sl... | 4 large cloves fresh garlic, peeled and sliced
                    4 |            | eggs                 | large eggs                     | 4 large eggs
                    4 |            | eggs                 | large eggs                     | 4 large eggs, beaten
                                                                                           - prep: beaten
                    4 |            | pears                | large pears                    | 4 large pears - peeled, cored and sliced
                                                                                           - prep: peeled, cored and sliced
-                   4 |            | persimmons,          | large ripe persimmons, peel... | 4 large ripe persimmons, peeled and sliced
+                   4 |            | persimmons           | large ripe persimmons, peel... | 4 large ripe persimmons, peeled and sliced
                    4 |            | russet potatoes      | large russet potatoes          | 4 large russet potatoes
                    4 |            | tart apples          | large tart apples              | 4 large tart apples - peeled, cored and sliced 1/4 inch thick
                                                                                           - prep: peeled, cored and sliced 1/4 inch thick
@@ -3320,7 +3320,7 @@
                                                                                           - prep: quartered and cored
                    4 | pound      | pork spareribs       | pork spareribs                 | 4 pounds pork spareribs
                    4 | pound      | peaches              | sliced peeled peaches          | 4 pounds sliced peeled peaches
-                   4 | piece      | fuyu persimmons,     | ripe Fuyu persimmons, chopp... | 4 ripe Fuyu persimmons, chopped into small pieces
+                   4 | piece      | fuyu persimmons      | ripe Fuyu persimmons, chopp... | 4 ripe Fuyu persimmons, chopped into small pieces
                    4 |            | avocados, peeled ... | ripe avocados, peeled and p... | 4 ripe avocados, peeled and pitted
                    4 |            | bananas              | ripe bananas                   | 4 ripe bananas, cut into chunks
                                                                                           - prep: cut into chunks
@@ -3339,7 +3339,7 @@
                    4 | sheet      | nori                 | nori                           | 4 sheets nori (dry seaweed)
                                                                                           - comments: dry seaweed
                    4 | sheet      | nori seaweed sheets  | nori seaweed sheets            | 4 sheets nori seaweed sheets
-                   4 |            | skinless, boneles... | skinless, boneless chicken ... | 4 skinless, boneless chicken breast halves
+                   4 |            | chicken breast ha... | skinless, boneless chicken ... | 4 skinless, boneless chicken breast halves
                    4 | slice      | japanese milk bread  | Japanese milk bread            | 4 slices Japanese milk bread, crusts removed
                                                                                           - prep: crusts removed
                    4 | slice      | lime                 | lime                           | 4 slices lime
@@ -3414,7 +3414,7 @@
                    5 | cup        | pureed persimmons    | pureed persimmons              | 5 cups pureed persimmons
                    5 | cup        | peaches              | sliced peeled peaches          | 5 cups sliced peeled peaches
                    5 | cup        | white sugar          | white sugar                    | 5 cups white sugar
-                   5 |            | pitted prunes,       | dried pitted prunes, chopped   | 5 dried pitted prunes, chopped
+                   5 |            | pitted prunes        | dried pitted prunes, chopped   | 5 dried pitted prunes, chopped
                    5 |            | eggs                 | eggs                           | 5 eggs
                    5 |            | firm pears           | firm pears                     | 5 firm pears
                    5 |            | blueberries          | fresh blueberries              | 5 fresh blueberries
@@ -3473,7 +3473,7 @@
                    6 | cup        | ice cubes            | ice cubes                      | 6 cups ice cubes
                    6 | cup        | malt vinegar         | malt vinegar                   | 6 cups malt vinegar
                    6 | cup        | mixed baby greens    | mixed baby greens              | 6 cups mixed baby greens
-                   6 | cup        | peeled, cored        | peeled, cored                  | 6 cups peeled, cored, and sliced pears
+                   6 | cup        | cored                | peeled, cored                  | 6 cups peeled, cored, and sliced pears
                                                                                           - prep: and sliced pears
                    6 | cup        | figs                 | quartered fresh figs           | 6 cups quartered fresh figs
                    6 | cup        | confectioners' sugar | sifted confectioners' sugar    | 6 cups sifted confectioners' sugar, divided
@@ -3489,7 +3489,7 @@
                                                                                           - prep: chopped
                    6 |            | flour tortillas      | flour tortillas                | 6 flour tortillas
                    6 | fluid o... | cola-flavored car... | cola-flavored carbonated be... | 6 fluid ounces cola-flavored carbonated beverage
-                   6 | leaf       | brussels sprouts,... | fresh Brussels sprouts, cor... | 6 fresh Brussels sprouts, cored and separated into leaves
+                   6 | leaf       | brussels sprouts     | fresh Brussels sprouts, cor... | 6 fresh Brussels sprouts, cored and separated into leaves
                    6 |            | figs                 | fresh figs                     | 6 fresh figs, halved
                                                                                           - prep: halved
                    6 |            | figs                 | fresh figs                     | 6 fresh figs, quartered
@@ -3509,14 +3509,14 @@
                    6 |            | hard-boiled eggs     | hard-boiled eggs               | 6 hard-boiled eggs, peeled and halved
                                                                                           - prep: peeled and halved
                    6 | cube       | ice                  | ice                            | 6 ice cubes
-                   6 |            | granny smith appl... | large Granny Smith apples, ... | 6 large Granny Smith apples, peeled and cored
+                   6 |            | granny smith apples  | large Granny Smith apples, ... | 6 large Granny Smith apples, peeled and cored
                    6 |            | apples               | large apples                   | 6 large apples - peeled, cored, and sliced
                                                                                           - prep: peeled, cored, and sliced
                    6 |            | eggs                 | large eggs                     | 6 large eggs, beaten
                                                                                           - prep: beaten
                    6 |            | peaches              | large fresh peaches            | 6 large fresh peaches, pitted and cut into eighths
                                                                                           - prep: pitted and cut into eighths
-                   6 |            | pears,               | large pears, peeled and sliced | 6 large pears, peeled and sliced
+                   6 |            | pears                | large pears, peeled and sliced | 6 large pears, peeled and sliced
                    6 | leaf       | basil                | basil                          | 6 leaves basil
                    6 | leaf       | basil                | fresh basil                    | 6 leaves fresh basil
                    6 | leaf       | mint                 | mint                           | 6 leaves mint
@@ -3537,7 +3537,7 @@
                    6 |            | persimmons           | ripe persimmons                | 6 ripe persimmons
                    6 | sheet      | nori                 | nori                           | 6 sheets nori (dry seaweed)
                                                                                           - comments: dry seaweed
-                   6 |            | skinless, boneles... | skinless, boneless chicken ... | 6 skinless, boneless chicken breast halves
+                   6 |            | chicken breast ha... | skinless, boneless chicken ... | 6 skinless, boneless chicken breast halves
                    6 | slice      | bacon                | bacon                          | 6 slices bacon
                    6 | slice      | lemon                | lemon                          | 6 slices lemon, for garnish
                                                                                           - prep: for garnish
@@ -3550,7 +3550,7 @@
                    6 | tablespoon | butter               | butter                         | 6 tablespoons butter, melted
                                                                                           - prep: melted
                    6 | tablespoon | chicken soup base    | chicken soup base              | 6 tablespoons chicken soup base
-                   6 | tablespoon | cold, unsalted bu... | cold, unsalted butter          | 6 tablespoons cold, unsalted butter, cut into pieces
+                   6 | tablespoon | unsalted butter      | cold, unsalted butter          | 6 tablespoons cold, unsalted butter, cut into pieces
                                                                                           - prep: cut into pieces
                    6 | tablespoon | rice wine vinegar    | rice wine vinegar              | 6 tablespoons rice wine vinegar
                    6 | tablespoon | white sugar          | white sugar                    | 6 tablespoons white sugar
@@ -3568,13 +3568,13 @@
                6 ¹⁄₂ | tablespoon | butter               | butter                         | 6 ½ tablespoons butter, softened
                                                                                           - prep: softened
                   60 |            | maraschino cherri... | maraschino cherries with stems | 60 maraschino cherries with stems
-                   7 | cup        | peeled, cored and... | peeled, cored and sliced ap... | 7 cups peeled, cored and sliced apples
+                   7 | cup        | apples               | peeled, cored and sliced ap... | 7 cups peeled, cored and sliced apples
                    7 | cup        | pitted and quarte... | pitted and quartered plums     | 7 cups pitted and quartered plums
                    7 | ounce      | mission figs         | dried Mission figs             | 7 ounces dried Mission figs, diced
                                                                                           - prep: diced
                    7 | ounce      | halloumi cheese      | halloumi cheese                | 7 ounces halloumi cheese, cut into 1-inch slabs
                                                                                           - prep: cut into 1-inch slabs
-                   7 |            | mangoes, cored       | ripe mangoes, cored and cho... | 7 ripe mangoes, cored and chopped
+                   7 |            | mangoes              | ripe mangoes, cored and cho... | 7 ripe mangoes, cored and chopped
                    7 | tablespoon | brown sugar          | brown sugar                    | 7 tablespoons brown sugar
                    7 | tablespoon | ice-cold water       | ice-cold water                 | 7 tablespoons ice-cold water, or more as needed, divided
                    7 | tablespoon | milk                 | milk                           | 7 tablespoons milk
@@ -3595,7 +3595,7 @@
                    8 | cup        | watermelon           | cubed seeded watermelon        | 8 cups cubed seeded watermelon
                    8 | cup        | mixed salad greens   | mixed salad greens             | 8 cups mixed salad greens
                    8 | cup        | pears                | peeled and sliced pears        | 8 cups peeled and sliced pears
-                   8 | cup        | peeled, cored and... | peeled, cored and chopped p... | 8 cups peeled, cored and chopped pears
+                   8 | cup        | pears                | peeled, cored and chopped p... | 8 cups peeled, cored and chopped pears
                    8 | cup        | spinach              | spinach                        | 8 cups spinach, rinsed and torn into bite-size pieces
                                                                                           - prep: rinsed and torn into bite-size pieces
                    8 | cup        | water                | water                          | 8 cups water, divided
@@ -3626,9 +3626,9 @@
                    8 |            | poblano peppers      | poblano peppers                | 8 poblano peppers
                    8 | sheet      | nori                 | nori                           | 8 sheets nori (dry seaweed)
                                                                                           - comments: dry seaweed
-                   8 |            | skinless, boneles... | skinless, boneless chicken ... | 8 skinless, boneless chicken breast halves - cut into 2 inch pieces
+                   8 |            | chicken breast ha... | skinless, boneless chicken ... | 8 skinless, boneless chicken breast halves - cut into 2 inch pieces
                                                                                           - prep: cut into 2 inch pieces
-                   8 |            | skinless, boneles... | skinless, boneless chicken ... | 8 skinless, boneless chicken thighs, salt and ground black pepper to taste
+                   8 |            | chicken thighs       | skinless, boneless chicken ... | 8 skinless, boneless chicken thighs, salt and ground black pepper to taste
                                                                                           - prep: salt and ground black pepper to taste
                    8 |            | granny smith apples  | small Granny Smith apples      | 8 small Granny Smith apples, or as needed
                    8 | sprig      | rosemary             | fresh rosemary                 | 8 sprigs fresh rosemary, divided
@@ -3737,7 +3737,7 @@
                  ¹⁄₄ | cup        | red bell pepper      | finely chopped red bell pepper | ¼ cup finely chopped red bell pepper
                  ¹⁄₄ | cup        | red onion            | finely chopped red onion       | ¼ cup finely chopped red onion
                  ¹⁄₄ | cup        | flax seed meal       | flax seed meal                 | ¼ cup flax seed meal
-                 ¹⁄₄ | cup        | cilantro,            | fresh cilantro, chopped        | ¼ cup fresh cilantro, chopped
+                 ¹⁄₄ | cup        | cilantro             | fresh cilantro, chopped        | ¼ cup fresh cilantro, chopped
                  ¹⁄₄ | cup        | green beans          | fresh green beans              | ¼ cup fresh green beans, cut into 1-inch pieces
                                                                                           - prep: cut into 1-inch pieces
                  ¹⁄₄ | cup        | lemon juice          | fresh lemon juice              | ¼ cup fresh lemon juice
@@ -4064,12 +4064,12 @@
                  ¹⁄₂ | cup        | red onion            | finely chopped red onion       | ½ cup finely chopped red onion
                  ¹⁄₂ | cup        | diced red onion      | finely diced red onion         | ½ cup finely diced red onion
                  ¹⁄₂ | cup        | blueberries          | fresh blueberries              | ½ cup fresh blueberries
-                 ¹⁄₂ | cup        | cilantro,            | fresh cilantro, chopped        | ½ cup fresh cilantro, chopped
+                 ¹⁄₂ | cup        | cilantro             | fresh cilantro, chopped        | ½ cup fresh cilantro, chopped
                  ¹⁄₂ | cup        | figs                 | fresh figs                     | ½ cup fresh figs, finely chopped
                                                                                           - prep: finely chopped
                  ¹⁄₂ | cup        | figs                 | fresh figs                     | ½ cup fresh figs, halved
                                                                                           - prep: halved
-                 ¹⁄₂ | cup        | ginger root,         | fresh ginger root, chopped     | ½ cup fresh ginger root, chopped
+                 ¹⁄₂ | cup        | ginger root          | fresh ginger root, chopped     | ½ cup fresh ginger root, chopped
                  ¹⁄₂ | cup        | lemon juice          | fresh lemon juice              | ½ cup fresh lemon juice
                  ¹⁄₂ | cup        | spinach              | fresh spinach                  | ½ cup fresh spinach
                  ¹⁄₂ | cup        | blueberries          | frozen blueberries             | ½ cup frozen blueberries
@@ -4187,7 +4187,7 @@
                                                                                           - prep: at room temperature
                  ¹⁄₂ | cup        | unsalted butter      | unsalted butter                | ½ cup unsalted butter, cubed
                                                                                           - prep: cubed
-                 ¹⁄₂ | cup        | unsalted butter,     | unsalted butter, frozen        | ½ cup unsalted butter, frozen
+                 ¹⁄₂ | cup        | unsalted butter      | unsalted butter, frozen        | ½ cup unsalted butter, frozen
                  ¹⁄₂ | cup        | unsalted butter      | unsalted butter                | ½ cup unsalted butter, melted
                                                                                           - prep: melted
                  ¹⁄₂ | cup        | unsalted butter      | unsalted butter                | ½ cup unsalted butter, softened
@@ -4232,7 +4232,7 @@
                                                                                           - prep: julienned
                  ¹⁄₂ |            | seedless watermelon  | large chilled seedless wate... | ½ large chilled seedless watermelon, cut into 1-inch cubes
                                                                                           - prep: cut into 1-inch cubes
-                 ¹⁄₂ |            | onion,               | large onion, chopped           | ½ large onion, chopped
+                 ¹⁄₂ |            | onion                | large onion, chopped           | ½ large onion, chopped
                  ¹⁄₂ |            | lemon                | lemon                          | ½ lemon, juiced
                                                                                           - prep: juiced
                  ¹⁄₂ |            | lemon                | lemon                          | ½ lemon, peeled
@@ -4252,7 +4252,7 @@
                                                                                           - prep: chopped
                  ¹⁄₂ |            | banana               | medium banana                  | ½ medium banana, mashed
                                                                                           - prep: mashed
-                 ¹⁄₂ |            | carrot,              | medium carrot, peeled and s... | ½ medium carrot, peeled and shredded, salt and ground black pepper to taste
+                 ¹⁄₂ |            | carrot               | medium carrot, peeled and s... | ½ medium carrot, peeled and shredded, salt and ground black pepper to taste
                                                                                           - prep: salt and ground black pepper to taste
                  ¹⁄₂ |            | cucumber             | medium cucumber                | ½ medium cucumber, sliced into thin strips
                                                                                           - prep: sliced into thin strips
@@ -4299,7 +4299,7 @@
                                                                                           - prep: minced
                  ¹⁄₂ |            | thai chile pepper    | small Thai chile pepper        | ½ small Thai chile pepper, minced
                                                                                           - prep: minced
-                 ¹⁄₂ |            | onion,               | small onion, chopped           | ½ small onion, chopped
+                 ¹⁄₂ |            | onion                | small onion, chopped           | ½ small onion, chopped
                  ¹⁄₂ |            | red onion            | small red onion                | ½ small red onion, diced
                                                                                           - prep: diced
                  ¹⁄₂ |            | sweet onion          | sweet onion                    | ½ sweet onion, peeled and diced
@@ -4441,8 +4441,8 @@
                  ³⁄₄ | cup        | olive oil            | olive oil                      | ¾ cup olive oil
                  ³⁄₄ | cup        | orange juice         | orange juice                   | ¾ cup orange juice
                  ³⁄₄ | cup        | spinach leaves       | packed fresh spinach leaves    | ¾ cup packed fresh spinach leaves
-                 ³⁄₄ | cup        | peeled, cored and... | peeled, cored and sliced apple | ¾ cup peeled, cored and sliced apple
-                 ³⁄₄ | cup        | peeled, cored and... | peeled, cored and sliced pear  | ¾ cup peeled, cored and sliced pear
+                 ³⁄₄ | cup        | apple                | peeled, cored and sliced apple | ¾ cup peeled, cored and sliced apple
+                 ³⁄₄ | cup        | pear                 | peeled, cored and sliced pear  | ¾ cup peeled, cored and sliced pear
                  ³⁄₄ | cup        | pineapple juice      | pineapple juice                | ¾ cup pineapple juice
                  ³⁄₄ | cup        | pomegranate juice    | pomegranate juice              | ¾ cup pomegranate juice
                  ³⁄₄ | cup        | raisins              | raisins                        | ¾ cup raisins (Optional)

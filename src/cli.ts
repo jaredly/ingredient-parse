@@ -175,7 +175,7 @@ const showIngredientsList = (lines: ParsedIngredient[], recipes: number[][]) => 
         .entries()
         .toArray()
         .sort((a, b) => b[1].count - a[1].count);
-    const summary = sorted.map((line) => `${line[1].count.toString().padEnd(5)} ${line[0]}\t\t${line[1].raw}`).join("\n");
+    const summary = sorted.map((line) => `${line[1].count.toString().padEnd(5)} ${line[0].padEnd(20, " ")}\t\t${line[1].raw}`).join("\n");
 
     const first = [10, 100, 1000, 10000];
     const covered = new Set<number>();

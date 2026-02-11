@@ -28,6 +28,11 @@ const FRACTION_UNIT_WORDS: Record<string, number> = {
 const PREP_PHRASE_HINTS = [
     /^for\b/i,
     /^to\b/i,
+    /\bquartered\b/i,
+    /\bhalved\b/i,
+    /\bseeded\b/i,
+    /\bthawed\b/i,
+    /\bmelted\b/i,
     /\bcut\b/i,
     /\bchopped?\b/i,
     /\bsliced?\b/i,

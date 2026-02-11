@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { normalizeForLookup } from "./normalize";
+import { cleanIngredientName } from "./ingredientNameCleanup";
 
 export interface IngredientLexicon {
     terms: Set<string>;
@@ -57,7 +58,8 @@ export function loadLexicon(repoRoot: string): IngredientLexicon {
     return {
         terms,
         hasMatch(fragment: string): boolean {
-            const normalized = normalizeTerm(fragment);
+            const cleaned = cleanIngredientName(fragment);
+            const normalized = normalizeTerm(cleaned || fragment);
             if (!normalized) return false;
             for (const variant of phraseVariants(normalized)) {
                 if (terms.has(variant)) return true;

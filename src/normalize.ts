@@ -168,11 +168,12 @@ export function parseLeadingQuantity(fragment: string): {
     const tokens = remaining.split(" ");
     const t0 = tokens[0]?.toLowerCase() ?? "";
     const t1 = tokens[1]?.toLowerCase() ?? "";
+    const t2 = tokens[2]?.toLowerCase() ?? "";
 
-    const rangeMatch = t0.match(/^(\d+(?:\.\d+)?)\s*[-to]+\s*(\d+(?:\.\d+)?)$/i);
-    if (rangeMatch) {
-        const min = Number(rangeMatch[1]);
-        const max = Number(rangeMatch[2]);
+    const rangeInToken = t0.match(/^(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)$/);
+    if (rangeInToken) {
+        const min = Number(rangeInToken[1]);
+        const max = Number(rangeInToken[2]);
         const raw = t0;
         return {
             raw,
@@ -180,6 +181,18 @@ export function parseLeadingQuantity(fragment: string): {
             max,
             approximate,
             rest: tokens.slice(1).join(" ").trim(),
+        };
+    }
+
+    const t0Numeric = Number(t0);
+    const t2Numeric = Number(t2);
+    if (Number.isFinite(t0Numeric) && t1 === "to" && Number.isFinite(t2Numeric)) {
+        return {
+            raw: `${tokens[0]} ${tokens[1]} ${tokens[2]}`,
+            min: t0Numeric,
+            max: t2Numeric,
+            approximate,
+            rest: tokens.slice(3).join(" ").trim(),
         };
     }
 

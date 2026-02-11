@@ -1,6 +1,7 @@
 import type { IngredientLexicon } from "../lexicon";
+import { canonicalizeUnit, parseLeadingQuantity } from "../normalize";
 import { tokenizeIngredientLine } from "../tokenizer";
-import type { ParseCandidate, ParsedIngredient } from "../types";
+import type { AlternativeQuantity, ParseCandidate, ParsedIngredient } from "../types";
 
 const CONFIDENCE_RANK: Record<ParsedIngredient["confidence"], number> = {
     high: 3,
@@ -72,6 +73,36 @@ function scoreFromFacts(params: {
     return Math.max(0, Math.min(100, score));
 }
 
+function extractAlternativeQuantity(comments: string[]): { alternativeQuantity?: AlternativeQuantity; remainingComments: string[] } {
+    for (let i = 0; i < comments.length; i += 1) {
+        const comment = comments[i];
+        if (!comment) continue;
+        const normalized = comment.replace(/^(\d+(?:\.\d+)?)([a-zA-Z]+)/, "$1 $2").replace(/^([¼½¾⅐⅑⅒⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])([a-zA-Z]+)/, "$1 $2");
+        const quantity = parseLeadingQuantity(normalized);
+        if (!quantity) continue;
+        const unitToken = quantity.rest.split(/\s+/).find(Boolean);
+        if (!unitToken) continue;
+        const unit = canonicalizeUnit(unitToken);
+        if (!unit) continue;
+
+        const alt: AlternativeQuantity = {
+            raw: quantity.raw,
+            unit,
+        };
+        if (quantity.value !== undefined) alt.value = quantity.value;
+        if (quantity.min !== undefined) alt.min = quantity.min;
+        if (quantity.max !== undefined) alt.max = quantity.max;
+        if (quantity.approximate !== undefined) alt.approximate = quantity.approximate;
+        return {
+            alternativeQuantity: alt,
+            remainingComments: comments.filter((_, idx) => idx !== i),
+        };
+    }
+    return {
+        remainingComments: comments,
+    };
+}
+
 export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon): ParseCandidate {
     const tokens = tokenizeIngredientLine(raw);
     const parsed = baseParsed(raw, "lead-amount");
@@ -81,7 +112,9 @@ export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon): Pa
     if (tokens.ingredientFragment) parsed.ingredient = tokens.ingredientFragment;
     const prep = tokens.prepFragments.join(", ");
     if (prep) parsed.prep = prep;
-    parsed.comments = tokens.comments;
+    const { alternativeQuantity, remainingComments } = extractAlternativeQuantity(tokens.comments);
+    parsed.comments = remainingComments;
+    if (alternativeQuantity) parsed.alternativeQuantity = alternativeQuantity;
 
     const hasIngredient = Boolean(parsed.ingredient);
     const hasLexiconMatch = hasIngredient ? lexicon.hasMatch(parsed.ingredient ?? "") : false;
@@ -133,6 +166,7 @@ export function parseIngredientLine(raw: string, lexicon: IngredientLexicon): Pa
             strategy: "alternatives",
         };
         if (best.quantity) result.quantity = best.quantity;
+        if (best.alternativeQuantity) result.alternativeQuantity = best.alternativeQuantity;
         if (best.unit) result.unit = best.unit;
         if (best.ingredient) result.ingredient = best.ingredient;
         if (best.prep) result.prep = best.prep;

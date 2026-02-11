@@ -2,7 +2,7 @@ import { writeFileSync } from "node:fs";
 import { gatherHighConfidenceIngredients, ingredientNames } from "./gatherHighConfidenceIngredients";
 import type { ParsedIngredient } from "./types";
 
-export const showIngredientsList = (lines: ParsedIngredient[], recipes: number[][], out?: string) => {
+export const calculateIngredientsList = (lines: ParsedIngredient[], recipes: number[][]) => {
     const map = new Map<string, { raw: string; count: number; recipes: Set<number> }>();
     const rej: string[] = [];
     const rejectedRecipes = new Set<number>();
@@ -16,7 +16,7 @@ export const showIngredientsList = (lines: ParsedIngredient[], recipes: number[]
     lines.forEach((line, i) => {
         const names = gatherHighConfidenceIngredients(line);
         if (names.length === 0) {
-            rej.push(ingredientNames(line).join(" : ") + "  " + JSON.stringify(line));
+            rej.push(ingredientNames(line).join(" : ").padEnd(50, " ") + "  " + JSON.stringify(line));
             recipes[i]?.forEach((id) => rejectedRecipes.add(id));
         }
         names.forEach((name) => {
@@ -37,6 +37,12 @@ export const showIngredientsList = (lines: ParsedIngredient[], recipes: number[]
         .toArray()
         .sort((a, b) => b[1].count - a[1].count);
     const summary = sorted.map((line) => `${line[1].count.toString().padEnd(5)} ${line[0].padEnd(20, " ")}\t\t${line[1].raw}`).join("\n");
+
+    return { summary, recipeIngredientNames, sorted, rej, rejectedRecipes };
+};
+
+export const showIngredientsList = (lines: ParsedIngredient[], recipes: number[][], out?: string) => {
+    const { summary, recipeIngredientNames, sorted, rej, rejectedRecipes } = calculateIngredientsList(lines, recipes);
 
     const first = [10, 100, 1000, 10000];
     const covered = new Set<number>();

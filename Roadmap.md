@@ -3,3 +3,9 @@ Can we just get away with using the king arthur list? https://www.kingarthurbaki
 A: yeah that's plenty. We could also have some fun with the fooddata, but not immediately.
 
 Really, the ingredient parsing is more important.
+
+Next step:
+
+output ingredients by # recipes it shows up in
+also, if a multi-word ingredient is a prefix of another, then use it (hmmmm maybe not, like "sheep milk" vs "sheep milk feta cheese" is definitely different)
+if they differ by a `-ed` or `-s`, they are the same

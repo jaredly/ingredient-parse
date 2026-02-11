@@ -22,6 +22,9 @@ export interface IngredientTokens {
 
 const TRAILING_PREP_KEYWORDS = ["to taste", "divided"];
 const UNIT_PREFIX_WORDS = new Set(["small", "little", "medium", "large", "thick", "generous", "heaping", "level", "heaped", "scant", "wide", "thin"]);
+const FRACTION_UNIT_WORDS: Record<string, number> = {
+    quarter: 1 / 4,
+};
 const PREP_PHRASE_HINTS = [
     /^for\b/i,
     /^to\b/i,
@@ -207,7 +210,26 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
 
     let unit: string | undefined;
     const tailParts = tail.split(" ").filter(Boolean);
-    if (tailParts.length > 0 && tailParts[0]) {
+    if (quantity && tailParts.length > 0) {
+        const fractionWord = tailParts[0]?.toLowerCase() ?? "";
+        const scale = FRACTION_UNIT_WORDS[fractionWord];
+        if (scale !== undefined) {
+            const nextUnit = tailParts[1] ? canonicalizeUnit(tailParts[1]) : undefined;
+            if (nextUnit) {
+                if (quantity.value !== undefined) quantity.value *= scale;
+                if (quantity.min !== undefined) quantity.min *= scale;
+                if (quantity.max !== undefined) quantity.max *= scale;
+                quantity.raw = `${quantity.raw} ${tailParts[0]}`;
+                unit = nextUnit;
+                tail = tailParts.slice(2).join(" ");
+            } else if (fractionWord === "quarter") {
+                unit = "quarter";
+                tail = tailParts.slice(1).join(" ");
+            }
+        }
+    }
+
+    if (!unit && tailParts.length > 0 && tailParts[0]) {
         const maybeUnit = canonicalizeUnit(tailParts[0]);
         if (maybeUnit) {
             unit = maybeUnit;

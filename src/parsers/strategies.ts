@@ -138,6 +138,19 @@ export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon): Pa
 
     if (tokens.quantity) parsed.quantity = tokens.quantity;
     if (tokens.unit) parsed.unit = tokens.unit;
+    if (parsed.unit === "dozen" && parsed.quantity) {
+        if (parsed.quantity.value !== undefined) {
+            parsed.quantity.value = parsed.quantity.value * 12;
+        }
+        if (parsed.quantity.min !== undefined) {
+            parsed.quantity.min = parsed.quantity.min * 12;
+        }
+        if (parsed.quantity.max !== undefined) {
+            parsed.quantity.max = parsed.quantity.max * 12;
+        }
+        parsed.quantity.raw = `${parsed.quantity.raw} dozen`;
+        delete parsed.unit;
+    }
     if (tokens.ingredientFragment) parsed.ingredient = tokens.ingredientFragment;
     const prep = tokens.prepFragments.join(", ");
     if (prep) parsed.prep = prep;

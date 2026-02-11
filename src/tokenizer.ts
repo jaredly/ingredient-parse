@@ -16,21 +16,7 @@ export interface IngredientTokens {
     comments: string[];
 }
 
-const PREP_KEYWORDS = [
-    "to taste",
-    "divided",
-    "optional",
-    "peeled",
-    "seeded",
-    "chopped",
-    "sliced",
-    "diced",
-    "thawed",
-    "melted",
-    "crushed",
-    "rinsed",
-    "halved",
-];
+const TRAILING_PREP_KEYWORDS = ["to taste", "divided"];
 
 function splitPrepAndIngredient(fragment: string): {
     ingredientFragment: string;
@@ -62,7 +48,7 @@ function splitPrepAndIngredient(fragment: string): {
         .filter(Boolean);
     prepFragments.push(...commaTail);
 
-    for (const key of PREP_KEYWORDS) {
+    for (const key of TRAILING_PREP_KEYWORDS) {
         const idx = ingredientFragment.toLowerCase().indexOf(` ${key}`);
         if (idx > 0) {
             prepFragments.push(ingredientFragment.slice(idx + 1).trim());
@@ -119,6 +105,7 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
             }
         }
     }
+    ingredientFragment = ingredientFragment.replace(/^of\s+/i, "").trim();
 
     const result: IngredientTokens = {
         raw,

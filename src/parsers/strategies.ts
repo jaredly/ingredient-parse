@@ -15,10 +15,34 @@ function deriveConfidence(score: number): ParsedIngredient["confidence"] {
 }
 
 function splitAlternatives(raw: string): string[] {
-    const parts = raw
-        .split(/\s+or\s+/i)
-        .map((s) => s.trim())
-        .filter(Boolean);
+    const parts: string[] = [];
+    let start = 0;
+    let depth = 0;
+    for (let i = 0; i < raw.length; i += 1) {
+        const ch = raw[i];
+        if (ch === "(") {
+            depth += 1;
+            continue;
+        }
+        if (ch === ")") {
+            depth = Math.max(0, depth - 1);
+            continue;
+        }
+        if (depth !== 0) continue;
+
+        const ahead = raw.slice(i, i + 4).toLowerCase();
+        const prev = i > 0 ? (raw[i - 1] ?? " ") : " ";
+        const next = i + 2 < raw.length ? (raw[i + 2] ?? " ") : " ";
+        if (ahead === " or " && /\s/.test(prev) && /\s/.test(next)) {
+            const part = raw.slice(start, i).trim();
+            if (part) parts.push(part);
+            start = i + 4;
+            i += 3;
+        }
+    }
+
+    const tail = raw.slice(start).trim();
+    if (tail) parts.push(tail);
     if (parts.length <= 1) return [raw.trim()];
     return parts;
 }

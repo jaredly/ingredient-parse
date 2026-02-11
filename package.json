@@ -1,0 +1,22 @@
+{
+    "name": "ingredient-parse",
+    "version": "1.0.0",
+    "description": "Ingredient line parser with tokenizer and multi-strategy confidence scoring",
+    "type": "module",
+    "scripts": {
+        "parse:line": "bun run src/cli.ts --line",
+        "parse:file": "bun run src/cli.ts --file",
+        "typecheck": "tsc --noEmit",
+        "test": "rstest --globals"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "typescript": "^5.9.3"
+    },
+    "devDependencies": {
+        "@rstest/core": "^0.8.4",
+        "@types/node": "^25.2.3"
+    }
+}

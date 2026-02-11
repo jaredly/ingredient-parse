@@ -1,4 +1,5 @@
 export type Confidence = "high" | "medium" | "low";
+export type ConfidenceMode = "legacy" | "rule";
 
 export interface MeasuredQuantity {
     raw: string;

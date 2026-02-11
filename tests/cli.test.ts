@@ -30,7 +30,7 @@ test("food_your_way fixture", async () => {
 
 const parser = createIngredientParser();
 test("parseline", () => {
-    expect(parseWithLeadAmount("7 ripe mangoes, cored and chopped", lexicon)).toMatchInlineSnapshot(`
+    expect(parseWithLeadAmount("7 ripe mangoes, cored and chopped", lexicon, "legacy")).toMatchInlineSnapshot(`
       {
         "facts": {
           "hasIngredient": true,

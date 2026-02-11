@@ -17,6 +17,23 @@ test("keeps adjective chain when comma precedes conjunction", () => {
     expect(parsed.prep).toBeUndefined();
 });
 
+test("keeps adjective chain when comma precedes conjunction", () => {
+    const parser = createIngredientParser();
+    const parsed = parser.parseLine("8 cups peeled, cored, and chopped pears");
+
+    expect(parsed.ingredient).toBe("peeled, cored, and chopped pears");
+    expect(parsed.prep).toBeUndefined();
+});
+
+test("keeps adjective chain when comma precedes conjunction", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("8 cups peeled, cored, and chopped pears");
+
+    expect(parsed.ingredient).toBe("peeled, cored, and chopped pears");
+    expect(parsed.prep).toBeUndefined();
+    expect(parsed.strategy).toBe("lead-amount");
+});
+
 test("treats drained comma tail as prep", () => {
     const parser = createIngredientParser();
     const parsed = parser.parseLine("1 (20 ounce) can crushed pineapple, drained");
@@ -47,4 +64,27 @@ test("keeps comma-separated ripeness adjectives with ingredient", () => {
 
     expect(parsed.ingredient).toBe("firm, ripe mango");
     expect(parsed.prep).toBeUndefined();
+});
+
+test("keeps comma-separated ripeness adjectives with ingredient - rule", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("1 firm, ripe mango");
+
+    expect(parsed.ingredient).toBe("firm, ripe mango");
+    expect(parsed.prep).toBeUndefined();
+});
+
+test("rule confidence mode applies requested quantity/lexicon logic", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+
+    expect(parser.parseLine("apples").confidence).toBe("high");
+    expect(parser.parseLine("blorb").confidence).toBe("low");
+    expect(parser.parseLine("2 apples").confidence).toBe("high");
+    expect(parser.parseLine("3 blorb").confidence).toBe("medium");
+    expect(parser.parseLine("1").confidence).toBe("low");
+});
+
+test("parser constructor confidenceMode overrides env mode", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    expect(parser.parseLine("3 blorb").confidence).toBe("medium");
 });

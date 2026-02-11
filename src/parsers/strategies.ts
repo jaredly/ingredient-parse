@@ -1,7 +1,7 @@
 import type { IngredientLexicon } from "../lexicon";
 import { parseLeadingQuantity } from "../normalize";
 import { parseAlternativeQuantity, tokenizeIngredientLine } from "../tokenizer";
-import type { AlternativeQuantity, ParseCandidate, ParsedIngredient } from "../types";
+import type { AlternativeQuantity, ConfidenceMode, ParseCandidate, ParsedIngredient } from "../types";
 
 const CONFIDENCE_RANK: Record<ParsedIngredient["confidence"], number> = {
     high: 3,
@@ -102,6 +102,7 @@ type Facts = {
     ingredientPrepHintCount: number;
     ingredientWordCount: number;
 };
+
 function scoreFromFacts(params: Facts): number {
     let score = 10;
     if (params.hasQuantity) score += 30;
@@ -116,6 +117,34 @@ function scoreFromFacts(params: Facts): number {
         score += 10;
     }
     return Math.max(0, Math.min(100, score));
+}
+
+function scoreFromRuleFacts(params: Facts): { confidence: ParsedIngredient["confidence"]; score: number } {
+    if (!params.hasIngredient) return { confidence: "low", score: 10 };
+
+    if (!params.hasQuantity && !params.hasUnit) {
+        if (params.hasLexiconMatch) return { confidence: "high", score: 90 };
+        return { confidence: "low", score: 20 };
+    }
+
+    if (params.hasQuantity) {
+        if (params.hasLexiconMatch) return { confidence: "high", score: 90 };
+        return { confidence: "medium", score: 60 };
+    }
+
+    if (params.hasLexiconMatch) return { confidence: "medium", score: 55 };
+    return { confidence: "low", score: 25 };
+}
+
+function confidenceAndScoreFromFacts(params: Facts, mode: ConfidenceMode): { confidence: ParsedIngredient["confidence"]; score: number } {
+    if (mode === "rule") {
+        return scoreFromRuleFacts(params);
+    }
+    const score = scoreFromFacts(params);
+    return {
+        score,
+        confidence: deriveConfidence(score),
+    };
 }
 
 function isCountLikeUnit(unit: string | undefined): boolean {
@@ -140,7 +169,7 @@ function extractAlternativeQuantity(comments: string[]): { alternativeQuantity?:
     };
 }
 
-export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon): ParseCandidate & { facts: Facts } {
+export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon, mode: ConfidenceMode): ParseCandidate & { facts: Facts } {
     const tokens = tokenizeIngredientLine(raw);
     const parsed = baseParsed(raw, "lead-amount");
 
@@ -198,13 +227,13 @@ export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon): Pa
         ingredientPrepHintCount: tokens.ingredientPrepHints.length,
         ingredientWordCount: (parsed.ingredient ?? "").split(/\s+/).filter(Boolean).length,
     };
-    const score = scoreFromFacts(facts);
-    parsed.confidence = deriveConfidence(score);
+    const scored = confidenceAndScoreFromFacts(facts, mode);
+    parsed.confidence = scored.confidence;
 
-    return { parsed, score, facts };
+    return { parsed, score: scored.score, facts };
 }
 
-export function parseWithoutLeadAmount(raw: string, lexicon: IngredientLexicon): ParseCandidate {
+export function parseWithoutLeadAmount(raw: string, lexicon: IngredientLexicon, mode: ConfidenceMode): ParseCandidate {
     const parsed = baseParsed(raw, "free-text");
     const parts = raw.split(",");
     const ingredient = parts[0]?.trim();
@@ -214,7 +243,7 @@ export function parseWithoutLeadAmount(raw: string, lexicon: IngredientLexicon):
 
     const hasIngredient = Boolean(parsed.ingredient);
     const hasLexiconMatch = hasIngredient ? lexicon.hasMatch(parsed.ingredient ?? "") : false;
-    const score = scoreFromFacts({
+    const facts: Facts = {
         hasQuantity: false,
         hasUnit: false,
         hasIngredient,
@@ -222,15 +251,16 @@ export function parseWithoutLeadAmount(raw: string, lexicon: IngredientLexicon):
         prepCount: parsed.prep ? 1 : 0,
         ingredientPrepHintCount: 0,
         ingredientWordCount: (parsed.ingredient ?? "").split(/\s+/).filter(Boolean).length,
-    });
-    parsed.confidence = deriveConfidence(score);
-    return { parsed, score };
+    };
+    const scored = confidenceAndScoreFromFacts(facts, mode);
+    parsed.confidence = scored.confidence;
+    return { parsed, score: scored.score };
 }
 
-export function parseIngredientLine(raw: string, lexicon: IngredientLexicon): ParsedIngredient {
+export function parseIngredientLine(raw: string, lexicon: IngredientLexicon, mode?: ConfidenceMode): ParsedIngredient {
     const alternatives = splitAlternatives(raw);
     if (alternatives.length > 1) {
-        const children = alternatives.map((option) => parseIngredientLine(option, lexicon));
+        const children = alternatives.map((option) => parseIngredientLine(option, lexicon, mode));
         const best = children.slice().sort((a, b) => CONFIDENCE_RANK[b.confidence] - CONFIDENCE_RANK[a.confidence])[0];
         if (!best) return baseParsed(raw, "alternatives");
 
@@ -250,7 +280,11 @@ export function parseIngredientLine(raw: string, lexicon: IngredientLexicon): Pa
         return result;
     }
 
-    const candidates: ParseCandidate[] = [parseWithLeadAmount(raw, lexicon), parseWithoutLeadAmount(raw, lexicon)];
+    const allCandidates: ParseCandidate[] = [parseWithLeadAmount(raw, lexicon, mode), parseWithoutLeadAmount(raw, lexicon, mode)];
+    const freeTextCandidate = allCandidates.find((candidate) => candidate.parsed.strategy === "free-text");
+    const structuredCandidates = allCandidates.filter((candidate) => candidate.parsed.strategy !== "free-text");
+    const candidates =
+        freeTextCandidate && structuredCandidates.some((candidate) => candidate.parsed.confidence !== "low") ? structuredCandidates : allCandidates;
 
     candidates.sort((a, b) => b.score - a.score);
     if (!candidates[0]) return baseParsed(raw, "none");

@@ -1,5 +1,5 @@
 #!/usr/bin/env bun
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import minimist from "minimist";
 import { createIngredientParser } from "./index";
@@ -110,7 +110,7 @@ const textView = (row: ParsedIngredient): string => {
 
 function gatherHighConfidenceIngredients(parsed: ParsedIngredient): string[] {
     const names: string[] = [];
-    if (parsed.confidence === "high" && parsed.ingredient) {
+    if ((parsed.confidence === "high" || parsed.confidence === "medium") && parsed.ingredient) {
         const cleaned = cleanIngredientName(parsed.ingredient);
         if (cleaned) names.push(cleaned);
     }
@@ -123,7 +123,7 @@ function gatherHighConfidenceIngredients(parsed: ParsedIngredient): string[] {
 }
 
 const argv = minimist(process.argv.slice(2), {
-    string: ["line", "file"],
+    string: ["line", "file", "out"],
     boolean: ["markdown", "text", "ingredient-list"],
     alias: {
         l: "line",
@@ -140,64 +140,111 @@ if (!argv.line && !argv.file) {
     process.exit(1);
 }
 
-const showIngredientsList = (lines: ParsedIngredient[]) => {
-    const map = new Map<string, { raw: string; count: number }>();
-    lines.forEach((line) => {
-        gatherHighConfidenceIngredients(line).forEach((name) => {
-            if (map.has(name)) map.get(name)!.count++;
-            else map.set(name, { raw: line.raw, count: 1 });
+const showIngredientsList = (lines: ParsedIngredient[], recipes: number[][]) => {
+    const map = new Map<string, { raw: string; count: number; recipes: Set<number> }>();
+    const rej: string[] = [];
+    const rejectedRecipes = new Set<number>();
+    const recipeIngredientNames = new Map<number, Set<string>>();
+
+    /*
+    ok, we want:
+    - to know how many recipes have rejected lines
+
+    */
+
+    lines.forEach((line, i) => {
+        const names = gatherHighConfidenceIngredients(line);
+        if (names.length === 0) {
+            rej.push(JSON.stringify(line));
+            recipes[i]?.forEach((id) => rejectedRecipes.add(id));
+        }
+        names.forEach((name) => {
+            if (map.has(name)) {
+                const current = map.get(name)!;
+                recipes[i]?.forEach((id) => current.recipes.add(id));
+                current.count++;
+            } else map.set(name, { raw: line.raw, count: 1, recipes: new Set(recipes[i]) });
+            recipes[i]?.forEach((id) => {
+                if (!recipeIngredientNames.has(id)) recipeIngredientNames.set(id, new Set());
+                recipeIngredientNames.get(id)!.add(name);
+            });
         });
     });
-    return map
+
+    const sorted = map
         .entries()
         .toArray()
-        .sort((a, b) => b[1].count - a[1].count)
-        .map((line) => `${line[1].count.toString().padEnd(5)} ${line[0]}\t\t${line[1].raw}`)
-        .join("\n");
-};
+        .sort((a, b) => b[1].count - a[1].count);
+    const summary = sorted.map((line) => `${line[1].count.toString().padEnd(5)} ${line[0]}\t\t${line[1].raw}`).join("\n");
 
-const lineValue = typeof argv.line === "string" ? argv.line : Array.isArray(argv.line) ? argv.line[0] : undefined;
-if (lineValue) {
-    const parsed = parser.parseLine(lineValue);
-    if (ingredientListMode) {
-        // const names = [...new Set(gatherHighConfidenceIngredients(parsed))].sort((a, b) => a.localeCompare(b));
-        // console.log(names.join("\n"));
-        console.log(showIngredientsList([parsed]));
-    } else if (textMode) {
-        console.log(textView(parsed));
-    } else if (markdownMode) {
-        console.log(renderMarkdownTable([parsed]));
-    } else {
-        console.log(JSON.stringify(parsed, null, 2));
-    }
-    process.exit(0);
-}
-
-const fileValue = typeof argv.file === "string" ? argv.file : Array.isArray(argv.file) ? argv.file[0] : undefined;
-if (fileValue) {
-    const filePath = resolve(process.cwd(), fileValue);
-    const lines = readFileSync(filePath, "utf8")
-        .split(/\r?\n/)
-        .map((line) => line.trim())
-        .filter(Boolean);
-
-    const parsedLines = lines.map((line) => parser.parseLine(line));
-    if (ingredientListMode) {
-        // const all = parsedLines.flatMap(gatherHighConfidenceIngredients);
-        // const names = [...new Set(all)].sort((a, b) => a.localeCompare(b));
-        // console.log(names.join("\n"));
-        console.log(showIngredientsList(parsedLines));
-    } else if (textMode) {
-        console.log(parsedLines.map(textView).join("\n\n"));
-    } else if (markdownMode) {
-        console.log(renderMarkdownTable(parsedLines));
-    } else {
-        for (const parsed of parsedLines) {
-            console.log(JSON.stringify(parsed));
+    const first = [10, 100, 1000, 10000];
+    const covered = new Set<number>();
+    for (let i = 0; i < sorted.length; i++) {
+        sorted[i]![1].recipes.forEach((id) => {
+            recipeIngredientNames.get(id)!.delete(sorted[i]![0]);
+            if (!recipeIngredientNames.get(id)!.size) {
+                covered.add(id);
+            }
+        });
+        if (first.includes(i)) {
+            console.log(`First ${i} ingredients cover ${covered.size} recipes`);
         }
     }
-    process.exit(0);
-}
 
-usage();
-process.exit(1);
+    if (typeof argv.out === "string") {
+        writeFileSync(argv.out, summary);
+        writeFileSync(argv.out + ".rej", rej.join("\n"));
+        console.log(`Rejected Recipes: `, rejectedRecipes.size);
+    }
+};
+
+const getInput = () => {
+    const lineValue = typeof argv.line === "string" ? argv.line : Array.isArray(argv.line) ? argv.line[0] : undefined;
+    if (lineValue) {
+        return { ingredients: [parser.parseLine(lineValue)], recipes: [] };
+    }
+    const fileValue = typeof argv.file === "string" ? argv.file : Array.isArray(argv.file) ? argv.file[0] : undefined;
+    if (fileValue) {
+        const filePath = resolve(process.cwd(), fileValue);
+        const lines = readFileSync(filePath, "utf8")
+            .split(/\r?\n/)
+            .map((line) => line.trim())
+            .filter(Boolean);
+
+        if (lines[0] === "with-ids") {
+            const idsForLines: number[][] = [];
+            return {
+                ingredients: lines.slice(1).map((line) => {
+                    const [ingredient, recipeIds] = line.split(" ::: ");
+                    idsForLines.push(recipeIds!.split(" ").map((n) => Number(n)));
+                    return parser.parseLine(ingredient!);
+                }),
+                recipes: idsForLines,
+            };
+        } else {
+            return { ingredients: lines.map((line) => parser.parseLine(line)), recipes: [] };
+        }
+    }
+    usage();
+    process.exit(1);
+};
+
+const simpleOut = (v: string) => {
+    if (typeof argv.out === "string") {
+        writeFileSync(argv.out, v);
+    } else {
+        console.log(v);
+    }
+};
+
+const { ingredients: parsedLines, recipes } = getInput();
+if (ingredientListMode) {
+    showIngredientsList(parsedLines, recipes);
+} else if (textMode) {
+    simpleOut(parsedLines.map(textView).join("\n\n"));
+} else if (markdownMode) {
+    simpleOut(renderMarkdownTable(parsedLines));
+} else {
+    simpleOut(parsedLines.map((parsed) => JSON.stringify(parsed)).join("\n"));
+}
+process.exit(0);

@@ -1,20 +1,10 @@
 import { readFileSync } from "node:fs";
-import { resolve } from "node:path";
+import { join } from "node:path";
 import { normalizeForLookup } from "./normalize";
 
 export interface IngredientLexicon {
     terms: Set<string>;
     hasMatch(fragment: string): boolean;
-}
-
-function parseCsvFirstColumn(content: string): string[] {
-    const lines = content.split(/\r?\n/).filter(Boolean);
-    const values: string[] = [];
-    for (const line of lines) {
-        const value = line.split(",")[0]?.replace(/^"|"$/g, "").trim();
-        if (value) values.push(value);
-    }
-    return values;
 }
 
 function normalizeTerm(term: string): string {
@@ -25,10 +15,8 @@ function normalizeTerm(term: string): string {
 }
 
 export function loadLexicon(repoRoot: string): IngredientLexicon {
-    // const csvPath = resolve(repoRoot, "IngredientList.csv");
-    const txtPath = resolve(repoRoot, "ing.txt");
+    const txtPath = join(import.meta.dirname, "ingredients.txt");
 
-    // const csvValues = parseCsvFirstColumn(readFileSync(csvPath, "utf8"));
     const txtValues = readFileSync(txtPath, "utf8").split(/\r?\n/).filter(Boolean);
 
     const terms = new Set<string>();

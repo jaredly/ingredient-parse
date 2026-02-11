@@ -93,14 +93,16 @@ function baseParsed(raw: string, strategy: string): ParsedIngredient {
     };
 }
 
-function scoreFromFacts(params: {
+type Facts = {
     hasQuantity: boolean;
     hasUnit: boolean;
     hasIngredient: boolean;
     hasLexiconMatch: boolean;
     prepCount: number;
+    ingredientPrepHintCount: number;
     ingredientWordCount: number;
-}): number {
+};
+function scoreFromFacts(params: Facts): number {
     let score = 10;
     if (params.hasQuantity) score += 30;
     if (params.hasUnit) score += 20;
@@ -108,6 +110,7 @@ function scoreFromFacts(params: {
     if (params.hasLexiconMatch) score += 25;
     else score -= 15;
     if (params.prepCount > 0) score += 5;
+    if (params.ingredientPrepHintCount > 0) score += 8;
     // Count-based ingredients like "2 apples" are often valid without explicit units.
     if (params.hasQuantity && !params.hasUnit && params.hasIngredient && params.prepCount === 0 && params.ingredientWordCount <= 3) {
         score += 10;
@@ -137,7 +140,7 @@ function extractAlternativeQuantity(comments: string[]): { alternativeQuantity?:
     };
 }
 
-export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon): ParseCandidate {
+export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon): ParseCandidate & { facts: Facts } {
     const tokens = tokenizeIngredientLine(raw);
     const parsed = baseParsed(raw, "lead-amount");
 
@@ -186,17 +189,19 @@ export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon): Pa
 
     const hasIngredient = Boolean(parsed.ingredient);
     const hasLexiconMatch = hasIngredient ? lexicon.hasMatch(parsed.ingredient ?? "") : false;
-    const score = scoreFromFacts({
+    const facts = {
         hasQuantity: Boolean(parsed.quantity),
         hasUnit: Boolean(parsed.unit),
         hasIngredient,
         hasLexiconMatch,
         prepCount: tokens.prepFragments.length,
+        ingredientPrepHintCount: tokens.ingredientPrepHints.length,
         ingredientWordCount: (parsed.ingredient ?? "").split(/\s+/).filter(Boolean).length,
-    });
+    };
+    const score = scoreFromFacts(facts);
     parsed.confidence = deriveConfidence(score);
 
-    return { parsed, score };
+    return { parsed, score, facts };
 }
 
 export function parseWithoutLeadAmount(raw: string, lexicon: IngredientLexicon): ParseCandidate {
@@ -215,6 +220,7 @@ export function parseWithoutLeadAmount(raw: string, lexicon: IngredientLexicon):
         hasIngredient,
         hasLexiconMatch,
         prepCount: parsed.prep ? 1 : 0,
+        ingredientPrepHintCount: 0,
         ingredientWordCount: (parsed.ingredient ?? "").split(/\s+/).filter(Boolean).length,
     });
     parsed.confidence = deriveConfidence(score);

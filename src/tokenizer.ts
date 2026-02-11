@@ -16,6 +16,7 @@ export interface IngredientTokens {
     alternativeQuantity?: AlternativeQuantity;
     commentQuantities?: AlternativeQuantity[];
     ingredientFragment: string;
+    ingredientPrepHints: string[];
     prepFragments: string[];
     comments: string[];
 }
@@ -111,13 +112,28 @@ function startsWithMergeableAdjective(fragment: string): boolean {
     return false;
 }
 
+function leadingMergeableAdjective(fragment: string): string | undefined {
+    const words = fragment
+        .trim()
+        .split(/\s+/)
+        .map((w) => w.toLowerCase());
+    const first = words[0];
+    const second = words[1];
+    if (!first) return undefined;
+    if (MERGEABLE_LEADING_ADJECTIVES.has(first)) return first;
+    if ((first === "and" || first === "or") && second && MERGEABLE_LEADING_ADJECTIVES.has(second)) return second;
+    return undefined;
+}
+
 function splitPrepAndIngredient(fragment: string): {
     ingredientFragment: string;
+    ingredientPrepHints: string[];
     prepFragments: string[];
     comments: string[];
 } {
     const comments: string[] = [];
     const prepFragments: string[] = [];
+    const ingredientPrepHints: string[] = [];
 
     let text = fragment.trim();
     text = text.replace(/\(([^)]+)\)|\[([^\]]+)\]/g, (_, parenInner: string | undefined, squareInner: string | undefined) => {
@@ -154,6 +170,8 @@ function splitPrepAndIngredient(fragment: string): {
                 const candidate = commaTail[cursor];
                 if (!candidate) break;
                 if (!startsWithMergeableAdjective(candidate)) break;
+                const hint = leadingMergeableAdjective(candidate);
+                if (hint && !ingredientPrepHints.includes(hint)) ingredientPrepHints.push(hint);
                 ingredientFragment = `${ingredientFragment}, ${candidate}`.trim();
                 cursor += 1;
             }
@@ -172,6 +190,7 @@ function splitPrepAndIngredient(fragment: string): {
 
     return {
         ingredientFragment,
+        ingredientPrepHints,
         prepFragments,
         comments,
     };
@@ -372,7 +391,6 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
         }
     }
     ingredientFragment = ingredientFragment.replace(/^of\s+/i, "").trim();
-
     const commentQuantities: AlternativeQuantity[] = [];
     const remainingComments: string[] = [];
     for (const comment of prepSplit.comments) {
@@ -388,6 +406,7 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
         raw,
         normalized: normalizeForLookup(normalized),
         ingredientFragment,
+        ingredientPrepHints: prepSplit.ingredientPrepHints,
         prepFragments: prepSplit.prepFragments,
         comments: [...preComments, ...remainingComments],
     };

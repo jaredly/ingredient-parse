@@ -2,8 +2,11 @@ import { describe, expect, test } from "@rstest/core";
 import fs from "fs";
 import { textView } from "../src/textView";
 import { join } from "path";
-import { createIngredientParser } from "../src";
+import { createIngredientParser, lexicon } from "../src";
 import { calculateIngredientsList } from "../src/showIngredientsList";
+import { parseWithLeadAmount } from "../src/parsers/strategies";
+import { phraseVariants } from "../src/lexicon";
+import { cleanIngredientName } from "../src/ingredientNameCleanup";
 
 test("food_your_way fixture", async () => {
     const parser = createIngredientParser();
@@ -23,4 +26,35 @@ test("food_your_way fixture", async () => {
     const ing = calculateIngredientsList(parsed, recipes);
     await expect(ing.summary).toMatchFileSnapshot("food_your_way_ingredients.snap");
     await expect(ing.rej.join("\n")).toMatchFileSnapshot("food_your_way_rejected.snap");
+});
+
+const parser = createIngredientParser();
+test("parseline", () => {
+    expect(parseWithLeadAmount("7 ripe mangoes, cored and chopped", lexicon)).toMatchInlineSnapshot(`
+      {
+        "facts": {
+          "hasIngredient": true,
+          "hasLexiconMatch": false,
+          "hasQuantity": true,
+          "hasUnit": false,
+          "ingredientPrepHintCount": 1,
+          "ingredientWordCount": 5,
+          "prepCount": 0,
+        },
+        "parsed": {
+          "alternatives": [],
+          "comments": [],
+          "confidence": "medium",
+          "ingredient": "ripe mangoes, cored and chopped",
+          "quantity": {
+            "approximate": false,
+            "raw": "7",
+            "value": 7,
+          },
+          "raw": "7 ripe mangoes, cored and chopped",
+          "strategy": "lead-amount",
+        },
+        "score": 53,
+      }
+    `);
 });

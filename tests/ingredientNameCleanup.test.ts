@@ -28,4 +28,8 @@ describe("cleanIngredientName", () => {
     test("pre/post", () => {
         expect(cleanIngredientName("very thinly sliced assorted summer squash")).toBe("summer squash");
     });
+
+    test("mango", () => {
+        expect(cleanIngredientName("ripe mangoes, cored and chopped")).toBe("mangoes");
+    });
 });

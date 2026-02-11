@@ -8,14 +8,14 @@ export interface IngredientLexicon {
     hasMatch(fragment: string): boolean;
 }
 
-function singularizeWord(word: string): string {
+export function singularizeWord(word: string): string {
     if (word.endsWith("ies") && word.length > 3) return `${word.slice(0, -3)}y`;
     if (/(oes|ses|xes|zes|ches|shes)$/.test(word) && word.length > 4) return word.slice(0, -2);
     if (word.endsWith("s") && word.length > 2) return word.slice(0, -1);
     return word;
 }
 
-function phraseVariants(phrase: string): string[] {
+export function phraseVariants(phrase: string): string[] {
     const variants = new Set<string>([phrase]);
     const words = phrase.split(" ").filter(Boolean);
     if (words.length === 0) return [...variants];
@@ -37,7 +37,7 @@ function phraseVariants(phrase: string): string[] {
     return [...variants];
 }
 
-function normalizeTerm(term: string): string {
+export function normalizeTerm(term: string): string {
     return normalizeForLookup(term)
         .replace(/\b(whole|fresh|dried|ground|large|small|medium|lean|skinless|boneless)\b/g, "")
         .replace(/\s+/g, " ")

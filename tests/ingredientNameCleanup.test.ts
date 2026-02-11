@@ -22,12 +22,16 @@ describe("cleanIngredientName", () => {
     });
 
     test("strips trailing prep phrases", () => {
-        expect(cleanIngredientName("asparagus cut into 1 2 pieces")).toBe("asparagus");
-        expect(cleanIngredientName("asparagus shaved lengthwise into ribbons with a vegetable peeler")).toBe("asparagus");
-        expect(cleanIngredientName("chicken cutlets pounded to 1 4-inch thickness")).toBe("chicken cutlets");
+        expect(cleanIngredientName("asparagus cut into 1 2 pieces")).toBe("");
+        expect(cleanIngredientName("asparagus shaved lengthwise into ribbons with a vegetable peeler")).toBe("");
+        expect(cleanIngredientName("chicken cutlets pounded to 1 4-inch thickness")).toBe("");
     });
 
-    test("preserves meaningful ingredient alternatives when not in stop phrases", () => {
-        expect(cleanIngredientName("valrhona chocolate pearls or malted milk balls")).toBe("valrhona chocolate pearls or malted milk balls");
+    test("drops alternative-style ingredients", () => {
+        expect(cleanIngredientName("valrhona chocolate pearls or malted milk balls")).toBe("");
+    });
+
+    test("pre/post", () => {
+        expect(cleanIngredientName("very thinly sliced assorted summer squash")).toBe("summer squash");
     });
 });

@@ -21,7 +21,7 @@ export interface IngredientTokens {
 }
 
 const TRAILING_PREP_KEYWORDS = ["to taste", "divided"];
-const UNIT_PREFIX_WORDS = new Set(["small", "medium", "large", "generous", "heaping", "scant"]);
+const UNIT_PREFIX_WORDS = new Set(["small", "little", "medium", "large", "thick", "generous", "heaping", "level", "heaped", "scant", "wide", "thin"]);
 const PREP_PHRASE_HINTS = [
     /^for\b/i,
     /^to\b/i,

@@ -29,8 +29,9 @@ function splitPrepAndIngredient(fragment: string): {
     const prepFragments: string[] = [];
 
     let text = fragment.trim();
-    text = text.replace(/\(([^)]+)\)/g, (_, inner: string) => {
-        comments.push(inner.trim());
+    text = text.replace(/\(([^)]+)\)|\[([^\]]+)\]/g, (_, parenInner: string | undefined, squareInner: string | undefined) => {
+        const inner = (parenInner ?? squareInner ?? "").trim();
+        if (inner) comments.push(inner);
         return "";
     });
 
@@ -111,12 +112,13 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
     }
 
     let alternativeQuantity: AlternativeQuantity | undefined;
-    const leadingParen = tail.match(/^\(([^)]+)\)\s*/);
-    if (leadingParen?.[1]) {
-        const altFromParen = parseAlternativeQuantity(leadingParen[1]);
+    const leadingBracket = tail.match(/^(?:\(([^)]+)\)|\[([^\]]+)\])\s*/);
+    const leadingInner = leadingBracket?.[1] ?? leadingBracket?.[2];
+    if (leadingBracket && leadingInner) {
+        const altFromParen = parseAlternativeQuantity(leadingInner);
         if (altFromParen) {
             alternativeQuantity = altFromParen;
-            tail = tail.slice(leadingParen[0].length).trim();
+            tail = tail.slice(leadingBracket[0].length).trim();
         }
     }
 

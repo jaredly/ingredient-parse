@@ -134,6 +134,18 @@ function parseFractionToken(token: string): number | undefined {
     return undefined;
 }
 
+function parseCompactMixedUnicodeFraction(token: string): number | undefined {
+    const match = token.match(/^(\d+)([¼½¾⅐⅑⅒⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])$/);
+    if (!match) return undefined;
+    const wholeRaw = match[1];
+    const fracGlyph = match[2];
+    if (!wholeRaw || !fracGlyph) return undefined;
+    const whole = Number(wholeRaw);
+    const fraction = UNICODE_FRACTIONS[fracGlyph];
+    if (!Number.isFinite(whole) || fraction === undefined) return undefined;
+    return whole + fraction;
+}
+
 export function parseLeadingQuantity(fragment: string): {
     raw: string;
     value?: number;
@@ -189,6 +201,16 @@ export function parseLeadingQuantity(fragment: string): {
 
     const v0 = parseFractionToken(t0);
     const v1 = parseFractionToken(t1);
+    const compactMixed0 = parseCompactMixedUnicodeFraction(t0);
+
+    if (compactMixed0 !== undefined) {
+        return {
+            raw: t0,
+            value: compactMixed0,
+            approximate,
+            rest: tokens.slice(1).join(" ").trim(),
+        };
+    }
 
     if (v0 !== undefined && Number.isInteger(v0) && v1 !== undefined && v1 < 1) {
         return {

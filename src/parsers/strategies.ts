@@ -111,8 +111,9 @@ function scoreFromFacts(params: {
 }
 
 function isCountLikeUnit(unit: string | undefined): boolean {
-    if (!unit) return true;
-    return ["package", "can", "jar", "bottle", "bag", "ball", "stick", "clove", "bunch", "sprig", "pinch"].includes(unit);
+    if (!unit) return false;
+    const tail = unit.split(" ").slice(-1)[0] ?? unit;
+    return ["package", "can", "jar", "bottle", "bag", "ball", "stick", "clove", "bunch", "sprig", "pinch", "head"].includes(tail);
 }
 
 function extractAlternativeQuantity(comments: string[]): { alternativeQuantity?: AlternativeQuantity; remainingComments: string[] } {

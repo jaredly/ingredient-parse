@@ -100,6 +100,8 @@ export const UNIT_ALIASES: Record<string, string> = {
     bunches: "bunch",
     sprig: "sprig",
     sprigs: "sprig",
+    head: "head",
+    heads: "head",
 };
 
 export function normalizeText(input: string): string {

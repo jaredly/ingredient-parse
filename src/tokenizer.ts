@@ -21,6 +21,19 @@ export interface IngredientTokens {
 }
 
 const TRAILING_PREP_KEYWORDS = ["to taste", "divided"];
+const UNIT_PREFIX_WORDS = new Set(["small", "medium", "large", "generous", "heaping", "scant"]);
+const PREP_PHRASE_HINTS = [
+    /^for\b/i,
+    /^to\b/i,
+    /\bcut\b/i,
+    /\bchopped?\b/i,
+    /\bsliced?\b/i,
+    /\bminced\b/i,
+    /\bgrated\b/i,
+    /\bdivided\b/i,
+    /\brinsed\b/i,
+    /\bpeeled\b/i,
+];
 
 function splitPrepAndIngredient(fragment: string): {
     ingredientFragment: string;
@@ -37,6 +50,13 @@ function splitPrepAndIngredient(fragment: string): {
         return "";
     });
 
+    const semicolonIndex = text.indexOf(";");
+    if (semicolonIndex >= 0) {
+        const after = text.slice(semicolonIndex + 1).trim();
+        if (after) comments.push(after);
+        text = text.slice(0, semicolonIndex).trim();
+    }
+
     const dashParts = text.split(/\s+-\s+/);
     if (dashParts.length > 1) {
         const head = dashParts[0];
@@ -51,7 +71,14 @@ function splitPrepAndIngredient(fragment: string): {
         .slice(1)
         .map((x) => x.trim())
         .filter(Boolean);
-    prepFragments.push(...commaTail);
+    for (const fragmentPart of commaTail) {
+        const isPrepLike = PREP_PHRASE_HINTS.some((re) => re.test(fragmentPart));
+        if (!prepFragments.length && !isPrepLike && ingredientFragment.split(/\s+/).length <= 2) {
+            ingredientFragment = `${ingredientFragment}, ${fragmentPart}`.trim();
+        } else {
+            prepFragments.push(fragmentPart);
+        }
+    }
 
     for (const key of TRAILING_PREP_KEYWORDS) {
         const idx = ingredientFragment.toLowerCase().indexOf(` ${key}`);
@@ -142,6 +169,7 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
 
     let tail = normalized;
     let quantity: IngredientTokens["quantity"] | undefined;
+    const commentQuantitiesFromLead: AlternativeQuantity[] = [];
     if (lead) {
         const nextQuantity: NonNullable<IngredientTokens["quantity"]> = {
             raw: lead.raw,
@@ -195,6 +223,18 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
     }
 
     if (quantity) {
+        const leadingInnerBracket = tail.match(/^(?:\(([^)]+)\)|\[([^\]]+)\])\s*/);
+        const bracketInner = leadingInnerBracket?.[1] ?? leadingInnerBracket?.[2];
+        if (leadingInnerBracket && bracketInner) {
+            tail = tail.slice(leadingInnerBracket[0].length).trim();
+            // Preserve for downstream assignment (unitQuantity vs alternativeQuantity).
+            const parsed = parseAlternativeQuantity(bracketInner);
+            if (parsed) {
+                if (!alternativeQuantity) alternativeQuantity = parsed;
+                else commentQuantitiesFromLead.push(parsed);
+            }
+        }
+
         const plus = extractLeadingPlusQuantities(tail);
         if (plus.plusQuantities.length > 0) {
             quantity.plusQuantities = plus.plusQuantities;
@@ -218,9 +258,18 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
         if (!unit && words.length > 1) {
             const secondWord = words[1];
             const secondAsUnit = secondWord ? canonicalizeUnit(secondWord) : undefined;
-            if (secondAsUnit) {
+            if (secondAsUnit && firstWord && UNIT_PREFIX_WORDS.has(firstWord.toLowerCase())) {
                 unit = `${firstWord?.toLowerCase() ?? ""} ${secondAsUnit}`.trim();
                 ingredientFragment = words.slice(2).join(" ");
+            }
+        }
+
+        if (!unit && words.length > 1) {
+            const lastWord = words[words.length - 1];
+            const trailingUnit = lastWord ? canonicalizeUnit(lastWord) : undefined;
+            if (trailingUnit) {
+                unit = trailingUnit;
+                ingredientFragment = words.slice(0, -1).join(" ").trim();
             }
         }
     }
@@ -247,6 +296,7 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
     if (quantity) result.quantity = quantity;
     if (unit) result.unit = unit;
     if (alternativeQuantity) result.alternativeQuantity = alternativeQuantity;
-    if (commentQuantities.length > 0) result.commentQuantities = commentQuantities;
+    const mergedCommentQuantities = [...commentQuantitiesFromLead, ...commentQuantities];
+    if (mergedCommentQuantities.length > 0) result.commentQuantities = mergedCommentQuantities;
     return result;
 }

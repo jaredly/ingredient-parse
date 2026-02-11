@@ -1,6 +1,7 @@
 #!/usr/bin/env bun
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import minimist from "minimist";
 import { createIngredientParser } from "./index";
 import type { ParsedIngredient } from "./types";
 import { humanReadableFraction } from "./humanReadableFraction";
@@ -121,13 +122,20 @@ function gatherHighConfidenceIngredients(parsed: ParsedIngredient): string[] {
     return names;
 }
 
-const args = process.argv.slice(2);
+const argv = minimist(process.argv.slice(2), {
+    string: ["line", "file"],
+    boolean: ["markdown", "text", "ingredient-list"],
+    alias: {
+        l: "line",
+        f: "file",
+    },
+});
 const parser = createIngredientParser(process.cwd());
-const markdownMode = args.includes("--markdown");
-const textMode = args.includes("--text");
-const ingredientListMode = args.includes("--ingredient-list");
+const markdownMode = Boolean(argv.markdown);
+const textMode = Boolean(argv.text);
+const ingredientListMode = Boolean(argv["ingredient-list"]);
 
-if (args.length === 0) {
+if (!argv.line && !argv.file) {
     usage();
     process.exit(1);
 }
@@ -148,8 +156,7 @@ const showIngredientsList = (lines: ParsedIngredient[]) => {
         .join("\n");
 };
 
-const lineIndex = args.indexOf("--line");
-const lineValue = lineIndex >= 0 ? args[lineIndex + 1] : undefined;
+const lineValue = typeof argv.line === "string" ? argv.line : Array.isArray(argv.line) ? argv.line[0] : undefined;
 if (lineValue) {
     const parsed = parser.parseLine(lineValue);
     if (ingredientListMode) {
@@ -166,8 +173,7 @@ if (lineValue) {
     process.exit(0);
 }
 
-const fileIndex = args.indexOf("--file");
-const fileValue = fileIndex >= 0 ? args[fileIndex + 1] : undefined;
+const fileValue = typeof argv.file === "string" ? argv.file : Array.isArray(argv.file) ? argv.file[0] : undefined;
 if (fileValue) {
     const filePath = resolve(process.cwd(), fileValue);
     const lines = readFileSync(filePath, "utf8")

@@ -13,6 +13,8 @@
     "author": "",
     "license": "ISC",
     "dependencies": {
+        "@types/minimist": "^1.2.5",
+        "minimist": "^1.2.8",
         "typescript": "^5.9.3"
     },
     "devDependencies": {

@@ -54,12 +54,13 @@ const LEADING_ADJECTIVES = new Set([
     "small",
     "medium",
     "whole",
-    "fully-cooked",
+    "cooked",
     "bone-in",
 ]);
 const MERGEABLE_LEADING_ADJECTIVES = new Set([
     "unsalted",
     "salted",
+    "cooked",
     "raw",
     "pitted",
     "shelled",

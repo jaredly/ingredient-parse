@@ -718,8 +718,7 @@
                    1 | cup        | diced fresh figs     | diced fresh figs               | 1 cup diced fresh figs
                    1 | cup        | diced fresh pinea... | diced fresh pineapple          | 1 cup diced fresh pineapple
                    1 | cup        | diced tomatoes       | diced tomatoes                 | 1 cup diced tomatoes
-                   1 | cup        | diced                | diced                          | 1 cup diced, cooked chicken meat
-                                                                                          - prep: cooked chicken meat
+                   1 | cup        | diced, cooked chi... | diced, cooked chicken meat     | 1 cup diced, cooked chicken meat
                    1 | cup        | diced, peeled papaya | diced, peeled papaya           | 1 cup diced, peeled papaya
                    1 | cup        | cranberries          | dried cranberries              | 1 cup dried cranberries
                    1 | cup        | dry bread crumbs     | dry bread crumbs               | 1 cup dry bread crumbs
@@ -2913,8 +2912,8 @@
                                                                                           - prep: minced
                    3 | clove      | garlic               | garlic                         | 3 cloves garlic, peeled
                                                                                           - prep: peeled
-                   3 |            | cooked               | cooked                         | 3 cooked, boneless chicken breast halves, diced
-                                                                                          - prep: boneless chicken breast halves, diced
+                   3 |            | chicken breast ha... | cooked, boneless chicken br... | 3 cooked, boneless chicken breast halves, diced
+                                                                                          - prep: diced
                    3 | cup        | 100 proof vodka      | 100 proof vodka                | 3 cups 100 proof vodka
                    3 | cup        | all-purpose flour    | all-purpose flour              | 3 cups all-purpose flour
                    3 | cup        | apples               | apples                         | 3 cups apples - peeled, cored and chopped

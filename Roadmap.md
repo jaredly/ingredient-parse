@@ -7,5 +7,9 @@ Really, the ingredient parsing is more important.
 Next step:
 
 output ingredients by # recipes it shows up in
-also, if a multi-word ingredient is a prefix of another, then use it (hmmmm maybe not, like "sheep milk" vs "sheep milk feta cheese" is definitely different)
+// nope also, if a multi-word ingredient is a prefix of another, then use it (hmmmm maybe not, like "sheep milk" vs "sheep milk feta cheese" is definitely different)
 if they differ by a `-ed` or `-s`, they are the same
+
+I want ... a database? maybe.
+OH what I'll do:
+-> include a single example

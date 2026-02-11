@@ -132,13 +132,30 @@ if (args.length === 0) {
     process.exit(1);
 }
 
+const showIngredientsList = (lines: ParsedIngredient[]) => {
+    const map = new Map<string, { raw: string; count: number }>();
+    lines.forEach((line) => {
+        gatherHighConfidenceIngredients(line).forEach((name) => {
+            if (map.has(name)) map.get(name)!.count++;
+            else map.set(name, { raw: line.raw, count: 1 });
+        });
+    });
+    return map
+        .entries()
+        .toArray()
+        .sort((a, b) => b[1].count - a[1].count)
+        .map((line) => `${line[1].count.toString().padEnd(5)} ${line[0]}\t\t${line[1].raw}`)
+        .join("\n");
+};
+
 const lineIndex = args.indexOf("--line");
 const lineValue = lineIndex >= 0 ? args[lineIndex + 1] : undefined;
 if (lineValue) {
     const parsed = parser.parseLine(lineValue);
     if (ingredientListMode) {
-        const names = [...new Set(gatherHighConfidenceIngredients(parsed))].sort((a, b) => a.localeCompare(b));
-        console.log(names.join("\n"));
+        // const names = [...new Set(gatherHighConfidenceIngredients(parsed))].sort((a, b) => a.localeCompare(b));
+        // console.log(names.join("\n"));
+        console.log(showIngredientsList([parsed]));
     } else if (textMode) {
         console.log(textView(parsed));
     } else if (markdownMode) {
@@ -160,9 +177,10 @@ if (fileValue) {
 
     const parsedLines = lines.map((line) => parser.parseLine(line));
     if (ingredientListMode) {
-        const all = parsedLines.flatMap(gatherHighConfidenceIngredients);
-        const names = [...new Set(all)].sort((a, b) => a.localeCompare(b));
-        console.log(names.join("\n"));
+        // const all = parsedLines.flatMap(gatherHighConfidenceIngredients);
+        // const names = [...new Set(all)].sort((a, b) => a.localeCompare(b));
+        // console.log(names.join("\n"));
+        console.log(showIngredientsList(parsedLines));
     } else if (textMode) {
         console.log(parsedLines.map(textView).join("\n\n"));
     } else if (markdownMode) {

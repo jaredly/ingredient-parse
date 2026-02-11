@@ -1,4 +1,4 @@
-import { canonicalizeUnit, normalizeForLookup, normalizeText, parseLeadingQuantity } from "./normalize";
+import { canonicalizeUnit, consumeLeadingUnit, normalizeForLookup, normalizeText, parseLeadingQuantity } from "./normalize";
 import type { AlternativeQuantity, MeasuredQuantity } from "./types";
 
 export interface IngredientTokens {
@@ -31,6 +31,8 @@ const LEADING_ADJECTIVES = new Set([
     "raw",
     "shelled",
     "peeled",
+    "cored",
+    "chopped",
     "seeded",
     "fresh",
     "frozen",
@@ -152,14 +154,12 @@ function parseLeadingMeasuredQuantity(fragment: string): { quantity: MeasuredQua
     if (!parsed) return undefined;
 
     const tokens = parsed.rest.split(/\s+/).filter(Boolean);
-    const unitToken = tokens[0];
-    if (!unitToken) return undefined;
-    const unit = canonicalizeUnit(unitToken);
-    if (!unit) return undefined;
+    const unitMatch = consumeLeadingUnit(tokens);
+    if (!unitMatch) return undefined;
 
     const quantity: MeasuredQuantity = {
         raw: parsed.raw,
-        unit,
+        unit: unitMatch.unit,
     };
     if (parsed.value !== undefined) quantity.value = parsed.value;
     if (parsed.min !== undefined) quantity.min = parsed.min;
@@ -167,7 +167,7 @@ function parseLeadingMeasuredQuantity(fragment: string): { quantity: MeasuredQua
     if (parsed.approximate !== undefined) quantity.approximate = parsed.approximate;
     return {
         quantity,
-        rest: tokens.slice(1).join(" ").trim(),
+        rest: tokens.slice(unitMatch.consumed).join(" ").trim(),
     };
 }
 
@@ -256,14 +256,14 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
         const fractionWord = tailParts[0]?.toLowerCase() ?? "";
         const scale = FRACTION_UNIT_WORDS[fractionWord];
         if (scale !== undefined) {
-            const nextUnit = tailParts[1] ? canonicalizeUnit(tailParts[1]) : undefined;
+            const nextUnit = consumeLeadingUnit(tailParts.slice(1));
             if (nextUnit) {
                 if (quantity.value !== undefined) quantity.value *= scale;
                 if (quantity.min !== undefined) quantity.min *= scale;
                 if (quantity.max !== undefined) quantity.max *= scale;
                 quantity.raw = `${quantity.raw} ${tailParts[0]}`;
-                unit = nextUnit;
-                tail = tailParts.slice(2).join(" ");
+                unit = nextUnit.unit;
+                tail = tailParts.slice(1 + nextUnit.consumed).join(" ");
             } else if (fractionWord === "quarter") {
                 unit = "quarter";
                 tail = tailParts.slice(1).join(" ");
@@ -271,11 +271,11 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
         }
     }
 
-    if (!unit && tailParts.length > 0 && tailParts[0]) {
-        const maybeUnit = canonicalizeUnit(tailParts[0]);
+    if (!unit && tailParts.length > 0) {
+        const maybeUnit = consumeLeadingUnit(tailParts);
         if (maybeUnit) {
-            unit = maybeUnit;
-            tail = tailParts.slice(1).join(" ");
+            unit = maybeUnit.unit;
+            tail = tailParts.slice(maybeUnit.consumed).join(" ");
         }
     }
 

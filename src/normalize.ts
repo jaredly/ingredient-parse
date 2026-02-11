@@ -233,6 +233,7 @@ export const UNIT_ALIASES: Record<string, string> = {
     head: "head",
     heads: "head",
     "fl oz": "fluid ounces",
+    "fl ounce": "fluid ounces",
     "fl ounces": "fluid ounces",
     "fluid ounce": "fluid ounces",
     "fluid ounces": "fluid ounces",
@@ -410,6 +411,26 @@ export function parseLeadingQuantity(fragment: string): {
 }
 
 export function canonicalizeUnit(token: string): string | undefined {
-    const key = token.toLowerCase().replace(/[^a-z.]/g, "");
-    return UNIT_ALIASES[key];
+    return canonicalizeUnitPhrase(token);
+}
+
+export function canonicalizeUnitPhrase(phrase: string): string | undefined {
+    const key = phrase
+        .toLowerCase()
+        .replace(/[^a-z0-9.\s]/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    if (!key) return undefined;
+    return UNIT_ALIASES[key] ?? UNIT_ALIASES[key.replace(/\./g, "").trim()];
+}
+
+export function consumeLeadingUnit(tokens: string[]): { unit: string; consumed: number } | undefined {
+    if (tokens.length === 0) return undefined;
+    const maxWidth = Math.min(3, tokens.length);
+    for (let width = maxWidth; width >= 1; width -= 1) {
+        const phrase = tokens.slice(0, width).join(" ");
+        const unit = canonicalizeUnitPhrase(phrase);
+        if (unit) return { unit, consumed: width };
+    }
+    return undefined;
 }

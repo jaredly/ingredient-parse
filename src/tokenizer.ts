@@ -32,6 +32,7 @@ const LEADING_ADJECTIVES = new Set([
     "raw",
     "pitted",
     "shelled",
+    "fully-cooked",
     "peeled",
     "cored",
     "chopped",
@@ -53,6 +54,8 @@ const LEADING_ADJECTIVES = new Set([
     "small",
     "medium",
     "whole",
+    "fully-cooked",
+    "bone-in",
 ]);
 const MERGEABLE_LEADING_ADJECTIVES = new Set([
     "unsalted",
@@ -125,6 +128,31 @@ function leadingMergeableAdjective(fragment: string): string | undefined {
     return undefined;
 }
 
+function hasLikelyIngredientNoun(fragment: string): boolean {
+    const words = fragment
+        .trim()
+        .split(/\s+/)
+        .map((w) => w.toLowerCase());
+    const last = words[words.length - 1];
+    if (!last) return false;
+    if (last === "and" || last === "or") return false;
+    if (MERGEABLE_LEADING_ADJECTIVES.has(last)) return false;
+    return true;
+}
+
+function isDescriptorOnlyFragment(fragment: string): boolean {
+    const words = fragment
+        .trim()
+        .split(/\s+/)
+        .map((w) => w.toLowerCase())
+        .filter(Boolean);
+    if (words.length === 0) return false;
+    return words.every((word) => {
+        if (word === "and" || word === "or") return true;
+        return LEADING_ADJECTIVES.has(word);
+    });
+}
+
 function splitPrepAndIngredient(fragment: string): {
     ingredientFragment: string;
     ingredientPrepHints: string[];
@@ -174,6 +202,16 @@ function splitPrepAndIngredient(fragment: string): {
                 if (hint && !ingredientPrepHints.includes(hint)) ingredientPrepHints.push(hint);
                 ingredientFragment = `${ingredientFragment}, ${candidate}`.trim();
                 cursor += 1;
+            }
+        }
+        // If the head is descriptor-like and next comma chunk carries the noun phrase,
+        // keep it attached to the ingredient instead of forcing prep.
+        if (cursor === 0) {
+            const candidate = commaTail[0];
+            const looksPrepLike = candidate ? PREP_PHRASE_HINTS.some((pattern) => pattern.test(candidate)) : false;
+            if (candidate && isDescriptorOnlyFragment(ingredientFragment) && hasLikelyIngredientNoun(candidate) && !looksPrepLike) {
+                ingredientFragment = `${ingredientFragment}, ${candidate}`.trim();
+                cursor = 1;
             }
         }
         prepFragments.push(...commaTail.slice(cursor));

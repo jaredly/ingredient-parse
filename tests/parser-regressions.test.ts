@@ -34,6 +34,14 @@ test("keeps adjective chain when comma precedes conjunction", () => {
     expect(parsed.strategy).toBe("lead-amount");
 });
 
+test("keeps descriptor + noun phrase around comma in ingredient", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("1 (10 pound) fully-cooked, bone-in ham");
+
+    expect(parsed.ingredient).toBe("fully-cooked, bone-in ham");
+    expect(parsed.prep).toBeUndefined();
+});
+
 test("treats drained comma tail as prep", () => {
     const parser = createIngredientParser();
     const parsed = parser.parseLine("1 (20 ounce) can crushed pineapple, drained");

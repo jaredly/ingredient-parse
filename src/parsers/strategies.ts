@@ -257,7 +257,7 @@ export function parseWithoutLeadAmount(raw: string, lexicon: IngredientLexicon, 
     return { parsed, score: scored.score };
 }
 
-export function parseIngredientLine(raw: string, lexicon: IngredientLexicon, mode?: ConfidenceMode): ParsedIngredient {
+export function parseIngredientLine(raw: string, lexicon: IngredientLexicon, mode: ConfidenceMode): ParsedIngredient {
     const alternatives = splitAlternatives(raw);
     if (alternatives.length > 1) {
         const children = alternatives.map((option) => parseIngredientLine(option, lexicon, mode));

@@ -60,9 +60,8 @@
                                                                                           - prep: cut into 3 layers, Seasonal berries
                    1 | package    | spring lettuce mix   | spring lettuce mix             | 1 (10 ounce) package spring lettuce mix
                                                                                           - unit: 10 ounce
-                   1 |            | fully-cooked         | fully-cooked                   | 1 (10 pound) fully-cooked, bone-in ham
+                   1 |            | bone-in ham          | fully-cooked, bone-in ham      | 1 (10 pound) fully-cooked, bone-in ham
                                                                                           - alt: 10 pound
-                                                                                          - prep: bone-in ham
                    1 | can        | beef broth           | beef broth                     | 1 (10.5 ounce) can beef broth
                                                                                           - unit: 10 ¹⁄₂ ounce
                    1 | package    | miniature marshma... | miniature marshmallows         | 1 (10.5 ounce) package miniature marshmallows
@@ -410,9 +409,8 @@
                                                                                           - unit: 6 ounce
                    1 | package    | orange flavored j... | orange flavored Jell-O® mix    | 1 (6 ounce) package orange flavored Jell-O® mix
                                                                                           - unit: 6 ounce
-                   1 |            | fully-cooked         | fully-cooked                   | 1 (6 pound) fully-cooked, bone-in ham
+                   1 |            | bone-in ham          | fully-cooked, bone-in ham      | 1 (6 pound) fully-cooked, bone-in ham
                                                                                           - alt: 6 pound
-                                                                                          - prep: bone-in ham
                    1 | bottle     | apple cider          | apple cider                    | 1 (64 fluid ounce) bottle apple cider
                                                                                           - unit: 64 fluid ounces
                    1 | can        | green salsa          | green salsa                    | 1 (7 ounce) can green salsa
@@ -1240,8 +1238,8 @@
                                                                                           - prep: peeled, quartered, cored, and sliced 1/4-inch thick
                    1 | pound      | pork loin            | boneless pork loin             | 1 pound boneless pork loin, cut into 1 inch cubes
                                                                                           - prep: cut into 1 inch cubes
-                   1 | pound      | boneless             | boneless                       | 1 pound boneless, skinless chicken breast, cut into strips
-                                                                                          - prep: skinless chicken breast, cut into strips
+                   1 | pound      | chicken breast       | boneless, skinless chicken ... | 1 pound boneless, skinless chicken breast, cut into strips
+                                                                                          - prep: cut into strips
                    1 | pound      | chicken tenders      | chicken tenders                | 1 pound chicken tenders, salt and ground black pepper to taste
                                                                                           - prep: salt and ground black pepper to taste
                    1 | pound      | chocolate confect... | chocolate confectioners' co... | 1 pound chocolate confectioners' coating
@@ -1263,10 +1261,10 @@
                                                                                           - prep: cut into 4 pieces
                    1 | pound      | seedless grapes      | seedless grapes                | 1 pound seedless grapes, halved
                                                                                           - prep: halved
-                   1 | pound      | skinless             | skinless                       | 1 pound skinless, boneless chicken breast halves, cut into 1-inch cubes
-                                                                                          - prep: boneless chicken breast halves, cut into 1-inch cubes
-                   1 | pound      | skinless             | skinless                       | 1 pound skinless, boneless chicken breast meat - cubed
-                                                                                          - prep: cubed, boneless chicken breast meat
+                   1 | pound      | chicken breast ha... | skinless, boneless chicken ... | 1 pound skinless, boneless chicken breast halves, cut into 1-inch cubes
+                                                                                          - prep: cut into 1-inch cubes
+                   1 | pound      | chicken breast meat  | skinless, boneless chicken ... | 1 pound skinless, boneless chicken breast meat - cubed
+                                                                                          - prep: cubed
                    1 |            | pre-baked pizza c... | pre-baked pizza crust          | 1 pre-baked pizza crust
                    1 |            | 9-inch focaccia f... | precooked 9-inch focaccia f... | 1 precooked 9-inch focaccia flatbread
                    1 | quart      | cider vinegar        | cider vinegar                  | 1 quart cider vinegar
@@ -1329,8 +1327,8 @@
                                                                                           - comments: follow package directions
                                                                                           - prep: thawed but still cold
                    1 |            | shortcrust pastry... | shortcrust pastry crust        | 1 shortcrust pastry crust
-                   1 |            | skinless             | skinless                       | 1 skinless, boneless chicken breast half - cut into cubes
-                                                                                          - prep: cut into cubes, boneless chicken breast half
+                   1 |            | chicken breast half  | skinless, boneless chicken ... | 1 skinless, boneless chicken breast half - cut into cubes
+                                                                                          - prep: cut into cubes
                    1 | slice      | pineapple            | fresh pineapple                | 1 slice fresh pineapple
                    1 | slice      | orange               | orange                         | 1 slice orange
                    1 | slice      | watermelon           | watermelon                     | 1 slice watermelon, rind removed
@@ -1731,8 +1729,7 @@
                1 ¹⁄₄ | cup        | white sugar          | white sugar                    | 1 ¼ cups white sugar
                1 ¹⁄₄ | pound      | round steak          | round steak                    | 1 ¼ pounds round steak, cut into small pieces
                                                                                           - prep: cut into small pieces
-               1 ¹⁄₄ | pound      | skinless             | skinless                       | 1 ¼ pounds skinless, boneless chicken breast halves
-                                                                                          - prep: boneless chicken breast halves
+               1 ¹⁄₄ | pound      | chicken breast ha... | skinless, boneless chicken ... | 1 ¼ pounds skinless, boneless chicken breast halves
                1 ¹⁄₄ | teaspoon   | baking powder        | baking powder                  | 1 ¼ teaspoons baking powder
                1 ¹⁄₄ | teaspoon   | garlic               | chopped garlic                 | 1 ¼ teaspoons chopped garlic
                1 ¹⁄₄ | teaspoon   | salt                 | salt                           | 1 ¼ teaspoons salt
@@ -1811,8 +1808,7 @@
                1 ¹⁄₂ | pound      | pork belly           | pork belly                     | 1 ½ pounds pork belly, skin removed
                                                                                           - prep: skin removed
                1 ¹⁄₂ | pound      | tilapia fillets      | tilapia fillets                | 1 ½ pounds tilapia fillets
-               1 ¹⁄₂ | quart      | seeded               | seeded                         | 1 ½ quarts seeded, cubed watermelon
-                                                                                          - prep: cubed watermelon
+               1 ¹⁄₂ | quart      | watermelon           | seeded, cubed watermelon       | 1 ½ quarts seeded, cubed watermelon
                1 ¹⁄₂ | stick      | unsalted butter      | unsalted butter                | 1 ½ sticks unsalted butter, frozen
                                                                                           - prep: frozen
                1 ¹⁄₂ | tablespoon | all-purpose flour    | all-purpose flour              | 1 ½ tablespoons all-purpose flour
@@ -1955,8 +1951,7 @@
                   12 |            | puff pastry shells   | frozen puff pastry shells      | 12 frozen puff pastry shells, thawed
                                                                                           - prep: thawed
                   12 |            | pears                | large pears                    | 12 large pears
-                  12 |            | large                | large                          | 12 large, thin slices prosciutto
-                                                                                          - prep: thin slices prosciutto
+                  12 |            | slices prosciutto    | large, thin slices prosciutto  | 12 large, thin slices prosciutto
                   12 |            | maraschino cherries  | maraschino cherries            | 12 maraschino cherries
                   12 |            | maraschino cherries  | maraschino cherries            | 12 maraschino cherries, with stems
                                                                                           - prep: with stems
@@ -2075,9 +2070,8 @@
                                                                                           - alt: 4 ounce
                    2 | can        | pineapple juice      | pineapple juice                | 2 (6 ounce) cans pineapple juice
                                                                                           - unit: 6 ounce
-                   2 |            | skinless             | skinless                       | 2 (6 ounce) skinless, boneless chicken breast halves
+                   2 |            | chicken breast ha... | skinless, boneless chicken ... | 2 (6 ounce) skinless, boneless chicken breast halves
                                                                                           - alt: 6 ounce
-                                                                                          - prep: boneless chicken breast halves
                    2 |            | tilapia fillets      | tilapia fillets                | 2 (6 ounce) tilapia fillets
                                                                                           - alt: 6 ounce
                    2 |            | white cake layers    | white cake layers              | 2 (8 or 9 inch) white cake layers, baked and cooled
@@ -2478,8 +2472,7 @@
                    2 | pound      | skin-on              | skin-on                        | 2 pounds skin-on, bone-in whole chicken legs (drumsticks and thighs)
                                                                                           - comments: drumsticks and thighs
                                                                                           - prep: bone-in whole chicken legs
-                   2 | pound      | skinless             | skinless                       | 2 pounds skinless, boneless chicken breast halves
-                                                                                          - prep: boneless chicken breast halves
+                   2 | pound      | chicken breast ha... | skinless, boneless chicken ... | 2 pounds skinless, boneless chicken breast halves
                    2 | pound      | peaches              | sliced frozen peaches          | 2 pounds sliced frozen peaches
                    2 | pound      | watermelon           | watermelon                     | 2 pounds watermelon
                    2 | pound      | watermelon           | watermelon                     | 2 pounds watermelon, cubed
@@ -2509,8 +2502,8 @@
                                                                                           - prep: sliced
                    2 | sheet      | pie crust            | refrigerated pie crust         | 2 sheets refrigerated pie crust
                    2 |            | skin-on salmon fi... | skin-on salmon fillets         | 2 skin-on salmon fillets
-                   2 |            | skinless             | skinless                       | 2 skinless, boneless chicken breast halves - cut into thin strips
-                                                                                          - prep: cut into thin strips, boneless chicken breast halves
+                   2 |            | chicken breast ha... | skinless, boneless chicken ... | 2 skinless, boneless chicken breast halves - cut into thin strips
+                                                                                          - prep: cut into thin strips
                    2 | slice      | italian bread        | Italian bread                  | 2 slices Italian bread
                    2 | slice      | bacon                | cooked bacon                   | 2 slices cooked bacon, crumbled
                                                                                           - prep: crumbled
@@ -2929,8 +2922,7 @@
                    3 | cup        | cabbage              | chopped cabbage                | 3 cups chopped cabbage
                    3 | cup        | plums                | chopped plums                  | 3 cups chopped plums
                    3 | cup        | watermelon           | chopped watermelon             | 3 cups chopped watermelon
-                   3 | cup        | chopped              | chopped                        | 3 cups chopped, cooked chicken meat
-                                                                                          - prep: cooked chicken meat
+                   3 | cup        | chicken meat         | chopped, cooked chicken meat   | 3 cups chopped, cooked chicken meat
                    3 | cup        | skim milk            | cold skim milk                 | 3 cups cold skim milk
                    3 | cup        | water                | cold water                     | 3 cups cold water
                    3 | cup        | confectioners' sugar | confectioners' sugar           | 3 cups confectioners' sugar
@@ -3057,8 +3049,7 @@
                                                                                           - prep: peeled, pitted, and diced
                    3 |            | saffron threads      | saffron threads                | 3 saffron threads (Optional)
                                                                                           - comments: Optional
-                   3 |            | skinless             | skinless                       | 3 skinless, boneless chicken breast halves
-                                                                                          - prep: boneless chicken breast halves
+                   3 |            | chicken breast ha... | skinless, boneless chicken ... | 3 skinless, boneless chicken breast halves
                    3 | slice      | cantaloupe           | cantaloupe                     | 3 slices cantaloupe, peeled and seeded
                                                                                           - prep: peeled and seeded
                    3 | slice      | turkey bacon         | cooked turkey bacon            | 3 slices cooked turkey bacon, chopped, divided
@@ -3382,8 +3373,7 @@
                    4 | sheet      | nori                 | nori                           | 4 sheets nori (dry seaweed)
                                                                                           - comments: dry seaweed
                    4 | sheet      | nori seaweed sheets  | nori seaweed sheets            | 4 sheets nori seaweed sheets
-                   4 |            | skinless             | skinless                       | 4 skinless, boneless chicken breast halves
-                                                                                          - prep: boneless chicken breast halves
+                   4 |            | chicken breast ha... | skinless, boneless chicken ... | 4 skinless, boneless chicken breast halves
                    4 | slice      | japanese milk bread  | Japanese milk bread            | 4 slices Japanese milk bread, crusts removed
                                                                                           - prep: crusts removed
                    4 | slice      | lime                 | lime                           | 4 slices lime
@@ -3451,8 +3441,8 @@
                                                                                           - comments: apples, plums, and pears
                    5 | cup        | confectioners' sugar | confectioners' sugar           | 5 cups confectioners' sugar
                    5 | cup        | watermelon           | cubed seeded watermelon        | 5 cups cubed seeded watermelon
-                   5 | cup        | peeled               | peeled                         | 5 cups peeled, cubed, and seeded watermelon
-                                                                                          - prep: cubed, and seeded watermelon
+                   5 | cup        | cubed                | peeled, cubed                  | 5 cups peeled, cubed, and seeded watermelon
+                                                                                          - prep: and seeded watermelon
                    5 | cup        | plums                | plums                          | 5 cups plums, pitted and sliced
                                                                                           - prep: pitted and sliced
                    5 | cup        | pureed persimmons    | pureed persimmons              | 5 cups pureed persimmons
@@ -3586,8 +3576,7 @@
                    6 |            | persimmons           | ripe persimmons                | 6 ripe persimmons
                    6 | sheet      | nori                 | nori                           | 6 sheets nori (dry seaweed)
                                                                                           - comments: dry seaweed
-                   6 |            | skinless             | skinless                       | 6 skinless, boneless chicken breast halves
-                                                                                          - prep: boneless chicken breast halves
+                   6 |            | chicken breast ha... | skinless, boneless chicken ... | 6 skinless, boneless chicken breast halves
                    6 | slice      | bacon                | bacon                          | 6 slices bacon
                    6 | slice      | lemon                | lemon                          | 6 slices lemon, for garnish
                                                                                           - prep: for garnish
@@ -3600,8 +3589,8 @@
                    6 | tablespoon | butter               | butter                         | 6 tablespoons butter, melted
                                                                                           - prep: melted
                    6 | tablespoon | chicken soup base    | chicken soup base              | 6 tablespoons chicken soup base
-                   6 | tablespoon | cold                 | cold                           | 6 tablespoons cold, unsalted butter, cut into pieces
-                                                                                          - prep: unsalted butter, cut into pieces
+                   6 | tablespoon | unsalted butter      | cold, unsalted butter          | 6 tablespoons cold, unsalted butter, cut into pieces
+                                                                                          - prep: cut into pieces
                    6 | tablespoon | rice wine vinegar    | rice wine vinegar              | 6 tablespoons rice wine vinegar
                    6 | tablespoon | white sugar          | white sugar                    | 6 tablespoons white sugar
                    6 | tablespoon | white sugar          | white sugar                    | 6 tablespoons white sugar, divided
@@ -3676,10 +3665,10 @@
                    8 |            | poblano peppers      | poblano peppers                | 8 poblano peppers
                    8 | sheet      | nori                 | nori                           | 8 sheets nori (dry seaweed)
                                                                                           - comments: dry seaweed
-                   8 |            | skinless             | skinless                       | 8 skinless, boneless chicken breast halves - cut into 2 inch pieces
-                                                                                          - prep: cut into 2 inch pieces, boneless chicken breast halves
-                   8 |            | skinless             | skinless                       | 8 skinless, boneless chicken thighs, salt and ground black pepper to taste
-                                                                                          - prep: boneless chicken thighs, salt and ground black pepper to taste
+                   8 |            | chicken breast ha... | skinless, boneless chicken ... | 8 skinless, boneless chicken breast halves - cut into 2 inch pieces
+                                                                                          - prep: cut into 2 inch pieces
+                   8 |            | chicken thighs       | skinless, boneless chicken ... | 8 skinless, boneless chicken thighs, salt and ground black pepper to taste
+                                                                                          - prep: salt and ground black pepper to taste
                    8 |            | granny smith apples  | small Granny Smith apples      | 8 small Granny Smith apples, or as needed
                    8 | sprig      | rosemary             | fresh rosemary                 | 8 sprigs fresh rosemary, divided
                                                                                           - prep: divided

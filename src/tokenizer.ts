@@ -106,7 +106,7 @@ function splitPrepAndIngredient(fragment: string): {
         text = text.slice(0, semicolonIndex).trim();
     }
 
-    const dashParts = text.split(/\s+-\s+/);
+    const dashParts = text.split(/\s+--?\s+/);
     if (dashParts.length > 1) {
         const head = dashParts[0];
         text = head ? head.trim() : "";

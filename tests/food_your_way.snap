@@ -2839,8 +2839,8 @@
                    3 |            | hachiya persimmons   | Hachiya persimmons             | 3 Hachiya persimmons, pulp extracted
                                                                                           - prep: pulp extracted
                    3 |            | thai green chiles    | Thai green chiles              | 3 Thai green chiles
-                   3 |            |                      | apples -- peeled               | 3 apples -- peeled, cored, and chopped
-                                                                                          - prep: cored, and chopped
+                   3 |            | apples               | apples                         | 3 apples -- peeled, cored, and chopped
+                                                                                          - prep: peeled, cored, and chopped
                    3 |            | apples               | apples                         | 3 apples, cut into chunks
                                                                                           - prep: cut into chunks
                    3 |            | apples               | apples                         | 3 apples, unpeeled and halved
@@ -3395,8 +3395,8 @@
                    5 | stick      | cinnamon             | cinnamon                       | 5 (3 inch) cinnamon sticks
                    5 |            | bartlett pears       | Bartlett pears                 | 5 Bartlett pears, peeled and chopped
                                                                                           - prep: peeled and chopped
-                   5 |            |                      | Granny Smith apples -- peeled  | 5 Granny Smith apples -- peeled, cored, quartered, and thinly sliced
-                                                                                          - prep: cored, quartered, and thinly sliced
+                   5 |            | granny smith apples  | Granny Smith apples            | 5 Granny Smith apples -- peeled, cored, quartered, and thinly sliced
+                                                                                          - prep: peeled, cored, quartered, and thinly sliced
                    5 | clove      | cloves garlic        | cloves garlic                  | 5 cloves cloves garlic, minced or pressed through a garlic press
                                                                                           - prep: minced or pressed through a garlic press
                    5 | cube       | ice                  | ice                            | 5 cubes ice

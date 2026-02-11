@@ -402,7 +402,7 @@ export function cleanIngredientName(name: string): string {
 
     normalized = normalized.replace(rxStart, "").replace(rxEnd, "").trim();
     if (!normalized) return "";
-    if (normalized.match(rx)) return "";
+    // if (normalized.match(rx)) return "";
 
     // name will be polluted and it's not obivous how to safely clean
     if (normalized.includes(" or ")) return "";

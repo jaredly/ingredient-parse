@@ -25,6 +25,31 @@ const UNIT_PREFIX_WORDS = new Set(["small", "little", "medium", "large", "thick"
 const FRACTION_UNIT_WORDS: Record<string, number> = {
     quarter: 1 / 4,
 };
+const LEADING_ADJECTIVES = new Set([
+    "unsalted",
+    "salted",
+    "raw",
+    "shelled",
+    "peeled",
+    "seeded",
+    "fresh",
+    "frozen",
+    "dried",
+    "ripe",
+    "firm",
+    "soft",
+    "hot",
+    "cold",
+    "lean",
+    "boneless",
+    "skinless",
+    "thick",
+    "thin",
+    "large",
+    "small",
+    "medium",
+    "whole",
+]);
 const PREP_PHRASE_HINTS = [
     /^for\b/i,
     /^to\b/i,
@@ -33,6 +58,7 @@ const PREP_PHRASE_HINTS = [
     /\bseeded\b/i,
     /\bthawed\b/i,
     /\bmelted\b/i,
+    /\bdrained\b/i,
     /\bcut\b/i,
     /\bchopped?\b/i,
     /\bsliced?\b/i,
@@ -42,6 +68,11 @@ const PREP_PHRASE_HINTS = [
     /\brinsed\b/i,
     /\bpeeled\b/i,
 ];
+
+function startsWithAdjective(fragment: string): boolean {
+    const first = fragment.trim().split(/\s+/)[0]?.toLowerCase();
+    return first ? LEADING_ADJECTIVES.has(first) : false;
+}
 
 function splitPrepAndIngredient(fragment: string): {
     ingredientFragment: string;
@@ -79,13 +110,19 @@ function splitPrepAndIngredient(fragment: string): {
         .slice(1)
         .map((x) => x.trim())
         .filter(Boolean);
-    for (const fragmentPart of commaTail) {
-        const isPrepLike = PREP_PHRASE_HINTS.some((re) => re.test(fragmentPart));
-        if (!prepFragments.length && !isPrepLike && ingredientFragment.split(/\s+/).length <= 2) {
-            ingredientFragment = `${ingredientFragment}, ${fragmentPart}`.trim();
-        } else {
-            prepFragments.push(fragmentPart);
+    if (commaTail.length > 0) {
+        let cursor = 0;
+        if (startsWithAdjective(ingredientFragment)) {
+            while (cursor < commaTail.length) {
+                const candidate = commaTail[cursor];
+                if (!candidate) break;
+                const isPrepLike = PREP_PHRASE_HINTS.some((re) => re.test(candidate));
+                if (isPrepLike || !startsWithAdjective(candidate)) break;
+                ingredientFragment = `${ingredientFragment}, ${candidate}`.trim();
+                cursor += 1;
+            }
         }
+        prepFragments.push(...commaTail.slice(cursor));
     }
 
     for (const key of TRAILING_PREP_KEYWORDS) {

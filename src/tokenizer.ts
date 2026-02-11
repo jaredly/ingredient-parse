@@ -118,8 +118,7 @@ function splitPrepAndIngredient(fragment: string): {
             while (cursor < commaTail.length) {
                 const candidate = commaTail[cursor];
                 if (!candidate) break;
-                const isPrepLike = PREP_PHRASE_HINTS.some((re) => re.test(candidate));
-                if (isPrepLike || !startsWithAdjective(candidate)) break;
+                if (!startsWithAdjective(candidate)) break;
                 ingredientFragment = `${ingredientFragment}, ${candidate}`.trim();
                 cursor += 1;
             }

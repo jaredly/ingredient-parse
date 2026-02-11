@@ -277,6 +277,7 @@ const STRIP_WORDS = [
     "overnight",
     "packed",
     "peeled",
+    "cored",
     "piece",
     "pieces",
     "premium",
@@ -382,8 +383,8 @@ const STRIP_WORDS = [
     "dissolved in",
 ];
 
-const rxStart = new RegExp("^((" + STRIP_WORDS.join("|") + ")\\s+)+");
-const rxEnd = new RegExp("(\\s+(" + STRIP_WORDS.join("|") + "))+$");
+const rxStart = new RegExp("^((" + STRIP_WORDS.join("|") + ")[\\s,]+)+");
+const rxEnd = new RegExp("([,\\s]+(" + STRIP_WORDS.join("|") + "))+$");
 const rx = new RegExp("\\b(" + STRIP_WORDS.join("|") + ")\\b");
 const fractionRx = new RegExp("(" + Object.keys(UNICODE_FRACTIONS).join("|") + ")");
 

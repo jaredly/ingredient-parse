@@ -1,5 +1,5 @@
 import { writeFileSync } from "node:fs";
-import { gatherHighConfidenceIngredients } from "./gatherHighConfidenceIngredients";
+import { gatherHighConfidenceIngredients, ingredientNames } from "./gatherHighConfidenceIngredients";
 import type { ParsedIngredient } from "./types";
 
 export const showIngredientsList = (lines: ParsedIngredient[], recipes: number[][], out?: string) => {
@@ -16,7 +16,7 @@ export const showIngredientsList = (lines: ParsedIngredient[], recipes: number[]
     lines.forEach((line, i) => {
         const names = gatherHighConfidenceIngredients(line);
         if (names.length === 0) {
-            rej.push(JSON.stringify(line));
+            rej.push(ingredientNames(line).join(" : ") + "  " + JSON.stringify(line));
             recipes[i]?.forEach((id) => rejectedRecipes.add(id));
         }
         names.forEach((name) => {

@@ -67,6 +67,8 @@ export const UNIT_ALIASES: Record<string, string> = {
     squares: "square",
     squeeze: "squeeze",
     squeezes: "squeeze",
+    round: "round",
+    rounds: "round",
     in: "inch",
     count: "count",
     roll: "roll",

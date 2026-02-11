@@ -406,16 +406,16 @@ export function cleanIngredientName(name: string): string {
 
     // name will be polluted and it's not obivous how to safely clean
     if (normalized.includes(" or ")) return "";
-    if (normalized.match(/[\/\d<\[\]"\(\)]/)) return "";
-    if (normalized.match(fractionRx)) return "";
-    if (normalized.match(/(^|\s)\d+([\sxg-]|$)/)) return "";
+    // if (normalized.match(/[\/\d<\[\]"\(\)]/)) return "";
+    // if (normalized.match(fractionRx)) return "";
+    // if (normalized.match(/(^|\s)\d+([\sxg-]|$)/)) return "";
     if (normalized.startsWith("x ")) return "";
     if (normalized.match(/\sany\s/)) return "";
     if (normalized.endsWith("-") || normalized.startsWith("-")) return "";
 
-    for (let unit of Object.keys(UNIT_ALIASES)) {
-        if (normalized.startsWith(unit + " ")) return "";
-    }
+    // for (let unit of Object.keys(UNIT_ALIASES)) {
+    //     if (normalized.startsWith(unit + " ")) return "";
+    // }
 
     return normalized;
 }

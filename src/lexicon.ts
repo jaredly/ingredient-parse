@@ -10,7 +10,7 @@ export interface IngredientLexicon {
 
 function singularizeWord(word: string): string {
     if (word.endsWith("ies") && word.length > 3) return `${word.slice(0, -3)}y`;
-    if (word.endsWith("es") && word.length > 3) return word.slice(0, -2);
+    if (/(oes|ses|xes|zes|ches|shes)$/.test(word) && word.length > 4) return word.slice(0, -2);
     if (word.endsWith("s") && word.length > 2) return word.slice(0, -1);
     return word;
 }

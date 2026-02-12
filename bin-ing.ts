@@ -1,4 +1,4 @@
-import { readFileSync } from "fs";
+import { readFileSync, writeFileSync } from "fs";
 
 const [_, __, name] = process.argv;
 let total = 0;
@@ -21,6 +21,15 @@ for (let i = 0; i < lines.length; i++) {
     ats.forEach((at) => {
         if (lines[i].count >= at && lines[i + 1].count < at) {
             console.log(`>= ${at} - ${i} (${((i / lines.length) * 100).toFixed(2)}%)`, sofar, `${((sofar / total) * 100).toFixed(2)}%`);
+            if (at === 10) {
+                writeFileSync(
+                    "./at-least-10.txt",
+                    lines
+                        .slice(0, i + 1)
+                        .map((line) => line.name)
+                        .join("\n"),
+                );
+            }
         }
     });
 }

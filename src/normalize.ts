@@ -327,6 +327,20 @@ export function parseLeadingQuantity(fragment: string): {
     const t2 = tokens[2]?.toLowerCase() ?? "";
     const t3 = tokens[3]?.toLowerCase() ?? "";
 
+    const compactNumberUnit = t0.match(/^(\d+(?:\.\d+)?)([a-zA-Z.]+)$/);
+    if (compactNumberUnit) {
+        const value = Number(compactNumberUnit[1]);
+        const unitToken = compactNumberUnit[2];
+        if (Number.isFinite(value) && unitToken && canonicalizeUnit(unitToken)) {
+            return {
+                raw: compactNumberUnit[1] ?? t0,
+                value,
+                approximate,
+                rest: [unitToken, ...tokens.slice(1)].join(" ").trim(),
+            };
+        }
+    }
+
     const rangeInToken = t0.match(/^(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)$/);
     if (rangeInToken) {
         const min = Number(rangeInToken[1]);

@@ -271,6 +271,8 @@ const STRIP_WORDS = [
     "lrg",
     "med",
     "lg.",
+    "sm.",
+    "sm",
     "lean",
     "leftover",
     "lengthwise",

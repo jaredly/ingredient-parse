@@ -66,6 +66,24 @@ test("ignores standalone x multiplier token after quantity", () => {
     expect(parsed.ingredient).toBe("large eggs");
 });
 
+test("parses compact leading number+unit token", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("500g pumpkin");
+
+    expect(parsed.quantity?.value).toBe(500);
+    expect(parsed.unit).toBe("gram");
+    expect(parsed.ingredient).toBe("pumpkin");
+});
+
+test("parses compact leading ml token", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("50ml oil");
+
+    expect(parsed.quantity?.value).toBe(50);
+    expect(parsed.unit).toBe("milliliter");
+    expect(parsed.ingredient).toBe("oil");
+});
+
 test("treats drained comma tail as prep", () => {
     const parser = createIngredientParser();
     const parsed = parser.parseLine("1 (20 ounce) can crushed pineapple, drained");

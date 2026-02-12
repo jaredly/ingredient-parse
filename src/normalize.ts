@@ -194,6 +194,7 @@ export const UNIT_ALIASES: Record<string, string> = {
     drops: "drop",
     bar: "bar",
     bars: "bars",
+    "lg. can": "can",
     can: "can",
     cans: "can",
     pkg: "package",

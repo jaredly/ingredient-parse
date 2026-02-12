@@ -84,6 +84,35 @@ test("parses compact leading ml token", () => {
     expect(parsed.ingredient).toBe("oil");
 });
 
+test("normalizes OCR-style 14/23/34 after whole number into fractions", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+
+    const h = parser.parseLine("1 12 cups cereal");
+    const a = parser.parseLine("1 14 cups sugar");
+    const b = parser.parseLine("2 23 cups flour");
+    const c = parser.parseLine("3 34 cups milk");
+
+    expect(h.quantity?.value).toBe(1.5);
+    expect(h.unit).toBe("cup");
+    expect(a.quantity?.value).toBe(1.25);
+    expect(a.unit).toBe("cup");
+    expect(b.quantity?.value).toBeCloseTo(2 + 2 / 3, 6);
+    expect(b.unit).toBe("cup");
+    expect(c.quantity?.value).toBe(3.75);
+    expect(c.unit).toBe("cup");
+});
+
+test("does not rewrite size token before hyphenated unit suffix", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("1 14-ounce can tomatoes");
+
+    expect(parsed.quantity?.value).toBe(1);
+    expect(parsed.unit).toBe("can");
+    expect(parsed.unitQuantity?.value).toBe(14);
+    expect(parsed.unitQuantity?.unit).toBe("ounce");
+    expect(parsed.ingredient).toBe("tomatoes");
+});
+
 test("treats drained comma tail as prep", () => {
     const parser = createIngredientParser();
     const parsed = parser.parseLine("1 (20 ounce) can crushed pineapple, drained");

@@ -248,12 +248,21 @@ export const UNIT_ALIASES: Record<string, string> = {
 };
 
 export function normalizeText(input: string): string {
-    return input
-        .replace(/(\d)\s*-\s*(\d+\/\d+)/g, "$1 $2")
-        .replace(/\b(jars?|cans?|packages?|bottles?)(of)\b/gi, "$1 of")
-        .replace(/[‐‑‒–—]/g, "-")
-        .replace(/\s+/g, " ")
-        .trim();
+    return (
+        input
+            // OCR cleanup: "1 12" -> "1 1/2", "1 14" -> "1 1/4", "2 23" -> "2 2/3", "3 34" -> "3 3/4".
+            // Do not rewrite when the second token starts a hyphenated size like "14-ounce".
+            .replace(/\b(\d+)\s+(12|13|14|23|34)\b(?!\s*-\s*[a-zA-Z])/g, (_, whole: string, fracCode: string) => {
+                const fraction =
+                    fracCode === "12" ? "1/2" : fracCode === "13" ? "1/3" : fracCode === "14" ? "1/4" : fracCode === "23" ? "2/3" : "3/4";
+                return `${whole} ${fraction}`;
+            })
+            .replace(/(\d)\s*-\s*(\d+\/\d+)/g, "$1 $2")
+            .replace(/\b(jars?|cans?|packages?|bottles?)(of)\b/gi, "$1 of")
+            .replace(/[‐‑‒–—]/g, "-")
+            .replace(/\s+/g, " ")
+            .trim()
+    );
 }
 
 export function normalizeForLookup(input: string): string {

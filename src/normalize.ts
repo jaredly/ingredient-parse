@@ -197,6 +197,7 @@ export const UNIT_ALIASES: Record<string, string> = {
     can: "can",
     cans: "can",
     pkg: "package",
+    "lg. pkg.": "package",
     "pkg.": "package",
     "pkge.": "package",
     "pkges.": "package",
@@ -382,6 +383,25 @@ export function parseLeadingQuantity(fragment: string): {
                 max: right,
                 approximate,
                 rest: (mixedRange[3] ?? "").trim(),
+            };
+        }
+    }
+
+    const mixedToRange = remaining.match(
+        /^(\d+\s+\d+\/\d+|\d+\/\d+|\d+(?:\.\d+)?|\d+[¼½¾⅐⅑⅒⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])\s+to\s+(\d+\s+\d+\/\d+|\d+\/\d+|\d+(?:\.\d+)?|\d+[¼½¾⅐⅑⅒⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])(?:\s+|$)(.*)$/i,
+    );
+    if (mixedToRange) {
+        const leftRaw = mixedToRange[1] ?? "";
+        const rightRaw = mixedToRange[2] ?? "";
+        const left = parseQuantityChunk(leftRaw);
+        const right = parseQuantityChunk(rightRaw);
+        if (left !== undefined && right !== undefined) {
+            return {
+                raw: `${leftRaw} to ${rightRaw}`,
+                min: left,
+                max: right,
+                approximate,
+                rest: (mixedToRange[3] ?? "").trim(),
             };
         }
     }

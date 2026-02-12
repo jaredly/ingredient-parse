@@ -270,6 +270,7 @@ const STRIP_WORDS = [
     "large",
     "lrg",
     "med",
+    "med.",
     "lg.",
     "sm.",
     "sm",

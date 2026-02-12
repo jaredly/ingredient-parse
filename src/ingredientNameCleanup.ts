@@ -104,6 +104,7 @@ const STRIP_WORDS = [
     "garnish:",
     "garnish",
 
+    "weight",
     "keebler",
     "kellogg",
     "kelloggs",

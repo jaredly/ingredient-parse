@@ -43,6 +43,8 @@ export const UNIT_ALIASES: Record<string, string> = {
     cups: "cup",
     leaf: "leaf",
     leaves: "leaf",
+    stem: "stem",
+    stems: "stem",
     loaf: "loaf",
     loaves: "loaf",
     pkt: "packet",

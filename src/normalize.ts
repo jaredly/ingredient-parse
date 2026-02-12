@@ -311,6 +311,23 @@ function parseCompactMixedUnicodeFraction(token: string): number | undefined {
     return whole + fraction;
 }
 
+function parseQuantityChunk(value: string): number | undefined {
+    const token = value.trim().toLowerCase();
+    if (!token) return undefined;
+
+    const mixed = token.match(/^(\d+)\s+(\d+\/\d+)$/);
+    if (mixed) {
+        const whole = Number(mixed[1]);
+        const frac = parseFractionToken(mixed[2] ?? "");
+        if (Number.isFinite(whole) && frac !== undefined) return whole + frac;
+    }
+
+    const compactMixed = parseCompactMixedUnicodeFraction(token);
+    if (compactMixed !== undefined) return compactMixed;
+
+    return parseFractionToken(token);
+}
+
 export function parseLeadingQuantity(fragment: string): {
     raw: string;
     value?: number;
@@ -346,6 +363,25 @@ export function parseLeadingQuantity(fragment: string): {
                 value,
                 approximate,
                 rest: [unitToken, ...tokens.slice(1)].join(" ").trim(),
+            };
+        }
+    }
+
+    const mixedRange = remaining.match(
+        /^(\d+\s+\d+\/\d+|\d+\/\d+|\d+(?:\.\d+)?|\d+[¼½¾⅐⅑⅒⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])\s*-\s*(\d+\s+\d+\/\d+|\d+\/\d+|\d+(?:\.\d+)?|\d+[¼½¾⅐⅑⅒⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])(?:\s+|$)(.*)$/,
+    );
+    if (mixedRange) {
+        const leftRaw = mixedRange[1] ?? "";
+        const rightRaw = mixedRange[2] ?? "";
+        const left = parseQuantityChunk(leftRaw);
+        const right = parseQuantityChunk(rightRaw);
+        if (left !== undefined && right !== undefined) {
+            return {
+                raw: `${leftRaw}-${rightRaw}`,
+                min: left,
+                max: right,
+                approximate,
+                rest: (mixedRange[3] ?? "").trim(),
             };
         }
     }

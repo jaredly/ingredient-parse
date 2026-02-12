@@ -84,6 +84,17 @@ test("parses compact leading ml token", () => {
     expect(parsed.ingredient).toBe("oil");
 });
 
+test("parses mixed-fraction hyphen range quantities", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("1 1/2-1 3/4 cups powdered sugar, sifted");
+
+    expect(parsed.quantity?.min).toBe(1.5);
+    expect(parsed.quantity?.max).toBe(1.75);
+    expect(parsed.unit).toBe("cup");
+    expect(parsed.ingredient).toBe("powdered sugar");
+    expect(parsed.prep).toBe("sifted");
+});
+
 test("normalizes OCR-style 14/23/34 after whole number into fractions", () => {
     const parser = createIngredientParser({ confidenceMode: "rule" });
 

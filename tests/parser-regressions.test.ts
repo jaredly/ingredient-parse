@@ -58,6 +58,14 @@ test("does not merge prep adjective once ingredient noun is already present", ()
     expect(parsed.prep).toBe("cubed");
 });
 
+test("ignores standalone x multiplier token after quantity", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("4 x large eggs");
+
+    expect(parsed.quantity?.value).toBe(4);
+    expect(parsed.ingredient).toBe("large eggs");
+});
+
 test("treats drained comma tail as prep", () => {
     const parser = createIngredientParser();
     const parsed = parser.parseLine("1 (20 ounce) can crushed pineapple, drained");
@@ -111,4 +119,13 @@ test("rule confidence mode applies requested quantity/lexicon logic", () => {
 test("parser constructor confidenceMode overrides env mode", () => {
     const parser = createIngredientParser({ confidenceMode: "rule" });
     expect(parser.parseLine("3 blorb").confidence).toBe("medium");
+});
+
+test("does not split commas inside parentheses into prep", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("Nuts (walnuts, Pecans, Or Almonds Work Best!)");
+
+    expect(parsed.ingredient).toBe("Nuts");
+    expect(parsed.comments).toContain("walnuts, Pecans, Or Almonds Work Best!");
+    expect(parsed.prep).toBeUndefined();
 });

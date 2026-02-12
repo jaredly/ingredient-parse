@@ -100,6 +100,9 @@ const STRIP_WORDS = [
     "halved",
     "high-quality",
     "high quality",
+    "to taste",
+    "garnish:",
+    "garnish",
 
     "keebler",
     "kellogg",

@@ -13,3 +13,10 @@ if they differ by a `-ed` or `-s`, they are the same
 I want ... a database? maybe.
 OH what I'll do:
 -> include a single example
+
+Ok what do we have:
+
+- 100 ingredients gets us 25% of all ingredients lines
+- 1000 ingredients gets us 50%
+- 3000 ingredients gets us 67%
+- 18000 ingredients gets us 81%

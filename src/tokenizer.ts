@@ -320,6 +320,7 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
         if (lead.approximate !== undefined) nextQuantity.approximate = lead.approximate;
         quantity = nextQuantity;
         tail = lead.rest;
+        tail = tail.replace(/^(?:x|×)\s+/i, "");
     }
 
     let alternativeQuantity: AlternativeQuantity | undefined;

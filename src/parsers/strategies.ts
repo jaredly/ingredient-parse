@@ -83,6 +83,40 @@ function splitAlternatives(raw: string): string[] {
     return parts;
 }
 
+function splitTopLevelCommas(raw: string): string[] {
+    const parts: string[] = [];
+    let start = 0;
+    let parenDepth = 0;
+    let bracketDepth = 0;
+    for (let i = 0; i < raw.length; i += 1) {
+        const ch = raw[i];
+        if (ch === "(") {
+            parenDepth += 1;
+            continue;
+        }
+        if (ch === ")") {
+            parenDepth = Math.max(0, parenDepth - 1);
+            continue;
+        }
+        if (ch === "[") {
+            bracketDepth += 1;
+            continue;
+        }
+        if (ch === "]") {
+            bracketDepth = Math.max(0, bracketDepth - 1);
+            continue;
+        }
+        if (parenDepth > 0 || bracketDepth > 0) continue;
+        if (ch !== ",") continue;
+        const part = raw.slice(start, i).trim();
+        if (part) parts.push(part);
+        start = i + 1;
+    }
+    const tail = raw.slice(start).trim();
+    if (tail) parts.push(tail);
+    return parts;
+}
+
 function baseParsed(raw: string, strategy: string): ParsedIngredient {
     return {
         raw,
@@ -235,7 +269,7 @@ export function parseWithLeadAmount(raw: string, lexicon: IngredientLexicon, mod
 
 export function parseWithoutLeadAmount(raw: string, lexicon: IngredientLexicon, mode: ConfidenceMode): ParseCandidate {
     const parsed = baseParsed(raw, "free-text");
-    const parts = raw.split(",");
+    const parts = splitTopLevelCommas(raw);
     const ingredient = parts[0]?.trim();
     const prep = parts.slice(1).join(", ").trim();
     if (ingredient) parsed.ingredient = ingredient;

@@ -106,6 +106,17 @@ test("parses mixed-fraction to range quantities", () => {
     expect(parsed.prep).toBe("sifted");
 });
 
+test("parses plus quantity when using + symbol", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("1 tbsp + 1 teaspoon Sugar");
+
+    expect(parsed.quantity?.value).toBe(1);
+    expect(parsed.unit).toBe("tablespoon");
+    expect(parsed.quantity?.plusQuantities?.[0]?.value).toBe(1);
+    expect(parsed.quantity?.plusQuantities?.[0]?.unit).toBe("teaspoon");
+    expect(parsed.ingredient).toBe("Sugar");
+});
+
 test("normalizes OCR-style 14/23/34 after whole number into fractions", () => {
     const parser = createIngredientParser({ confidenceMode: "rule" });
 

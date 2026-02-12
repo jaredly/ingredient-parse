@@ -510,7 +510,11 @@ export function consumeLeadingUnit(tokens: string[]): { unit: string; consumed: 
     if (tokens.length === 0) return undefined;
     const maxWidth = Math.min(3, tokens.length);
     for (let width = maxWidth; width >= 1; width -= 1) {
-        const phrase = tokens.slice(0, width).join(" ");
+        const phraseTokens = tokens.slice(0, width);
+        if (width > 1 && phraseTokens.some((token) => !/[a-z0-9]/i.test(token))) {
+            continue;
+        }
+        const phrase = phraseTokens.join(" ");
         const unit = canonicalizeUnitPhrase(phrase);
         if (unit) return { unit, consumed: width };
     }

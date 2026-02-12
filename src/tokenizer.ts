@@ -270,8 +270,17 @@ function extractLeadingPlusQuantities(fragment: string): { plusQuantities: Measu
     let rest = fragment.trim();
     const plusQuantities: MeasuredQuantity[] = [];
 
-    while (rest.toLowerCase().startsWith("plus ")) {
-        const parsed = parseLeadingMeasuredQuantity(rest.slice(5));
+    while (true) {
+        const lowered = rest.toLowerCase();
+        let consumed = 0;
+        if (lowered.startsWith("plus ")) consumed = 5;
+        else {
+            const plusSymbol = rest.match(/^\+\s*/);
+            if (plusSymbol) consumed = plusSymbol[0]?.length ?? 0;
+        }
+        if (consumed === 0) break;
+
+        const parsed = parseLeadingMeasuredQuantity(rest.slice(consumed));
         if (!parsed) break;
         plusQuantities.push(parsed.quantity);
         rest = parsed.rest.trim();

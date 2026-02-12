@@ -216,6 +216,7 @@ export const UNIT_ALIASES: Record<string, string> = {
     boxes: "box",
     glass: "glass",
     glasses: "glass",
+    stk: "stick",
     stick: "stick",
     sticks: "stick",
     clove: "clove",

@@ -50,12 +50,17 @@ export const showIngredientsList = (lines: ParsedIngredient[], recipes: number[]
     for (let i = 0; i < sorted.length; i++) {
         sorted[i]![1].recipes.forEach((id) => {
             recipeIngredientNames.get(id)!.delete(sorted[i]![0]);
-            if (!recipeIngredientNames.get(id)!.size) {
+            if (!recipeIngredientNames.get(id)!.size && !rejectedRecipes.has(id)) {
                 covered.add(id);
             }
         });
         if (first.includes(i)) {
-            console.log(`First ${i} ingredients cover ${covered.size} recipes`);
+            console.log(
+                `First ${i} ingredients cover ${covered.size} recipes - ${((i * 100) / sorted.length).toFixed(2)}% - ${((covered.size * 100) / recipeIngredientNames.size).toFixed(2)}%`,
+            );
+            if (out) {
+                writeFileSync(out + `.first-${i}.txt`, [...covered].sort().join(" "));
+            }
         }
     }
 

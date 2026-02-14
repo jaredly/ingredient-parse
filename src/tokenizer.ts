@@ -19,7 +19,7 @@ export interface IngredientTokens {
     ingredientPrepHints: string[];
     prepFragments: string[];
     comments: string[];
-    ingredientForm?: "juice" | "zest";
+    ingredientForms?: string[];
 }
 
 const TRAILING_PREP_KEYWORDS = ["to taste", "divided"];
@@ -431,10 +431,10 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
 
     const prepSplit = splitPrepAndIngredient(tail);
     let ingredientFragment = prepSplit.ingredientFragment;
-    if (lead?.ingredientForm && ingredientFragment) {
+    if (lead?.ingredientForms?.length && ingredientFragment) {
         const normalizedBase = singularizeLastWord(ingredientFragment);
         if (!unit) unit = normalizedBase;
-        ingredientFragment = `${normalizedBase} ${lead.ingredientForm}`;
+        ingredientFragment = `${normalizedBase} ${lead.ingredientForms.join(" and ")}`;
     }
     if (!unit && ingredientFragment) {
         const words = ingredientFragment.split(" ").filter(Boolean);
@@ -490,6 +490,6 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
     if (alternativeQuantity) result.alternativeQuantity = alternativeQuantity;
     const mergedCommentQuantities = [...commentQuantitiesFromLead, ...commentQuantities];
     if (mergedCommentQuantities.length > 0) result.commentQuantities = mergedCommentQuantities;
-    if (lead?.ingredientForm) result.ingredientForm = lead.ingredientForm;
+    if (lead?.ingredientForms) result.ingredientForms = lead.ingredientForms;
     return result;
 }

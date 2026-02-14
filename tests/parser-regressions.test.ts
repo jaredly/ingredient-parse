@@ -246,3 +246,21 @@ test("keeps prep tail when rewriting juice of 1 lemon, divided", () => {
     expect(parsed.ingredient).toBe("lemon juice");
     expect(parsed.prep).toBe("divided");
 });
+
+test("rewrites zest and juice of 1 lemon into lemon zest and juice with count quantity", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("zest and juice of 1 lemon");
+
+    expect(parsed.quantity?.value).toBe(1);
+    expect(parsed.unit).toBe("lemon");
+    expect(parsed.ingredient).toBe("lemon zest and juice");
+});
+
+test("rewrites zest and fresh juice of 1 lemon with modifier preserved", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("zest and fresh juice of 1 lemon");
+
+    expect(parsed.quantity?.value).toBe(1);
+    expect(parsed.unit).toBe("lemon");
+    expect(parsed.ingredient).toBe("lemon zest and fresh juice");
+});

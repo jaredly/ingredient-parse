@@ -19,6 +19,7 @@ export interface IngredientTokens {
     ingredientPrepHints: string[];
     prepFragments: string[];
     comments: string[];
+    ingredientForm?: "juice" | "zest";
 }
 
 const TRAILING_PREP_KEYWORDS = ["to taste", "divided"];
@@ -93,6 +94,21 @@ const PREP_PHRASE_HINTS = [
     /\brinsed\b/i,
     /\bpeeled\b/i,
 ];
+
+function singularizeLastWord(phrase: string): string {
+    const words = phrase.trim().split(/\s+/).filter(Boolean);
+    if (words.length === 0) return phrase.trim();
+    const last = words[words.length - 1] ?? "";
+    const lower = last.toLowerCase();
+    let singular = last;
+
+    if (/(ches|shes|sses|xes|zes)$/i.test(lower)) singular = last.slice(0, -2);
+    else if (/ies$/i.test(lower) && last.length > 3) singular = `${last.slice(0, -3)}y`;
+    else if (/s$/i.test(lower) && !/ss$/i.test(lower) && last.length > 1) singular = last.slice(0, -1);
+
+    words[words.length - 1] = singular;
+    return words.join(" ");
+}
 
 function startsWithAdjective(fragment: string): boolean {
     const words = fragment
@@ -320,6 +336,7 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
 
     let tail = normalized;
     let quantity: IngredientTokens["quantity"] | undefined;
+    let unit: string | undefined;
     const commentQuantitiesFromLead: AlternativeQuantity[] = [];
     if (lead) {
         const nextQuantity: NonNullable<IngredientTokens["quantity"]> = {
@@ -357,7 +374,6 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
         }
     }
 
-    let unit: string | undefined;
     const tailParts = tail.split(" ").filter(Boolean);
     if (quantity && tailParts.length > 0) {
         const fractionWord = tailParts[0]?.toLowerCase() ?? "";
@@ -415,6 +431,11 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
 
     const prepSplit = splitPrepAndIngredient(tail);
     let ingredientFragment = prepSplit.ingredientFragment;
+    if (lead?.ingredientForm && ingredientFragment) {
+        const normalizedBase = singularizeLastWord(ingredientFragment);
+        if (!unit) unit = normalizedBase;
+        ingredientFragment = `${normalizedBase} ${lead.ingredientForm}`;
+    }
     if (!unit && ingredientFragment) {
         const words = ingredientFragment.split(" ").filter(Boolean);
         const firstWord = words[0];
@@ -469,5 +490,6 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
     if (alternativeQuantity) result.alternativeQuantity = alternativeQuantity;
     const mergedCommentQuantities = [...commentQuantitiesFromLead, ...commentQuantities];
     if (mergedCommentQuantities.length > 0) result.commentQuantities = mergedCommentQuantities;
+    if (lead?.ingredientForm) result.ingredientForm = lead.ingredientForm;
     return result;
 }

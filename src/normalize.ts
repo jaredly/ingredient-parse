@@ -337,6 +337,7 @@ export function parseLeadingQuantity(fragment: string): {
     max?: number;
     approximate?: boolean;
     rest: string;
+    ingredientForm?: "juice" | "zest";
 } | null {
     const input = normalizeText(fragment);
     if (!input) return null;
@@ -347,6 +348,18 @@ export function parseLeadingQuantity(fragment: string): {
     if (approx.test(remaining)) {
         remaining = remaining.replace(approx, "");
         approximate = true;
+    }
+
+    const ingredientFormMatch = remaining.match(/^(juice|zest)\s+of\s+(.+)$/i);
+    if (ingredientFormMatch?.[1] && ingredientFormMatch[2]) {
+        const ingredientForm = ingredientFormMatch[1].toLowerCase() as "juice" | "zest";
+        const nested = parseLeadingQuantity(ingredientFormMatch[2]);
+        if (!nested) return null;
+        return {
+            ...nested,
+            approximate: approximate || nested.approximate,
+            ingredientForm,
+        };
     }
 
     const tokens = remaining.split(" ");

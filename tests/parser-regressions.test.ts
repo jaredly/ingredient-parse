@@ -209,3 +209,40 @@ test("does not split commas inside parentheses into prep", () => {
     expect(parsed.comments).toContain("walnuts, Pecans, Or Almonds Work Best!");
     expect(parsed.prep).toBeUndefined();
 });
+
+test("rewrites juice of 1 lemon into lemon juice with count quantity", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("juice of 1 lemon");
+
+    expect(parsed.quantity?.value).toBe(1);
+    expect(parsed.unit).toBe("lemon");
+    expect(parsed.ingredient).toBe("lemon juice");
+});
+
+test("rewrites juice of 1/2 lemon into lemon juice with fractional count quantity", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("juice of 1/2 lemon");
+
+    expect(parsed.quantity?.value).toBe(0.5);
+    expect(parsed.unit).toBe("lemon");
+    expect(parsed.ingredient).toBe("lemon juice");
+});
+
+test("rewrites zest of 1 lemon into lemon zest with count quantity", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("zest of 1 lemon");
+
+    expect(parsed.quantity?.value).toBe(1);
+    expect(parsed.unit).toBe("lemon");
+    expect(parsed.ingredient).toBe("lemon zest");
+});
+
+test("keeps prep tail when rewriting juice of 1 lemon, divided", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("juice of 1 lemon, divided");
+
+    expect(parsed.quantity?.value).toBe(1);
+    expect(parsed.unit).toBe("lemon");
+    expect(parsed.ingredient).toBe("lemon juice");
+    expect(parsed.prep).toBe("divided");
+});

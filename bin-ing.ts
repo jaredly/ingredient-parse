@@ -23,12 +23,15 @@ for (let i = 0; i < lines.length; i++) {
             console.log(`>= ${at} - ${i} (${((i / lines.length) * 100).toFixed(2)}%)`, sofar, `${((sofar / total) * 100).toFixed(2)}%`);
             if (at === 30) {
                 writeFileSync(
-                    "./at-least-30.txt",
-                    lines
-                        .slice(0, i + 1)
-                        .map((line) => line.name)
-                        .sort()
-                        .join("\n"),
+                    "./at-least-30.json",
+                    JSON.stringify(
+                        lines
+                            .slice(0, i + 1)
+                            .map((line) => ({ name: line.name.trim(), count: line.count }))
+                            .sort(),
+                        null,
+                        2,
+                    ),
                 );
             }
         }

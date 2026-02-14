@@ -335,7 +335,7 @@ export function parseLeadingQuantity(fragment: string): {
     value?: number;
     min?: number;
     max?: number;
-    approximate?: boolean;
+    approximate?: boolean | undefined;
     rest: string;
     ingredientForm?: "juice" | "zest";
 } | null {

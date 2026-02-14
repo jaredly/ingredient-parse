@@ -11,7 +11,7 @@ const lines = readFileSync(name, "utf-8")
         const [name, full] = line.slice(at).trim().split(/\t+/);
         return { count: +count, name, full };
     });
-const ats = [10, 100, 1000, 2000, 3000];
+const ats = [10, 20, 30, 100, 1000, 2000, 3000];
 let sofar = 0;
 for (let i = 0; i < lines.length; i++) {
     sofar += lines[i].count;
@@ -21,12 +21,13 @@ for (let i = 0; i < lines.length; i++) {
     ats.forEach((at) => {
         if (lines[i].count >= at && lines[i + 1].count < at) {
             console.log(`>= ${at} - ${i} (${((i / lines.length) * 100).toFixed(2)}%)`, sofar, `${((sofar / total) * 100).toFixed(2)}%`);
-            if (at === 10) {
+            if (at === 30) {
                 writeFileSync(
-                    "./at-least-10.txt",
+                    "./at-least-30.txt",
                     lines
                         .slice(0, i + 1)
                         .map((line) => line.name)
+                        .sort()
                         .join("\n"),
                 );
             }

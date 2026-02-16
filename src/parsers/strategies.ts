@@ -184,7 +184,7 @@ function confidenceAndScoreFromFacts(params: Facts, mode: ConfidenceMode): { con
 function isCountLikeUnit(unit: string | undefined): boolean {
     if (!unit) return false;
     const tail = unit.split(" ").slice(-1)[0] ?? unit;
-    return ["package", "can", "jar", "bottle", "bag", "ball", "stick", "clove", "bunch", "sprig", "pinch", "head"].includes(tail);
+    return ["package", "can", "jar", "bottle", "bag", "ball", "stick", "clove", "bunch", "sprig", "pinch", "head", "piece"].includes(tail);
 }
 
 function extractAlternativeQuantity(comments: string[]): { alternativeQuantity?: AlternativeQuantity; remainingComments: string[] } {

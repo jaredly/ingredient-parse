@@ -264,3 +264,14 @@ test("rewrites zest and fresh juice of 1 lemon with modifier preserved", () => {
     expect(parsed.unit).toBe("lemon");
     expect(parsed.ingredient).toBe("lemon zest and fresh juice");
 });
+
+test("parses 1-inch piece of fresh ginger as piece unit with inch unitQuantity", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("1-inch piece of fresh ginger");
+
+    expect(parsed.quantity?.value).toBe(1);
+    expect(parsed.unit).toBe("piece");
+    expect(parsed.unitQuantity?.value).toBe(1);
+    expect(parsed.unitQuantity?.unit).toBe("inch");
+    expect(parsed.ingredient).toBe("fresh ginger");
+});

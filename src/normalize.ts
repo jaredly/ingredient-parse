@@ -72,6 +72,8 @@ export const UNIT_ALIASES: Record<string, string> = {
     round: "round",
     rounds: "round",
     in: "inch",
+    inch: "inch",
+    inches: "inch",
     count: "count",
     roll: "roll",
     rolls: "roll",
@@ -383,6 +385,22 @@ export function parseLeadingQuantity(fragment: string): {
         if (Number.isFinite(value) && unitToken && canonicalizeUnit(unitToken)) {
             return {
                 raw: compactNumberUnit[1] ?? t0,
+                value,
+                approximate,
+                rest: [unitToken, ...tokens.slice(1)].join(" ").trim(),
+            };
+        }
+    }
+
+    const compactHyphenNumberUnit = t0.match(/^(\d+(?:\.\d+)?|\d+\/\d+)-([a-zA-Z.]+)$/);
+    if (compactHyphenNumberUnit) {
+        const quantityRaw = compactHyphenNumberUnit[1] ?? "";
+        const numeric = Number(quantityRaw);
+        const value = Number.isFinite(numeric) ? numeric : parseFractionToken(quantityRaw);
+        const unitToken = compactHyphenNumberUnit[2];
+        if (value !== undefined && unitToken && canonicalizeUnit(unitToken)) {
+            return {
+                raw: compactHyphenNumberUnit[1] ?? t0,
                 value,
                 approximate,
                 rest: [unitToken, ...tokens.slice(1)].join(" ").trim(),

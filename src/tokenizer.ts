@@ -24,6 +24,8 @@ export interface IngredientTokens {
 
 const TRAILING_PREP_KEYWORDS = ["to taste", "divided"];
 const UNIT_PREFIX_WORDS = new Set(["small", "little", "medium", "large", "thick", "generous", "heaping", "level", "heaped", "scant", "wide", "thin"]);
+const SIZE_UNITS = new Set(["inch", "centimeter", "millimeter"]);
+const COUNT_CONTAINER_UNITS = new Set(["piece"]);
 const FRACTION_UNIT_WORDS: Record<string, number> = {
     quarter: 1 / 4,
 };
@@ -431,6 +433,23 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
 
     const prepSplit = splitPrepAndIngredient(tail);
     let ingredientFragment = prepSplit.ingredientFragment;
+    if (quantity && unit && ingredientFragment) {
+        const words = ingredientFragment.split(" ").filter(Boolean);
+        const firstWord = words[0];
+        const firstUnit = firstWord ? canonicalizeUnit(firstWord) : undefined;
+        if (SIZE_UNITS.has(unit) && firstUnit && COUNT_CONTAINER_UNITS.has(firstUnit) && words.length > 1) {
+            alternativeQuantity = {
+                raw: quantity.raw,
+                unit,
+            };
+            if (quantity.value !== undefined) alternativeQuantity.value = quantity.value;
+            if (quantity.min !== undefined) alternativeQuantity.min = quantity.min;
+            if (quantity.max !== undefined) alternativeQuantity.max = quantity.max;
+            if (quantity.approximate !== undefined) alternativeQuantity.approximate = quantity.approximate;
+            unit = firstUnit;
+            ingredientFragment = words.slice(1).join(" ");
+        }
+    }
     if (lead?.ingredientForms?.length && ingredientFragment) {
         const normalizedBase = singularizeLastWord(ingredientFragment);
         if (!unit) unit = normalizedBase;

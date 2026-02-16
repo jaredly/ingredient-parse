@@ -10,6 +10,7 @@
                                                                                           - alt: 1 ¹⁄₄ pound
                                                                                           - prep: trimmed of silver skin, salt and ground black pepper
                    1 | piece      | ginger root          | fresh ginger root              | 1 (1 inch) piece fresh ginger root
+                                                                                          - unit: 1 inch
                    1 | package    | taco seasoning mix   | taco seasoning mix             | 1 (1 ounce) package taco seasoning mix
                                                                                           - unit: 1 ounce
                    1 | package    | pepper and onion ... | frozen pepper and onion sti... | 1 (1 pound) package frozen pepper and onion stir fry mix
@@ -188,6 +189,7 @@
                    1 | bottle     | pomegranate juice    | pomegranate juice              | 1 (16 fl oz) bottle pomegranate juice
                                                                                           - unit: 16 fluid ounces
                    1 |            | french baguette      | French baguette                | 1 (16 inch) French baguette, cut into 1/2 inch pieces
+                                                                                          - alt: 16 inch
                                                                                           - prep: cut into 1/2 inch pieces
                    1 | bottle     | catalina salad dr... | Catalina salad dressing        | 1 (16 ounce) bottle Catalina salad dressing
                                                                                           - unit: 16 ounce
@@ -388,6 +390,7 @@
                                                                                           - alt: 4 pound
                                                                                           - prep: cut into 8 pieces, salt and pepper to taste
                    1 | sprig      | rosemary             | fresh rosemary                 | 1 (5 inch) fresh rosemary sprig
+                                                                                          - unit: 5 inch
                    1 | package    | baby spinach         | baby spinach                   | 1 (5 ounce) package baby spinach
                                                                                           - unit: 5 ounce
                    1 | package    | instant vanilla p... | instant vanilla pudding mix    | 1 (5 ounce) package instant vanilla pudding mix
@@ -482,27 +485,40 @@
                    1 | package    | coleslaw mix         | coleslaw mix                   | 1 (8.5 ounce) package coleslaw mix
                                                                                           - unit: 8 ¹⁄₂ ounce
                    1 |            | baked pastry shell   | baked pastry shell             | 1 (9 inch) baked pastry shell, cooled
+                                                                                          - alt: 9 inch
                                                                                           - prep: cooled
                    1 |            | double-crust pie ... | double-crust pie pastry        | 1 (9 inch) double-crust pie pastry, thawed
+                                                                                          - alt: 9 inch
                                                                                           - prep: thawed
                    1 |            | pie crust            | frozen pie crust               | 1 (9 inch) frozen pie crust
+                                                                                          - alt: 9 inch
                    1 |            | graham cracker crust | graham cracker crust           | 1 (9 inch) graham cracker crust
+                                                                                          - alt: 9 inch
                    1 |            | pie crust pastry     | pie crust pastry               | 1 (9 inch) pie crust pastry
+                                                                                          - alt: 9 inch
                    1 |            | pie crust            | pie crust                      | 1 (9 inch) pie crust, baked
+                                                                                          - alt: 9 inch
                                                                                           - prep: baked
                    1 |            | pie shell            | pie shell                      | 1 (9 inch) pie shell
+                                                                                          - alt: 9 inch
                    1 |            | pie shell            | pie shell                      | 1 (9 inch) pie shell, baked
+                                                                                          - alt: 9 inch
                                                                                           - prep: baked
                    1 |            | graham cracker crust | prepared graham cracker crust  | 1 (9 inch) prepared graham cracker crust
+                                                                                          - alt: 9 inch
                    1 |            | unbaked pie crust    | unbaked pie crust              | 1 (9 inch) unbaked pie crust
+                                                                                          - alt: 9 inch
                    1 |            | unbaked pie shell    | unbaked pie shell              | 1 (9 inch) unbaked pie shell
+                                                                                          - alt: 9 inch
                    1 |            | unbaked single pi... | unbaked single pie crust       | 1 (9 inch) unbaked single pie crust
+                                                                                          - alt: 9 inch
                    1 | can        | crushed pineapple    | crushed pineapple              | 1 (9 ounce) can crushed pineapple
                                                                                           - unit: 9 ounce
                    1 | package    | yellow cake mix      | yellow cake mix                | 1 (9 ounce) package yellow cake mix
                                                                                           - unit: 9 ounce
                    1 |            | 1 unbaked pie crust  | 1  unbaked pie crust           | 1 1 (9 inch) unbaked pie crust (see footnote for recipe link)
-                                                                                          - comments: 9 inch; see footnote for recipe link
+                                                                                          - alt: 9 inch
+                                                                                          - comments: see footnote for recipe link
                    1 | jar        | lid                  | with lid                       | 1 13-ounce jar with lid
                                                                                           - unit: 13 ounce
                    1 |            |                      | Bartlett or Anjou pear         | 1 Bartlett or Anjou pear
@@ -1887,6 +1903,7 @@
                   10 |            | canning jars with... | canning jars with lids and ... | 10 (1 pint) canning jars with lids and rings, or as needed
                                                                                           - alt: 1 pint
                   10 |            | corn tortillas       | corn tortillas                 | 10 (6 inch) corn tortillas
+                                                                                          - alt: 6 inch
                   10 |            | italian plums        | Italian plums                  | 10 Italian plums, halved and pitted
                                                                                           - prep: halved and pitted
                   10 |            | candied cherries     | candied cherries               | 10 candied cherries, quartered
@@ -1927,8 +1944,11 @@
                                                                                           - prep: pitted and chopped
                   10 |            | almonds              | whole almonds                  | 10 whole almonds
                   12 |            | flour tortillas      | flour tortillas                | 12 (10 inch) flour tortillas
+                                                                                          - alt: 10 inch
                   12 | slice      | french bread         | day-old French bread           | 12 (3/4 inch thick) slices day-old French bread
+                                                                                          - alt: ³⁄₄ inch
                   12 |            | corn tortillas       | corn tortillas                 | 12 (6 inch) corn tortillas
+                                                                                          - alt: 6 inch
                   12 |            | black mission figs   | Black Mission figs             | 12 Black Mission figs, halved lengthwise
                                                                                           - prep: halved lengthwise
                   12 |            | italian prune plums  | Italian prune plums            | 12 Italian prune plums
@@ -1974,6 +1994,7 @@
                                                                                           - prep: crushed
                   12 |            | cardamom pods        | whole cardamom pods            | 12 whole cardamom pods
                   14 | stick      | cinnamon             | cinnamon                       | 14 (3 inch) cinnamon stick
+                                                                                          - unit: 3 inch
                   14 |            | italian prune plums  | Italian prune plums            | 14 Italian prune plums, halved and pitted
                                                                                           - prep: halved and pitted
                   14 |            | strawberries         | frozen strawberries            | 14 frozen strawberries
@@ -1995,6 +2016,7 @@
                   16 | slice      | lemon                | lemon                          | 16 slices lemon
                   16 | slice      | wheat bread          | whole wheat bread              | 16 slices whole wheat bread
                   18 |            | unbaked tart shells  | unbaked tart shells            | 18 (3 inch) unbaked tart shells
+                                                                                          - alt: 3 inch
                   18 | cup        | apples               | thinly sliced apples           | 18 cups thinly sliced apples
                    2 | package    | powdered gelatin     | powdered gelatin               | 2 (.25 ounce) packages powdered gelatin (such as Knox®)
                                                                                           - unit: ¹⁄₄ ounce
@@ -2009,6 +2031,7 @@
                    2 |            | pork tenderloins     | pork tenderloins               | 2 (1 1/2 pound) pork tenderloins
                                                                                           - alt: 1 ¹⁄₂ pound
                    2 |            | pork chops           | pork chops                     | 2 (1/2-inch thick) pork chops
+                                                                                          - alt: ¹⁄₂ inch
                    2 | jar        | maraschino cherries  | maraschino cherries            | 2 (10 ounce) jars maraschino cherries
                                                                                           - unit: 10 ounce
                    2 | package    | peaches              | frozen sliced peaches          | 2 (10 ounce) packages frozen sliced peaches(such as Cascadian Farm®), thawed and drained
@@ -2087,6 +2110,7 @@
                                                                                           - comments: such as Pillsbury® Recipe Creations®
                                                                                           - prep: divided
                    2 |            | unbaked pie crusts   | unbaked pie crusts             | 2 (9 inch) unbaked pie crusts
+                                                                                          - alt: 9 inch
                    2 |            | bartlett pears       | Bartlett pears                 | 2 Bartlett pears, halved and cored
                                                                                           - prep: halved and cored
                    2 |            | golden delicious ... | Golden Delicious apples        | 2 Golden Delicious apples, cored and thinly sliced
@@ -2853,6 +2877,7 @@
                                                                                           - unit: 11 ounce
                                                                                           - prep: drained
                    3 |            | flour tortillas      | flour tortillas                | 3 (12 inch) flour tortillas, canola cooking spray
+                                                                                          - alt: 12 inch
                                                                                           - prep: canola cooking spray
                    3 | can        | chicken broth        | chicken broth                  | 3 (14 ounce) cans chicken broth
                                                                                           - unit: 14 ounce
@@ -2866,6 +2891,7 @@
                                                                                           - unit: 8 ounce
                                                                                           - prep: softened
                    3 |            | prerolled pie crusts | refrigerated prerolled pie ... | 3 (9 inch) refrigerated prerolled pie crusts
+                                                                                          - alt: 9 inch
                    3 |            | canning jars with... | canning jars with lids and ... | 3 1-pint canning jars with lids and rings, or as needed
                                                                                           - alt: 1 pint
                    3 |            | granny smith apples  | Granny Smith apples            | 3 Granny Smith apples - peeled, cored and sliced
@@ -3164,6 +3190,7 @@
                    4 |            | pork chops           | pork chops                     | 4 (4 ounce) pork chops
                                                                                           - alt: 4 ounce
                    4 |            | corn tortillas       | corn tortillas                 | 4 (6 inch) corn tortillas
+                                                                                          - alt: 6 inch
                    4 |            | fillets salmon       | fillets salmon                 | 4 (6 ounce) fillets salmon
                                                                                           - alt: 6 ounce
                    4 |            | mahi mahi fillets    | mahi mahi fillets              | 4 (6 ounce) mahi mahi fillets, cut into 1-inch slices
@@ -3292,7 +3319,8 @@
                    4 | cube       | ice                  | ice                            | 4 ice cubes
                    4 | cube       | ice                  | ice                            | 4 ice cubes, crushed, or as needed
                                                                                           - prep: crushed
-                   4 |            | ginger root          | inch piece fresh ginger root   | 4 inch piece fresh ginger root, peeled and minced
+                   1 | piece      | ginger root          | fresh ginger root              | 4 inch piece fresh ginger root, peeled and minced
+                                                                                          - unit: 4 inch
                                                                                           - prep: peeled and minced
                    4 |            | jalapeno peppers     | jalapeno peppers               | 4 jalapeno peppers, coarsely chopped
                                                                                           - prep: coarsely chopped
@@ -3433,6 +3461,7 @@
                                                                                           - prep: crushed
                   40 |            | crackers             | crackers                       | 40 crackers
                    5 | stick      | cinnamon             | cinnamon                       | 5 (3 inch) cinnamon sticks
+                                                                                          - unit: 3 inch
                    5 |            | bartlett pears       | Bartlett pears                 | 5 Bartlett pears, peeled and chopped
                                                                                           - prep: peeled and chopped
                    5 |            | granny smith apples  | Granny Smith apples            | 5 Granny Smith apples -- peeled, cored, quartered, and thinly sliced
@@ -3501,6 +3530,7 @@
                5 ¹⁄₂ | pound      | apples               | apples                         | 5 ½ pounds apples - peeled, cored and finely chopped
                                                                                           - prep: peeled, cored and finely chopped
                    6 | slice      | italian bread        | Italian bread                  | 6 (1/2 inch thick) slices Italian bread, toasted, sea salt and ground black pepper to taste
+                                                                                          - alt: ¹⁄₂ inch
                                                                                           - prep: toasted, sea salt and ground black pepper to taste
                    6 |            | apples               | apples                         | 6 apples - peeled, cored, and sliced
                                                                                           - prep: peeled, cored, and sliced
@@ -3626,6 +3656,7 @@
                    7 | teaspoon   | salt                 | salt                           | 7 teaspoons salt
                7 ¹⁄₂ | cup        | white sugar          | white sugar                    | 7 ½ cups white sugar
                    8 |            | flour tortillas      | flour tortillas                | 8 (8 inch) flour tortillas
+                                                                                          - alt: 8 inch
                    8 |            | black mission figs   | Black Mission figs             | 8 Black Mission figs, cut in half
                                                                                           - prep: cut in half
                    8 |            | apples               | apples                         | 8 apples, cored and chopped

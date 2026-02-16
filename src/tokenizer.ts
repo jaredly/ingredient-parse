@@ -25,7 +25,22 @@ export interface IngredientTokens {
 const TRAILING_PREP_KEYWORDS = ["to taste", "divided"];
 const UNIT_PREFIX_WORDS = new Set(["small", "little", "medium", "large", "thick", "generous", "heaping", "level", "heaped", "scant", "wide", "thin"]);
 const SIZE_UNITS = new Set(["inch", "centimeter", "millimeter"]);
-const COUNT_CONTAINER_UNITS = new Set(["piece"]);
+const COUNT_CONTAINER_UNITS = new Set([
+    "package",
+    "can",
+    "jar",
+    "bottle",
+    "bag",
+    "ball",
+    "stick",
+    "clove",
+    "bunch",
+    "sprig",
+    "pinch",
+    "head",
+    "piece",
+]);
+const SINGULAR_CONTAINER_TOKENS = new Set(["piece"]);
 const FRACTION_UNIT_WORDS: Record<string, number> = {
     quarter: 1 / 4,
 };
@@ -354,6 +369,20 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
     }
 
     let alternativeQuantity: AlternativeQuantity | undefined;
+    if (!alternativeQuantity && quantity && !unit) {
+        const leadingSizeAndContainer = tail.match(/^((?:\d+\s+)?\d+\/\d+|\d+(?:\.\d+)?)\s+([a-zA-Z.]+)\s+([a-zA-Z.]+)\b\s*(.*)$/);
+        if (leadingSizeAndContainer?.[1] && leadingSizeAndContainer[2] && leadingSizeAndContainer[3]) {
+            const sizeCandidate = `${leadingSizeAndContainer[1]} ${leadingSizeAndContainer[2]}`;
+            const sizeAlt = parseAlternativeQuantity(sizeCandidate);
+            const containerUnit = canonicalizeUnit(leadingSizeAndContainer[3]);
+            if (sizeAlt && containerUnit && COUNT_CONTAINER_UNITS.has(containerUnit)) {
+                alternativeQuantity = sizeAlt;
+                unit = containerUnit;
+                tail = (leadingSizeAndContainer[4] ?? "").trim();
+            }
+        }
+    }
+
     const leadingBracket = tail.match(/^(?:\(([^)]+)\)|\[([^\]]+)\])\s*/);
     const leadingInner = leadingBracket?.[1] ?? leadingBracket?.[2];
     if (leadingBracket && leadingInner) {
@@ -436,6 +465,7 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
     if (quantity && unit && ingredientFragment) {
         const words = ingredientFragment.split(" ").filter(Boolean);
         const firstWord = words[0];
+        const firstWordLower = firstWord?.toLowerCase();
         const firstUnit = firstWord ? canonicalizeUnit(firstWord) : undefined;
         if (SIZE_UNITS.has(unit) && firstUnit && COUNT_CONTAINER_UNITS.has(firstUnit) && words.length > 1) {
             alternativeQuantity = {
@@ -446,6 +476,13 @@ export function tokenizeIngredientLine(raw: string): IngredientTokens {
             if (quantity.min !== undefined) alternativeQuantity.min = quantity.min;
             if (quantity.max !== undefined) alternativeQuantity.max = quantity.max;
             if (quantity.approximate !== undefined) alternativeQuantity.approximate = quantity.approximate;
+            if (firstWordLower && SINGULAR_CONTAINER_TOKENS.has(firstWordLower)) {
+                quantity = {
+                    raw: "1",
+                    value: 1,
+                    approximate: false,
+                };
+            }
             unit = firstUnit;
             ingredientFragment = words.slice(1).join(" ");
         }

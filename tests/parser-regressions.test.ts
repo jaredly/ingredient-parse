@@ -275,3 +275,25 @@ test("parses 1-inch piece of fresh ginger as piece unit with inch unitQuantity",
     expect(parsed.unitQuantity?.unit).toBe("inch");
     expect(parsed.ingredient).toBe("fresh ginger");
 });
+
+test("treats 2 inch piece of fresh ginger as one piece with 2-inch unitQuantity", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("2 inch piece of fresh ginger");
+
+    expect(parsed.quantity?.value).toBe(1);
+    expect(parsed.unit).toBe("piece");
+    expect(parsed.unitQuantity?.value).toBe(2);
+    expect(parsed.unitQuantity?.unit).toBe("inch");
+    expect(parsed.ingredient).toBe("fresh ginger");
+});
+
+test("parses 1 2 inch piece of ginger as one piece with 2-inch unitQuantity", () => {
+    const parser = createIngredientParser({ confidenceMode: "rule" });
+    const parsed = parser.parseLine("1 2 inch piece of ginger");
+
+    expect(parsed.quantity?.value).toBe(1);
+    expect(parsed.unit).toBe("piece");
+    expect(parsed.unitQuantity?.value).toBe(2);
+    expect(parsed.unitQuantity?.unit).toBe("inch");
+    expect(parsed.ingredient).toBe("ginger");
+});

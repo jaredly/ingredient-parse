@@ -25,14 +25,18 @@ Ok what do we have:
 
 Producing a "top N most common ingredients"
 
-1. take the recipe1m dataset, in recipe-compare, and grab all of the raw ingredients lines
+1. [recipe-compare] take the recipe1m dataset, in recipe-compare, and grab all of the raw ingredients lines
    - recipe1m/dataset.zip -> data/recipe1m.txt
-2. `bun src/cli.ts --file data/recipe1m.txt --ingredients-list --out ingredients/recipe1m.txt`
+2. [ingredient-parse] `bun src/cli.ts --file data/recipe1m.txt --ingredients-list --out ingredients/recipe1m.txt`
    - data/recipe1m.txt -> ingredients/recipe1m.txt
-3. `bun bin-ing.ts ingredients/recipe1m.txt` to determine the "most common ingredients" and how many recipes they cover
+3. [ingredient-parse] `bun bin-ing.ts ingredients/recipe1m.txt` to determine the "most common ingredients" and how many recipes they cover
    - ingredients/recipe1m.txt -> at-least-30.json
-4. `pnpm ingredients:clean-with-acp -- \
-                              --input clean-list/at-least-30.txt \
-                              --out clean-list/cleaned.json \
-                              --batch-size 20`
+4. [recipe-compare] `pnpm ingredients:clean-with-acp -- \
+               --input clean-list/at-least-30.txt \
+               --out clean-list/cleaned.json \
+               --batch-size 20`
    - at-least-30.txt -> clean-list/cleaned.json
+5. [recipe-compare] `bun clean-list/fix.ts`
+   - clean-list/cleaned.json -> clean-list/ingredients.json
+6. [inredient-parse]
+   - now we need to ... turn the .json into a .txt file? or not, maybe as json

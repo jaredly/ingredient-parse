@@ -1,3 +1,10 @@
+Can I merge ingredients.txt and ingredients.json?
+Maybe take all of the variants from ingredients.json and merge them with ingredients.txt
+
+At some point I might want the json too, but maybe not just yet
+
+---
+
 Q: do we need density measurements? Is that just a fun trick?
 Can we just get away with using the king arthur list? https://www.kingarthurbaking.com/learn/ingredient-weight-chart
 A: yeah that's plenty. We could also have some fun with the fooddata, but not immediately.
@@ -32,9 +39,9 @@ Producing a "top N most common ingredients"
 3. [ingredient-parse] `bun bin-ing.ts ingredients/recipe1m.txt` to determine the "most common ingredients" and how many recipes they cover
    - ingredients/recipe1m.txt -> at-least-30.json
 4. [recipe-compare] `pnpm ingredients:clean-with-acp -- \
-               --input clean-list/at-least-30.txt \
-               --out clean-list/cleaned.json \
-               --batch-size 20`
+         --input clean-list/at-least-30.txt \
+         --out clean-list/cleaned.json \
+         --batch-size 20`
    - at-least-30.txt -> clean-list/cleaned.json
 5. [recipe-compare] `bun clean-list/fix.ts`
    - clean-list/cleaned.json -> clean-list/ingredients.json
